@@ -110,7 +110,7 @@
   {
     "name": "Birmingham",
     "slug": "birmingham",
-    "venueCount": 32,
+    "venueCount": 31,
     "avgRating": "4.3"
   },
   {
@@ -134,19 +134,19 @@
   {
     "name": "Bolton",
     "slug": "bolton",
-    "venueCount": 30,
+    "venueCount": 29,
     "avgRating": "4.3"
   },
   {
     "name": "Bournemouth",
     "slug": "bournemouth",
-    "venueCount": 29,
+    "venueCount": 28,
     "avgRating": "4.5"
   },
   {
     "name": "Bradford",
     "slug": "bradford",
-    "venueCount": 15,
+    "venueCount": 14,
     "avgRating": "4.4"
   },
   {
@@ -314,7 +314,7 @@
   {
     "name": "Derby",
     "slug": "derby",
-    "venueCount": 14,
+    "venueCount": 13,
     "avgRating": "4.2"
   },
   {
@@ -602,13 +602,13 @@
   {
     "name": "Leeds",
     "slug": "leeds",
-    "venueCount": 45,
+    "venueCount": 44,
     "avgRating": "4.5"
   },
   {
     "name": "Leicester",
     "slug": "leicester",
-    "venueCount": 25,
+    "venueCount": 24,
     "avgRating": "4.3"
   },
   {
@@ -644,7 +644,7 @@
   {
     "name": "London",
     "slug": "london",
-    "venueCount": 59,
+    "venueCount": 60,
     "avgRating": "4.4"
   },
   {
@@ -740,7 +740,7 @@
   {
     "name": "Nottingham",
     "slug": "nottingham",
-    "venueCount": 29,
+    "venueCount": 28,
     "avgRating": "4.4"
   },
   {
@@ -986,7 +986,7 @@
   {
     "name": "Sunderland",
     "slug": "sunderland",
-    "venueCount": 17,
+    "venueCount": 15,
     "avgRating": "4.4"
   },
   {
@@ -1088,8 +1088,8 @@
   {
     "name": "Wolverhampton",
     "slug": "wolverhampton",
-    "venueCount": 3,
-    "avgRating": "4.4"
+    "venueCount": 2,
+    "avgRating": "4.3"
   },
   {
     "name": "Wombourne",

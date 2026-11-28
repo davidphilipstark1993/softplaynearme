@@ -464,11 +464,11 @@ export const posts: BlogPost[] = [
     title: "Soft Play in Leeds: A Parent's Guide (2026)",
     city: 'Leeds',
     excerpt:
-      'A guide to the 23 soft play and role-play centres we hold verified listings for across Leeds — grouped by area, with closed days, weekday-only venues and the ones open into the evening.',
+      'A guide to the 22 soft play and role-play centres we hold verified listings for across Leeds — grouped by area, with closed days, weekday-only venues and the ones open into the evening.',
     publishedAt: '2026-02-14T00:00:00.000Z',
-    updatedAt: '2026-07-28T00:00:00.000Z',
+    updatedAt: '2026-11-28T00:00:00.000Z',
     datePublished: '2026-02-14T00:00:00.000Z',
-    dateModified: '2026-07-28T00:00:00.000Z',
+    dateModified: '2026-11-28T00:00:00.000Z',
     contentHtml: `<p>Leeds is unusually well provided for on soft play — more centres than most cities its size, and spread right across the district rather than clustered in the middle. The awkward part isn't finding one, it's that the good ones keep genuinely strange hours. Several close on a Monday. Two of the biggest don't open until the afternoon midweek. A couple shut at weekends entirely, and one opens <em>only</em> at weekends. Turning up unchecked is how a Leeds soft play trip goes wrong.</p>
 
 <p>So this guide leads with where each place is and when it's actually open, and it's organised by area — Horsforth and Yeadon in the north-west, Pudsey and Farsley to the west, Morley to the south, Seacroft east, plus the inner ring and the city centre.</p>
@@ -503,8 +503,6 @@ export const posts: BlogPost[] = [
 
 <p><strong><a href="/soft-play/leeds/munchkins-soft-play-leeds">Munchkins Soft Play</a></strong> on Bank Avenue (4.3 from 271) is <strong>closed Tuesdays</strong>, and its weekend hours are very short — <strong>9am to 11.30am only</strong> on Saturday and Sunday. Weekday mornings are the real offer here.</p>
 
-<p><strong><a href="/soft-play/leeds/junglecatz-soft-play-leeds">Junglecatz Soft Play</a></strong> (4.4 from 189) is the inverse and the most restricted venue in the guide: <strong>weekends only</strong>, Saturday and Sunday 10am to 2pm, closed Monday through Friday.</p>
-
 <h2>East: Seacroft (LS14)</h2>
 <p><strong><a href="/soft-play/leeds/the-kidsplay-formerly-kidzplay">The Kidsplay</a></strong> on Limewood Road (4.1 from 690) is the dependable one — 9.30am to 6pm, seven days, no closed day and no split shifts. For east Leeds it's the equivalent of what Kids Club House offers in the north-west.</p>
 
@@ -533,7 +531,6 @@ export const posts: BlogPost[] = [
   <li><strong>Closed Tuesdays</strong> — Munchkins, Tumble Town</li>
   <li><strong>Closed Wednesdays</strong> — The Play Lounge</li>
   <li><strong>Weekdays only, shut all weekend</strong> — Jackaboos, Jigsaw Gyms</li>
-  <li><strong>Weekends only</strong> — Junglecatz (Sat/Sun, 10am–2pm)</li>
   <li><strong>Afternoon-only midweek</strong> — Jump Inc (from 3pm Tue–Thu), Flip Out (from 4pm Wed–Thu)</li>
   <li><strong>Very short weekend windows</strong> — Munchkins (9–11.30am Sat/Sun)</li>
   <li><strong>Closed Sundays</strong> — Heart Centre, Tiny Boo, Jigsaw Gyms, Jackaboos, Tumble Town</li>
@@ -573,7 +570,7 @@ export const posts: BlogPost[] = [
 <h2>Frequently asked questions</h2>
 
 <h3>How many soft play centres are there in Leeds?</h3>
-<p>We hold verified listings for 23 soft play and children's role-play centres across the Leeds postcode districts (LS1–LS20, LS26–LS28). That excludes nurseries and private members' gyms that appear in some directory listings but aren't drop-in play centres.</p>
+<p>We hold verified listings for 22 soft play and children's role-play centres across the Leeds postcode districts (LS1–LS20, LS26–LS28). That excludes nurseries and private members' gyms that appear in some directory listings but aren't drop-in play centres.</p>
 
 <h3>Which is the best-rated soft play in Leeds?</h3>
 <p>Kids Club House in Horsforth, at 4.8 from 1,454 reviews — the strongest combination of rating and review volume in the city. The Hidden Village on Call Lane and The Play Lounge in Morley also rate 4.8, from smaller samples of 172 and 57 reviews.</p>
@@ -582,7 +579,7 @@ export const posts: BlogPost[] = [
 <p>The Heart Centre and Tiny Boo in Headingley are open until 9pm Monday to Saturday, Flip Out Leeds until 9pm Wednesday to Sunday, and Gravity Active and Jump Inc until 8pm. Most other Leeds venues close between 2.30pm and 6pm.</p>
 
 <h3>Are any Leeds soft play centres closed during the week?</h3>
-<p>Several. RugRatz, Gravity Active and Yanki Doodlz are closed Mondays; Flip Out is closed Monday and Tuesday; Munchkins and Tumble Town are closed Tuesdays; The Play Lounge is closed Wednesdays. Jackaboos and Jigsaw Gyms are weekday-only and shut all weekend, while Junglecatz opens at weekends only.</p>
+<p>Several. RugRatz, Gravity Active and Yanki Doodlz are closed Mondays; Flip Out is closed Monday and Tuesday; Munchkins and Tumble Town are closed Tuesdays; The Play Lounge is closed Wednesdays. Jackaboos and Jigsaw Gyms are weekday-only and shut all weekend.</p>
 
 <h3>Which soft play in Leeds is best for toddlers and babies?</h3>
 <p>The Play Lounge in Morley is the only Leeds listing in our data that confirms a dedicated baby area alongside SEN-friendly facilities and sensory sessions. Kids Club House and Little Burrowers are also popular with under-fives, though we don't hold confirmed age-range data for them — check with the venue.</p>
@@ -592,7 +589,7 @@ export const posts: BlogPost[] = [
     faq: [
       {
         q: 'How many soft play centres are there in Leeds?',
-        a: "We hold verified listings for 23 soft play and children's role-play centres across the Leeds postcode districts (LS1–LS20, LS26–LS28). That excludes nurseries and private members' gyms that appear in some directory listings but aren't drop-in play centres.",
+        a: "We hold verified listings for 22 soft play and children's role-play centres across the Leeds postcode districts (LS1–LS20, LS26–LS28). That excludes nurseries and private members' gyms that appear in some directory listings but aren't drop-in play centres.",
       },
       {
         q: 'Which is the best-rated soft play in Leeds?',
@@ -604,7 +601,7 @@ export const posts: BlogPost[] = [
       },
       {
         q: 'Are any Leeds soft play centres closed during the week?',
-        a: 'Several. RugRatz, Gravity Active and Yanki Doodlz are closed Mondays; Flip Out is closed Monday and Tuesday; Munchkins and Tumble Town are closed Tuesdays; The Play Lounge is closed Wednesdays. Jackaboos and Jigsaw Gyms are weekday-only and shut all weekend, while Junglecatz opens at weekends only.',
+        a: 'Several. RugRatz, Gravity Active and Yanki Doodlz are closed Mondays; Flip Out is closed Monday and Tuesday; Munchkins and Tumble Town are closed Tuesdays; The Play Lounge is closed Wednesdays. Jackaboos and Jigsaw Gyms are weekday-only and shut all weekend.',
       },
       {
         q: 'Which soft play in Leeds is best for toddlers and babies?',
