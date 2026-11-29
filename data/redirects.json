@@ -8408,5 +8408,100 @@
     "source": "/soft-play/ipswich/the-wonder-wood",
     "destination": "/soft-play/norwich/the-wonder-wood",
     "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-dundee",
+    "destination": "/soft-play/dundee",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-stirling",
+    "destination": "/soft-play/stirling",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-coventry",
+    "destination": "/soft-play/coventry",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-milton-keynes",
+    "destination": "/soft-play/milton-keynes",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-oxford",
+    "destination": "/soft-play/oxford",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-cambridge",
+    "destination": "/soft-play/cambridge",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-reading",
+    "destination": "/soft-play",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-southampton",
+    "destination": "/soft-play/southampton",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-plymouth",
+    "destination": "/soft-play/plymouth",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-exeter",
+    "destination": "/soft-play/exeter",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-swindon",
+    "destination": "/soft-play/swindon",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-wolverhampton",
+    "destination": "/soft-play/wolverhampton",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-stoke-on-trent",
+    "destination": "/soft-play/stoke",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-derby",
+    "destination": "/soft-play/derby",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-chester",
+    "destination": "/soft-play/chester",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-preston",
+    "destination": "/soft-play",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-middlesbrough",
+    "destination": "/soft-play",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-peterborough",
+    "destination": "/soft-play/peterborough",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-northampton",
+    "destination": "/soft-play/northampton",
+    "permanent": true
   }
 ]
