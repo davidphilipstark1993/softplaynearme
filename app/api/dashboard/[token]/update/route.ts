@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { getPool } from '@/lib/pool'
+import { refreshOnsGeography } from '@/lib/onsGeography'
 
 // ── In-memory rate limiter: 30 saves per hour per token ──────────────────────
 const rateLimits = new Map<string, { count: number; resetAt: number }>()
@@ -254,11 +255,14 @@ export async function POST(
     set('updated_at', new Date().toISOString())
     values.push(city_slug, venue_slug)
 
-    await client.query(
+    const updated = await client.query(
       `UPDATE venues SET ${updates.join(', ')}
-       WHERE city_slug = $${idx++} AND slug = $${idx++}`,
+       WHERE city_slug = $${idx++} AND slug = $${idx++}
+       RETURNING id`,
       values
     )
+    // A changed postcode can move the venue to another county page.
+    if (body.postcode !== undefined && updated.rows[0]) await refreshOnsGeography(client, updated.rows[0].id)
 
     return NextResponse.json({ success: true })
   } catch (err) {

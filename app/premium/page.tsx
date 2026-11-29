@@ -8,7 +8,7 @@ import { CheckCircle2, Sparkles } from 'lucide-react'
 const TITLE = 'Go Premium'
 const SOCIAL_TITLE = 'Go Premium | Soft Play Near Me'
 const DESCRIPTION =
-  'Upgrade to Premium on Soft Play Near Me — Verified badge, featured placement, and lead notifications for £24.99/month by Direct Debit.'
+  'Upgrade to Premium on Soft Play Near Me: featured placement in your city, lead notifications and extra photos for £24.99/month by Direct Debit.'
 const URL = 'https://www.softplaynearme.co.uk/premium'
 
 export const metadata: Metadata = {
@@ -37,7 +37,6 @@ interface PremiumPageProps {
 }
 
 const BENEFITS = [
-  'Verified badge on your listing',
   'Featured placement in your city',
   'Lead notifications by email',
   'Extra photos',
@@ -62,7 +61,7 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
             <Sparkles className="w-4 h-4" /> Premium
           </p>
           <h1 className="text-3xl sm:text-4xl font-bold mb-4 leading-tight">
-            Get Verified &amp; Get Leads
+            Get Featured &amp; Get Leads
           </h1>
           <p className="text-purple-100 text-lg max-w-lg mx-auto">
             £24.99/month by Direct Debit — a rolling month-to-month contract, cancel any time.

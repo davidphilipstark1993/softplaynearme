@@ -137,6 +137,11 @@ export function PremiumSignupForm({
         </div>
       )}
 
+      <p className="text-xs text-slate-500">
+        By continuing you agree to our{' '}
+        <a href="/terms" className="underline hover:text-slate-700">terms of use</a>, including how billing and cancellation work.
+      </p>
+
       <button
         type="submit"
         disabled={loading}

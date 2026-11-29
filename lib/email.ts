@@ -267,7 +267,7 @@ export async function sendPremiumActivatedEmail(opts: PremiumActivatedEmailOptio
 
   <div style="background:#fff;border-radius:12px;padding:24px;border:1px solid #e2e8f0;margin-bottom:16px">
     <p style="font-size:14px;color:#334155;margin:0 0 12px">Hi ${opts.ownerName},</p>
-    <p style="font-size:14px;color:#334155;margin:0 0 12px">Your Premium subscription for <strong>${opts.venueName}</strong> is now active — ${priceLine} by Direct Debit. You&#x27;ll see the Verified badge, featured placement, and lead notifications live on your listing already.</p>
+    <p style="font-size:14px;color:#334155;margin:0 0 12px">Your Premium subscription for <strong>${opts.venueName}</strong> is now active — ${priceLine} by Direct Debit. Featured placement and lead notifications are live on your listing already.</p>
     <p style="font-size:14px;color:#334155;margin:0">You&#x27;re covered by the Direct Debit Guarantee, and you can cancel any time from your dashboard.</p>
   </div>
 
