@@ -166,6 +166,7 @@ export function Footer({ minimal = false }: FooterProps) {
               <li><Link href="/about" className="hover:text-white transition-colors">About Us</Link></li>
               <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
               <li><Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
+              <li><Link href="/terms" className="hover:text-white transition-colors">Terms of Use</Link></li>
             </ul>
             <div className="mt-6 pt-6 border-t border-slate-800">
               <p className="text-sm text-slate-300 font-medium mb-2">Own a soft play?</p>

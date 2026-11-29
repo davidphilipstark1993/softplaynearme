@@ -18,6 +18,7 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import pg from 'pg'
+import { ensureOnsColumns, fillOns } from './lib/ons-fill.mjs'
 
 const { Pool } = pg
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
@@ -45,6 +46,14 @@ async function main() {
 
   const pool = new Pool({ connectionString: DB_URL, ssl: { rejectUnauthorized: false } })
   const client = await pool.connect()
+  // County pages need each venue's ONS area; fill new venues and changed postcodes first.
+  // A postcodes.io outage must not block the rebuild.
+  try {
+    await ensureOnsColumns(client)
+    await fillOns(client)
+  } catch (e) {
+    console.warn('ONS geography fill skipped:', e.message)
+  }
 
   // Fetch all non-closed, active venues. is_active (added in phase 6-01) is the
   // real public-visibility switch — the live site filters on it everywhere, so
