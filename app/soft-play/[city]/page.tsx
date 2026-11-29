@@ -28,7 +28,7 @@ import { formatAddressLine } from '@/lib/sanitize'
 import { FilterSidebar, ActiveFilterBar } from '@/components/search/FilterSidebar'
 import { NewsletterSignup } from '@/components/newsletter/NewsletterSignup'
 import { AdSlot } from '@/components/ads/AdSlot'
-import { isSoftPlayVenueType, VISIBLE_VENUE_TYPES, visibleVenueTypeSql } from '@/lib/venueTypes'
+import { isSoftPlayVenueType, isVisibleVenueType, VISIBLE_VENUE_TYPES, visibleVenueTypeSql } from '@/lib/venueTypes'
 import { getCardQuote, formatLastVerified } from '@/lib/venueCardText'
 import { isVerified } from '@/lib/plans'
 import { FeaturedImpression } from '@/components/venue/FeaturedImpression'
@@ -47,6 +47,7 @@ import { VenueCardFacts } from '@/components/venue/VenueCardFacts'
 import { VenueComparisonTable } from '@/components/location/VenueComparisonTable'
 import { HubGuide, NearbyHubs } from '@/components/location/HubGuide'
 import { NearTown } from '@/components/location/NearTown'
+import { COUNTIES, countyFor, countyPath } from '@/lib/counties'
 import { hubCentre, rankNearest, THIN_HUB_MAX_VENUES, NEAREST_MAX_MILES, NEAREST_SHOW, type NearestCandidate } from '@/lib/nearestVenues'
 import { getHubGuide, buildDataGuide, buildGuideTitle, buildAnswerFirst, composeGuideFaqs } from '@/lib/hubGuides'
 import { listingBoost } from '@/lib/ownerData'
@@ -208,6 +209,8 @@ interface Venue {
   plan?: string
   plan_status?: string
   claimed_by_owner?: boolean
+  ons_district?: string | null
+  ons_county?: string | null
 }
 
 interface VenueFilters {
@@ -252,6 +255,8 @@ function staticToDisplayVenue(sv: StaticVenue): Venue {
     last_verified_at: sv.lastVerified || undefined,
     featured: sv.featured ?? false,
     venue_type: sv.venueType ?? null,
+    ons_district: sv.onsDistrict ?? null,
+    ons_county: sv.onsCounty ?? null,
   }
 }
 
@@ -576,6 +581,14 @@ export default async function CityPage({ params, searchParams }: PageProps) {
     (f) => (f.slug !== 'open-now' || openNowAvailable) && (!guideHub || !(f.slug in filterSupport) || filterSupport[f.slug] >= 2)
   )
   const nearbyCities = cityConfig ? getNearbyCities(city) : []
+  // County pages holding at least 2 of this hub's venues (a hub can straddle a county line).
+  const countyHits = new Map<string, number>()
+  for (const v of allCityVenues) {
+    const c = isVisibleVenueType(v.venue_type) ? countyFor(v) : undefined
+    if (c) countyHits.set(c.slug, (countyHits.get(c.slug) ?? 0) + 1)
+  }
+  const hubCounties = COUNTIES.filter((c) => (countyHits.get(c.slug) ?? 0) >= 2)
+    .sort((a, b) => (countyHits.get(b.slug) ?? 0) - (countyHits.get(a.slug) ?? 0))
 
   // Pagination — see VENUES_PER_PAGE above for why. Clamp to the real last
   // page so an out-of-range ?page= doesn't render an empty grid.
@@ -1326,6 +1339,21 @@ export default async function CityPage({ params, searchParams }: PageProps) {
                   <Link key={area} href={href}>
                     <Badge variant="outline" className="hover:bg-purple-50 hover:border-purple-300 cursor-pointer py-1.5 px-3">
                       {area}
+                    </Badge>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {hubCounties.length > 0 && (
+            <section aria-labelledby="county-pages-heading" className="mt-12">
+              <h2 id="county-pages-heading" className="text-xl font-semibold mb-4">Soft play across the county</h2>
+              <div className="flex flex-wrap gap-2">
+                {hubCounties.map((c) => (
+                  <Link key={c.slug} href={countyPath(c.slug)}>
+                    <Badge variant="outline" className="hover:bg-purple-50 hover:border-purple-300 cursor-pointer py-1.5 px-3">
+                      Soft play in {c.name}
                     </Badge>
                   </Link>
                 ))}

@@ -1,4 +1,5 @@
 import { cities, filters } from '@/lib/venues'
+import { COUNTIES, countyPath } from '@/lib/counties'
 import { HUBS, HUB_SLUGS, hubPath } from '@/lib/categoryHubs'
 import { blogPosts } from '@/lib/blogPosts'
 import { getVenueCounts } from '@/lib/venueCounts'
@@ -63,6 +64,12 @@ export async function GET() {
     'Venues listed only where we hold evidence for the category: a facility the venue lists, an age range it states, or the venue\'s own name.',
     '',
     ...HUB_SLUGS.map((s) => `- [${HUBS[s].h1.replace(/ Near You$/, '')}](${SITE}${hubPath(s)})`),
+    '',
+    '## County pages',
+    '',
+    'Venues grouped by local council area. County membership comes from ONS geography for each venue\'s postcode, not from the town page it is listed under.',
+    '',
+    ...COUNTIES.map((c) => `- [Soft play in ${c.name}](${SITE}${countyPath(c.slug)})`),
     '',
     '## Filtered lists',
     '',
