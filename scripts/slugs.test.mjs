@@ -41,6 +41,7 @@ const live = new Set([
   ...new Set(venues.map((v) => `/soft-play/${v.townSlug}`)),
   ...readJson('data/cities.json').flatMap((c) => FILTERS.map((f) => `/soft-play/${c.slug}/${f}`)),
   ...blogSlugs,
+  '/soft-play', // the all-towns index: where retired guides for towns with no hub go
 ])
 const bySource = new Map(redirects.map((r) => [r.source, r.destination]))
 
