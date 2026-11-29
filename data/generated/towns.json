@@ -122,8 +122,8 @@
   {
     "name": "Blackpool",
     "slug": "blackpool",
-    "venueCount": 10,
-    "avgRating": "4.5"
+    "venueCount": 11,
+    "avgRating": "4.4"
   },
   {
     "name": "Bognor Regis",
@@ -134,13 +134,13 @@
   {
     "name": "Bolton",
     "slug": "bolton",
-    "venueCount": 29,
+    "venueCount": 28,
     "avgRating": "4.3"
   },
   {
     "name": "Bournemouth",
     "slug": "bournemouth",
-    "venueCount": 28,
+    "venueCount": 25,
     "avgRating": "4.5"
   },
   {
@@ -572,7 +572,7 @@
   {
     "name": "Ipswich",
     "slug": "ipswich",
-    "venueCount": 17,
+    "venueCount": 16,
     "avgRating": "4.5"
   },
   {
@@ -722,7 +722,7 @@
   {
     "name": "Newcastle",
     "slug": "newcastle",
-    "venueCount": 32,
+    "venueCount": 26,
     "avgRating": "4.3"
   },
   {

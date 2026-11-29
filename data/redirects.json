@@ -121,7 +121,7 @@
   },
   {
     "source": "/soft-play/blackpool/phantom-winger-wacky-warehouse-blackpool",
-    "destination": "/soft-play/bolton/phantom-winger-wacky-warehouse",
+    "destination": "/soft-play/blackpool/phantom-winger-wacky-warehouse",
     "permanent": true
   },
   {
@@ -202,11 +202,6 @@
   {
     "source": "/soft-play/ipswich/adventure-island-play-park",
     "destination": "/soft-play/norwich/adventure-island-play-park",
-    "permanent": true
-  },
-  {
-    "source": "/soft-play/norwich/the-wonder-wood",
-    "destination": "/soft-play/ipswich/the-wonder-wood",
     "permanent": true
   },
   {
@@ -546,7 +541,7 @@
   },
   {
     "source": "/soft-play/edinburgh/sure-start-children-s-centre-edinburgh",
-    "destination": "/soft-play/newcastle/sure-start-children-s-centre",
+    "destination": "/soft-play/newcastle/galafield-family-hub",
     "permanent": true
   },
   {
@@ -2056,7 +2051,7 @@
   },
   {
     "source": "/soft-play/bolton/phantom-winger-wacky-warehouse-bolton",
-    "destination": "/soft-play/bolton/phantom-winger-wacky-warehouse",
+    "destination": "/soft-play/blackpool/phantom-winger-wacky-warehouse",
     "permanent": true
   },
   {
@@ -2601,7 +2596,7 @@
   },
   {
     "source": "/soft-play/newcastle/sure-start-children-s-centre-newcastle",
-    "destination": "/soft-play/newcastle/sure-start-children-s-centre",
+    "destination": "/soft-play/newcastle/galafield-family-hub",
     "permanent": true
   },
   {
@@ -4596,7 +4591,7 @@
   },
   {
     "source": "/soft-play/bolton/phantom-winger-wacky-warehouse-blackpool",
-    "destination": "/soft-play/bolton/phantom-winger-wacky-warehouse",
+    "destination": "/soft-play/blackpool/phantom-winger-wacky-warehouse",
     "permanent": true
   },
   {
@@ -5341,7 +5336,7 @@
   },
   {
     "source": "/soft-play/newcastle/sure-start-children-s-centre-edinburgh",
-    "destination": "/soft-play/newcastle/sure-start-children-s-centre",
+    "destination": "/soft-play/newcastle/galafield-family-hub",
     "permanent": true
   },
   {
@@ -8397,6 +8392,21 @@
   {
     "source": "/soft-play/wolverhampton/luxe-soft-play-hire-wolverhampton-birmingham",
     "destination": "/soft-play/wolverhampton",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/newcastle/sure-start-children-s-centre",
+    "destination": "/soft-play/newcastle/galafield-family-hub",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/phantom-winger-wacky-warehouse",
+    "destination": "/soft-play/blackpool/phantom-winger-wacky-warehouse",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/ipswich/the-wonder-wood",
+    "destination": "/soft-play/norwich/the-wonder-wood",
     "permanent": true
   }
 ]
