@@ -8,6 +8,7 @@ import { getVenueCounts, formatVenueTotal } from '@/lib/venueCounts'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { buildBreadcrumbSchema } from '@/lib/schema'
 import { HUBS, HUB_SLUGS, hubPath } from '@/lib/categoryHubs'
+import { COUNTIES, countyPath } from '@/lib/counties'
 
 export const revalidate = 3600
 
@@ -45,6 +46,16 @@ export default async function SoftPlayIndex() {
             </span>
           ))}
         </p>
+        <section className="mb-10 rounded-lg border border-slate-200 bg-white p-5">
+          <h2 className="text-lg font-semibold mb-3">Soft play by county</h2>
+          <ul className="grid sm:grid-cols-2 md:grid-cols-4 gap-2">
+            {COUNTIES.map((c) => (
+              <li key={c.slug}>
+                <Link href={countyPath(c.slug)} className="text-purple-700 hover:underline">Soft play in {c.name}</Link>
+              </li>
+            ))}
+          </ul>
+        </section>
         {groups.map(([county, list]) => (
           <section key={county} className="mb-8">
             <h2 className="text-lg font-semibold mb-3">{county}</h2>

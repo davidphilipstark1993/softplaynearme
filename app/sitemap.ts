@@ -10,6 +10,8 @@ import { totalPagesFor, hubPagePath } from '@/lib/pagination'
 import { getHubGuide, minFilterVenues } from '@/lib/hubGuides'
 import { getLondonAreaHubs, londonAreaPath } from '@/lib/londonAreaHubs'
 import { HUB_SLUGS, hubPath } from '@/lib/categoryHubs'
+import { COUNTIES, MIN_COUNTY_VENUES, countyFor, countyPath } from '@/lib/counties'
+import { isVisibleVenueType } from '@/lib/venueTypes'
 
 // Paths that 301 elsewhere (data/redirects.json, served by proxy.ts) are never
 // listed — submitting a URL that immediately redirects is the same mixed signal as
@@ -61,6 +63,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const addedVenueKeys = new Set<string>()
   const cityLastMod = new Map<string, Date>()
   let dbAvailable = false
+  // County pages (lib/counties.ts): listed only with enough indexable venues, same rule as the page.
+  const countyVenues = new Map<string, number>()
+  const countyLastMod = new Map<string, Date>()
   const bumpCity = (citySlug: string, d: Date | undefined) => {
     const merged = later(cityLastMod.get(citySlug), d)
     if (merged) cityLastMod.set(citySlug, merged)
@@ -75,7 +80,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       let result
       try {
         result = await client.query(`
-          SELECT city_slug, slug, updated_at, completeness_score, venue_type
+          SELECT city_slug, slug, updated_at, completeness_score, venue_type, ons_district, ons_county
           FROM venues
           WHERE is_active = true
         `)
@@ -95,6 +100,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
         const score = venue.completeness_score ?? 100 // unknown → include
         if (!isVenueIndexable(score, venue.venue_type)) continue // same rule as the page's noindex
+        const county = isVisibleVenueType(venue.venue_type) ? countyFor(venue) : undefined
+        if (county) {
+          countyVenues.set(county.slug, (countyVenues.get(county.slug) ?? 0) + 1)
+          const merged = later(countyLastMod.get(county.slug), updated)
+          if (merged) countyLastMod.set(county.slug, merged)
+        }
 
         const listed = `/soft-play/${venue.city_slug}/${venue.slug}`
         const moved = redirectFor(listed)
@@ -232,6 +243,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/pricing`, changeFrequency: 'monthly', priority: 0.5 },
     // National category hubs (Phase 5)
     ...HUB_SLUGS.map((s) => ({ url: `${baseUrl}${hubPath(s)}`, lastModified: siteLastMod, changeFrequency: 'weekly' as const, priority: 0.8 })),
+    // County pages. Without the DB we can't count their venues, so list them all (each has 30+).
+    ...COUNTIES.filter((c) => !dbAvailable || (countyVenues.get(c.slug) ?? 0) >= MIN_COUNTY_VENUES).map((c) => ({
+      url: `${baseUrl}${countyPath(c.slug)}`,
+      lastModified: countyLastMod.get(c.slug),
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    })),
   ]
 
   return [...topLevel, ...blogEntries, ...hubEntries, ...londonAreaEntries, ...venueEntries]

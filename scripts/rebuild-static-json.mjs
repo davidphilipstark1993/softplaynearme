@@ -60,7 +60,7 @@ async function main() {
       has_sen_sessions, has_role_play, has_multi_level_play,
       google_maps_url, google_place_id, category, notes,
       last_verified_at, price_from, price_to, pricing_hint,
-      main_image_url, featured, venue_type
+      main_image_url, featured, venue_type, ons_district, ons_county
     FROM venues
     WHERE status IS DISTINCT FROM 'closed_permanently'
       AND is_active = true
@@ -144,6 +144,9 @@ async function main() {
       featured: Boolean(v.featured),
       // See lib/venueTypes.ts — null/'indoor' means genuine soft play.
       venueType: v.venue_type || 'indoor',
+      // ONS local authority (scripts/migrations/phase19-01), used by county pages.
+      onsDistrict: v.ons_district || null,
+      onsCounty: v.ons_county || null,
       lastVerified: v.last_verified_at
         ? localDate(v.last_verified_at)
         : (existing.lastVerified || ''),
