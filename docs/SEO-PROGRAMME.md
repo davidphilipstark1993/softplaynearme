@@ -75,13 +75,26 @@ Data fix applied: `scripts/migrations/phase19-01-price-to-from-notes.mjs` filled
 Results (live DB, 30 Nov 2026): /soft-play-prices lists 44 centres, /role-play-centres 52 venues in 33 towns,
 /trampoline-parks 36 parks in 28 towns. The sitemap lists 1,894 indexable URLs.
 
+## PR #46 merge (30 Nov 2026)
+
+- [x] Merged main into #46 (13 conflicts) and ported county pages, category hubs, prices, search and /admin/seo to `lib/indexing.ts`
+- [x] `phase18-02` (additive schema) applied **before** the deploy, so the new columns existed when the code went live
+- [x] `gone.json` / `redirects.json` regenerated with the 24 Nov GSC export: 84 retired URLs with clicks 301 to their hub
+- [x] Merged as #46, deployed, then `phase18-01 --execute`: 409 retired, 37 reclassified, 4 merged, 213 placeholder images nulled. Backup in `scripts/output/backups/` (gitignored, local only)
+- [x] Static export rebuilt from the cleaned DB
+- [ ] 114 "review"-tier off-category venues: still need a decision (from #46)
+
+## Wave 2 (branch `seo/wave2-cafe-pages`)
+
+- [x] `/soft-play/{city}/with-cafe` filter pages on the #46 rules (indexable with an indexable hub and ≥3 matching venues). Intro, details and FAQs come from the venues on the page (`lib/filterIntro.ts`)
+- [x] City hubs link to the café page only when it is indexable. Sitemap, admin matrix and venue counts include it
+- [x] `phase19-02`: retired "Admiral Casino: York" (an adult slots venue listed as soft play). The URL returns 410, and its old slugs 301 to the York hub
+
 ## Backlog (not yet supportable or not started)
 
 - Location pages for cheap / free / adults-free / open-Sunday / membership: blocked on data.
-- Per-city café, outdoor-play and wheelchair pages: café (33 cities ≥3) is viable after #46's
-  filter-page rules land. Build it on top of #46's `lib/indexing.ts`, not before.
-- Venue enrichment at scale: run #46's `scripts/enrichment/scrape-venue-facts.mjs` once merged
-  (robots-aware, rate-limited, writes to a review queue).
+- Per-city outdoor-play and wheelchair pages: not yet. The outdoor flag looks noisy (Cardiff 17, Norwich 13 from keyword extraction). Verify it through the enrichment queue first.
+- Venue enrichment at scale: `scripts/enrichment/scrape-venue-facts.mjs` (merged with #46) writes to a review queue. Approving facts needs a human pass in `review-queue.mjs`.
 - Blog clusters from the brief (babies, money, parties, SEN, practical, alternatives): each article
   needs per-venue source checks like `lib/blogPostsSocks.ts`. Budget about one researched article per session.
 - Seasonal guides: February half-term needs per-council dates. Do not publish without them.

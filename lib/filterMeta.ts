@@ -9,7 +9,7 @@
  */
 import { rankTopRated, MIN_REVIEWS_FOR_TOP_RATED, type StatsVenue } from './cityStats'
 
-export type DataFilterSlug = 'toddler' | 'birthday-parties' | 'sen-friendly'
+export type DataFilterSlug = 'toddler' | 'birthday-parties' | 'sen-friendly' | 'with-cafe'
 
 interface FilterPhrases {
   /** Page title stem, e.g. "Toddler Soft Play" */
@@ -30,6 +30,11 @@ const PHRASES: Record<DataFilterSlug, FilterPhrases> = {
     titleStem: 'Soft Play Birthday Parties',
     descriptor: 'that host birthday parties',
     introPredicate: 'host birthday parties',
+  },
+  'with-cafe': {
+    titleStem: 'Soft Play with a Café',
+    descriptor: 'with a café',
+    introPredicate: 'have a café',
   },
   'sen-friendly': {
     titleStem: 'SEN-Friendly Soft Play',

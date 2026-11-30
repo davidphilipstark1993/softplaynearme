@@ -53,3 +53,27 @@ test('seasonal: upcoming moments roll over the year end and are sorted', { skip 
   for (let i = 1; i < list.length; i++) assert.ok(list[i].daysToStart >= list[i - 1].daysToStart)
   assert.ok(list.every((m) => m.daysToStart <= 60))
 })
+
+test('café filter pages: intro, details and FAQs come only from the listed venues', { skip }, async () => {
+  const { buildFilterSections } = await import('../lib/filterIntro.ts')
+  const venues = [
+    { name: 'Alpha Play', cafe: true, toddler_area: true },
+    { name: 'Beta Play', cafe: true, parties: true },
+    { name: 'Gamma Play', cafe: true },
+  ]
+  const s = buildFilterSections('with-cafe', 'Testtown', venues, 10)
+  assert.equal(s.intro, '3 of the 10 soft play venues we list in Testtown have a café: Alpha Play, Beta Play and Gamma Play.')
+  assert.ok(s.details.some((d) => d === 'Alpha Play also has a separate toddler area.'))
+  assert.ok(s.details.some((d) => d === 'Beta Play also hosts birthday parties.'))
+  // The generic "which has a café" line is pointless on a page where every venue has one.
+  assert.ok(!s.details.some((d) => /All of them have a café/.test(d)))
+  assert.ok(!s.faqs.some((f) => /has a café\?$/.test(f.question)))
+  for (const f of s.faqs) assert.ok(f.answer.includes('Play'), f.question)
+})
+
+test('café filter pages: title and description are built from the town’s own count', { skip }, async () => {
+  const { buildFilterMeta } = await import('../lib/filterMeta.ts')
+  const m = buildFilterMeta('with-cafe', 'York', 'North Yorkshire', [], 0)
+  assert.match(m.title, /^Soft Play with a Café in York/)
+  assert.ok(m.description.length <= 160)
+})

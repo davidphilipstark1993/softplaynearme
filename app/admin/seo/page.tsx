@@ -26,7 +26,7 @@ const FACILITIES: { key: string; label: string; test: (r: Row) => boolean; live?
   { key: 'parties', label: 'Parties', test: (r) => r.parties === true, live: 'birthday-parties' },
   { key: 'toddler', label: 'Toddler area', test: (r) => r.toddler_area === true, live: 'toddler' },
   { key: 'sen', label: 'SEN', test: (r) => r.sen_friendly === true || r.has_sen_sessions === true, live: 'sen-friendly' },
-  { key: 'cafe', label: 'Café', test: (r) => r.cafe === true },
+  { key: 'cafe', label: 'Café', test: (r) => r.cafe === true, live: 'with-cafe' },
   { key: 'baby', label: 'Baby / under-1s', test: (r) => r.baby_area === true || r.under_1s === true || r.has_under_1s === true },
   { key: 'outdoor', label: 'Outdoor play', test: (r) => r.outdoor_play === true || r.has_outdoor_play === true },
   { key: 'wheelchair', label: 'Wheelchair access', test: (r) => r.wheelchair_access === true || r.disabled_access === true },

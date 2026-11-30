@@ -209,7 +209,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       // thin venue pages are excluded above.
       if (filter.slug === 'open-now') continue
       // Same rule as the filter page's robots tag (lib/indexing.ts).
-      if (!filterIndexableFromCounts(counts, hubStates, city, filter.slug as 'toddler' | 'birthday-parties' | 'sen-friendly')) continue
+      if (!filterIndexableFromCounts(counts, hubStates, city, filter.slug as 'toddler' | 'birthday-parties' | 'sen-friendly' | 'with-cafe')) continue
 
       hubEntries.push({
         url: `${baseUrl}/soft-play/${city}/${filter.slug}`,

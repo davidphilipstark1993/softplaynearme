@@ -30,7 +30,7 @@ export interface VenueCounts {
   byCity: Record<string, number>
   /** Venues shown in a hub's "Nearby" section rather than its main list. */
   nearbyByCity: Record<string, number>
-  /** Main-list venues per hub that match each path filter (/toddler, /birthday-parties, /sen-friendly). */
+  /** Main-list venues per hub that match each path filter (/toddler, /birthday-parties, /sen-friendly, /with-cafe). */
   filterCountsByCity: Record<string, FilterCounts>
   source: 'db' | 'static'
 }
@@ -39,9 +39,10 @@ export interface FilterCounts {
   toddler: number
   'birthday-parties': number
   'sen-friendly': number
+  'with-cafe': number
 }
 
-const emptyFilterCounts = (): FilterCounts => ({ toddler: 0, 'birthday-parties': 0, 'sen-friendly': 0 })
+const emptyFilterCounts = (): FilterCounts => ({ toddler: 0, 'birthday-parties': 0, 'sen-friendly': 0, 'with-cafe': 0 })
 
 interface CountableVenue {
   id?: number | null
@@ -49,6 +50,7 @@ interface CountableVenue {
   toddler_area?: boolean | null
   parties?: boolean | null
   sen_friendly?: boolean | null
+  cafe?: boolean | null
 }
 
 /** One pass over venues -> every number this module reports. */
@@ -72,6 +74,7 @@ function tally(rows: Array<CountableVenue & { city_slug: string }>, source: 'db'
     if (r.toddler_area) f.toddler++
     if (r.parties) f['birthday-parties']++
     if (r.sen_friendly) f['sen-friendly']++
+    if (r.cafe) f['with-cafe']++
   }
   return { total: sumCounts(byCity) + sumCounts(nearbyByCity), byCity, nearbyByCity, filterCountsByCity, source }
 }
@@ -83,7 +86,7 @@ function publicCitySlugs(): string[] {
 function staticRows(slug: string) {
   return getStaticVenuesByTown(slug)
     .filter((v) => isVisibleVenueType(v.venueType))
-    .map((v) => ({ city_slug: slug, id: v.id, postcode: v.postcode, toddler_area: v.toddlerArea, parties: v.parties, sen_friendly: v.senFriendly }))
+    .map((v) => ({ city_slug: slug, id: v.id, postcode: v.postcode, toddler_area: v.toddlerArea, parties: v.parties, sen_friendly: v.senFriendly, cafe: v.cafe }))
 }
 
 function staticCounts(): VenueCounts {
@@ -99,7 +102,7 @@ export const getVenueCounts = cache(async (): Promise<VenueCounts> => {
   try {
     const pool = getPool()
     const { rows } = await pool.query<CountableVenue & { city_slug: string }>(
-      `SELECT v.id, v.city_slug, v.postcode, v.toddler_area, v.parties, v.sen_friendly
+      `SELECT v.id, v.city_slug, v.postcode, v.toddler_area, v.parties, v.sen_friendly, v.cafe
          FROM venues v
         WHERE v.is_active = true AND ${visibleVenueTypeSql()} AND v.city_slug IS NOT NULL`
     )
@@ -126,7 +129,7 @@ export const getCityVenueCount = cache(async (citySlug: string): Promise<number>
   try {
     const pool = getPool()
     const { rows } = await pool.query<CountableVenue & { city_slug: string }>(
-      `SELECT v.id, v.city_slug, v.postcode, v.toddler_area, v.parties, v.sen_friendly
+      `SELECT v.id, v.city_slug, v.postcode, v.toddler_area, v.parties, v.sen_friendly, v.cafe
          FROM venues v
         WHERE v.city_slug = $1 AND v.is_active = true AND ${visibleVenueTypeSql()}`,
       [citySlug]

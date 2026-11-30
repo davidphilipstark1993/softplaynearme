@@ -118,6 +118,7 @@ async function getFilteredVenues(citySlug: string, filterSlug: FilterSlug): Prom
   if (filterSlug === 'toddler') filtered = staticVenues.filter((v) => v.toddlerArea)
   else if (filterSlug === 'birthday-parties') filtered = staticVenues.filter((v) => v.parties)
   else if (filterSlug === 'sen-friendly') filtered = staticVenues.filter((v) => v.senFriendly)
+  else if (filterSlug === 'with-cafe') filtered = staticVenues.filter((v) => v.cafe)
 
   const venues = filtered.map((v) => ({
     id: v.id ?? 0,
@@ -180,7 +181,7 @@ export async function FilterPageContent({ citySlug, filterSlug }: FilterPageCont
   // live URL (a thin hub merged into a bigger one redirects: lib/indexing.ts).
   const [hubStates, venueCounts] = await Promise.all([getHubStates(), getVenueCounts()])
   const nearbyCities = getNearbyCities(citySlug)
-    .filter((c) => filterSlug === 'open-now' || filterIndexableFromCounts(venueCounts, hubStates, c.slug, filterSlug as 'toddler' | 'birthday-parties' | 'sen-friendly'))
+    .filter((c) => filterSlug === 'open-now' || filterIndexableFromCounts(venueCounts, hubStates, c.slug, filterSlug as Exclude<FilterSlug, 'open-now'>))
     .slice(0, 6)
   const hubLink = hubHref(citySlug, hubStates)
 
@@ -232,7 +233,9 @@ export async function FilterPageContent({ citySlug, filterSlug }: FilterPageCont
       ? <PartyPopper className="w-3 h-3" />
       : filterSlug === 'sen-friendly'
         ? <Heart className="w-3 h-3" />
-        : null
+        : filterSlug === 'with-cafe'
+          ? <Coffee className="w-3 h-3" />
+          : null
 
   // One venue card, shared by the main grid and the nearby-towns grids.
   const renderCard = (venue: FilterVenue, index: number) => {
@@ -331,8 +334,8 @@ export async function FilterPageContent({ citySlug, filterSlug }: FilterPageCont
                   </Badge>
                 )}
                 {venue.cafe && (
-                  <Badge variant="outline" className="text-xs gap-1">
-                    <Coffee className="w-3 h-3" /> Cafe
+                  <Badge variant="outline" className={`text-xs gap-1 ${filterSlug === 'with-cafe' ? content.badgeClasses : ''}`}>
+                    <Coffee className="w-3 h-3" /> Café
                   </Badge>
                 )}
                 {venue.parking && (
