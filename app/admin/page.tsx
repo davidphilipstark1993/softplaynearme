@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useCallback } from 'react'
 import Link from 'next/link'
-import { Mail, Users, Building2, FileCheck2, BarChart3, Megaphone } from 'lucide-react'
+import { Mail, Users, Building2, FileCheck2, BarChart3, Megaphone, Search } from 'lucide-react'
 import { AdminUnavailable } from '@/components/admin/AdminUnavailable'
 
 const SECTIONS = [
@@ -13,6 +13,7 @@ const SECTIONS = [
   { href: '/admin/claims', label: 'Claims (legacy)', desc: 'Older claims and Premium sign-ups', icon: FileCheck2 },
   { href: '/admin/ads', label: 'Advertisements', desc: 'Cross-promote your other sites: adverts, placements, analytics', icon: Megaphone },
   { href: '/admin/insights', label: 'Insights', desc: 'Monthly stats, renewals, slipping listings', icon: BarChart3 },
+  { href: '/admin/seo', label: 'SEO', desc: 'Indexable pages, data completeness, specialist-page eligibility, seasonal queue, GSC CSV', icon: Search },
 ]
 
 export default function AdminHomePage() {

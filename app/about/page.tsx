@@ -82,7 +82,7 @@ export default function AboutPage() {
 
           <h2 id="corrections" className="text-xl font-semibold mt-8">Corrections</h2>
           <p className="text-slate-600">
-            If something on a listing is wrong, or a venue has closed, use the &quot;Report an issue&quot; link at the bottom of the venue&apos;s page, or <Link href="/contact" className="text-purple-600 hover:underline">contact us</Link> and choose &quot;Report an error&quot;. We check reports against the venue&apos;s own website or with the venue, then update the page. Venue owners can fix their own listing straight away by claiming it (below).
+            If something on a listing is wrong, or a venue has closed, use the &quot;Report an issue&quot; link at the bottom of the venue&apos;s page, or <Link href="/contact" className="text-purple-600 hover:underline">contact us</Link> and choose &quot;Report an error&quot;. We check reports against the venue&apos;s own website or with the venue, then update the page. Our <Link href="/editorial-policy" className="text-purple-600 hover:underline">editorial policy</Link> explains how guides and comparison pages are researched. Venue owners can fix their own listing straight away by claiming it (below).
           </p>
 
           <h2 className="text-xl font-semibold mt-8">For venue owners</h2>

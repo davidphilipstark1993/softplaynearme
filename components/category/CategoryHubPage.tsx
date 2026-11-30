@@ -25,9 +25,9 @@ async function getHubVenues(slug: HubSlug): Promise<HubVenue[]> {
       const { rows } = await getPool().query(
         `SELECT name, slug, city_slug, city, town, rating, reviews_count, venue_type, completeness_score,
                 toddler_area, baby_area, under_1s, has_under_1s, sen_friendly, has_sen_sessions, parties, cafe,
-                age_range_min, age_range_max, price_from, prebooking_required
+                age_range_min, age_range_max, price_from, prebooking_required, role_play, has_role_play, role_play_area
            FROM venues v
-          WHERE v.is_active = true AND ${visibleVenueTypeSql('v')}`,
+          WHERE v.is_active = true AND ${hub.anyVenueType ? 'true' : visibleVenueTypeSql('v')}`,
       )
       return rows.filter((v) => isVenueIndexable(Number(v.completeness_score ?? 0), v.venue_type) && hub.matches(v))
     } catch (error) {
@@ -37,11 +37,12 @@ async function getHubVenues(slug: HubSlug): Promise<HubVenue[]> {
   // Static export: listable venues only, with the facility flags it carries.
   return getStaticTowns()
     .flatMap((t) => getStaticVenuesByTown(t.slug))
-    .filter((v) => isVisibleVenueType(v.venueType))
+    .filter((v) => hub.anyVenueType || isVisibleVenueType(v.venueType))
     .map((v): HubVenue => ({
       name: v.name, slug: v.slug, city_slug: v.townSlug, town: v.town, rating: v.rating ?? null,
       reviews_count: v.reviewCount ?? null, toddler_area: v.toddlerArea, baby_area: v.babyArea,
       sen_friendly: v.senFriendly, parties: v.parties, cafe: v.cafe, price_from: v.priceFrom ?? null,
+      venue_type: v.venueType ?? null,
     }))
     .filter(hub.matches)
 }

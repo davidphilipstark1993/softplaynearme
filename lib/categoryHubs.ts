@@ -15,7 +15,14 @@
  * the data.
  */
 
-export type HubSlug = 'toddler-soft-play' | 'baby-soft-play' | 'sen-soft-play' | 'play-cafes' | 'soft-play-parties'
+export type HubSlug =
+  | 'toddler-soft-play'
+  | 'baby-soft-play'
+  | 'sen-soft-play'
+  | 'play-cafes'
+  | 'soft-play-parties'
+  | 'role-play-centres'
+  | 'trampoline-parks'
 
 /** The per-city filter page that covers the same need, if there is one. */
 export type CityFilterSlug = 'toddler' | 'sen-friendly' | 'birthday-parties'
@@ -40,6 +47,10 @@ export interface HubVenue {
   age_range_max?: number | null
   price_from?: number | string | null
   prebooking_required?: boolean | null
+  role_play?: boolean | null
+  has_role_play?: boolean | null
+  role_play_area?: boolean | null
+  venue_type?: string | null
 }
 
 export interface HubGuideLink {
@@ -65,9 +76,16 @@ export interface HubConfig {
   priceFaq?: boolean
   /** Why this venue is on the page, in a few words. */
   reason: (v: HubVenue) => string
+  /**
+   * Look beyond the soft play venue types (lib/venueTypes.ts). Set for hubs about other indoor
+   * activities (trampoline parks), whose venues have indexable pages but are not counted as soft play.
+   */
+  anyVenueType?: boolean
 }
 
 const PLAY_CAFE_NAME = /play ?caf[eé]/i
+const ROLE_PLAY_NAME = /role[ -]?play/i
+const TRAMPOLINE_NAME = /trampolin/i
 
 export const isPlayCafeName = (name: string) => PLAY_CAFE_NAME.test(name)
 
@@ -225,6 +243,70 @@ export const HUBS: Record<HubSlug, HubConfig> = {
     matches: (v) => v.parties === true,
     reason: (v) => ages(v),
   },
+  'role-play-centres': {
+    slug: 'role-play-centres',
+    label: 'role-play centres',
+    h1: 'Role-Play Centres Near You',
+    title: (n) => `Role Play Near Me: ${n} UK Role-Play Villages and Centres`,
+    description: (n, places) =>
+      `${n} role-play villages, role-play cafés and soft play centres with a role-play area, in ${places} UK towns and cities. Find role play for under-8s near you.`,
+    intro: [
+      'A role-play centre is a small indoor “town” built at child height: a café, a vet’s, a fire station, a supermarket, a hairdresser’s, each kitted out with props for children to act out. Most are aimed at roughly 1 to 7-year-olds and sell timed sessions, often with a café for parents.',
+      'Some venues are role-play villages in their own right; others are soft play centres with a role-play area alongside the frame. Both are listed below, with the reason each one is here.',
+    ],
+    basis: 'Listed when the venue’s website, its owner or our own checks confirm a role-play area, or the venue calls itself a role-play centre in its own name.',
+    choosing: {
+      heading: 'What to check before booking role play',
+      points: [
+        'Session times and booking. Role-play centres are small and usually sell fixed sessions (often 60 to 90 minutes) in advance.',
+        'The age range. Many are designed for under-8s and some stop at 5, so check before bringing older siblings.',
+        'Whether adults pay, and whether one adult per child is required.',
+        'If it is a soft play centre with a role-play area, how big the area is and whether it is open in every session.',
+      ],
+    },
+    cityFilter: 'toddler',
+    guides: [
+      { href: '/play-cafes', label: 'Play cafés near you' },
+      { href: '/toddler-soft-play', label: 'Toddler soft play' },
+      { href: '/blog/play-cafes-uk-guide', label: 'Play cafés: a UK guide' },
+    ],
+    matches: (v) => v.role_play === true || v.has_role_play === true || v.role_play_area === true || ROLE_PLAY_NAME.test(v.name),
+    reason: (v) =>
+      [ROLE_PLAY_NAME.test(v.name) ? 'role-play centre' : 'role-play area', ages(v), v.prebooking_required === true ? 'book ahead' : '']
+        .filter(Boolean)
+        .join(' · '),
+  },
+  'trampoline-parks': {
+    slug: 'trampoline-parks',
+    label: 'trampoline parks',
+    h1: 'Trampoline Parks Near You',
+    title: (n) => `Trampoline Parks Near Me: ${n} UK Indoor Trampoline Parks`,
+    description: (n, places) =>
+      `${n} indoor trampoline parks in ${places} UK towns and cities, several with soft play or toddler sessions too. Find a trampoline park near you and check its rules.`,
+    intro: [
+      'Indoor trampoline parks suit older children better than most soft play: open jump zones, dodgeball courts, foam pits and ninja courses, usually sold in timed slots of an hour or so. Many also run toddler sessions, and some have a soft play frame for younger siblings.',
+      'Two things differ from soft play. Most parks require a signed waiver (a safety declaration) before anyone jumps, and many require their own grip socks, which you buy at the desk. Check both on the park’s website before you go.',
+    ],
+    basis: 'Listed when the venue is an indoor trampoline park, by its own description or name. These venues are not counted as soft play elsewhere on the site.',
+    choosing: {
+      heading: 'What to check before booking a trampoline park',
+      points: [
+        'Minimum age and height for the main jump sessions, and whether there is a separate toddler or pre-school session.',
+        'Grip socks: whether the park requires its own, and what they cost.',
+        'The waiver: who must sign it (a parent or guardian for under-18s) and whether it can be done online beforehand.',
+        'Session length and whether you must arrive early for a safety briefing.',
+      ],
+    },
+    guides: [
+      { href: '/blog/soft-play-socks-what-to-pack-uk', label: 'Socks for soft play and trampoline parks' },
+      { href: '/blog/soft-play-age-limits-uk', label: 'Age and height limits at UK centres' },
+      { href: '/blog/trampoline-parks-in-brighton-and-sussex', label: 'Trampoline parks in Brighton and Sussex' },
+    ],
+    matches: (v) => v.venue_type === 'trampoline-park' || TRAMPOLINE_NAME.test(v.name),
+    reason: (v) => ages(v),
+    anyVenueType: true,
+    priceFaq: false,
+  },
 }
 
 export const HUB_SLUGS = Object.keys(HUBS) as HubSlug[]
@@ -300,7 +382,7 @@ export function hubFaqs(hub: HubConfig, venues: HubVenue[], places: number): { q
   const faqs: { question: string; answer: string }[] = [
     {
       question: `How do I find ${hub.label} near me?`,
-      answer: `This page lists ${n} venues across ${places} UK towns and cities, grouped by region. Find your nearest town, then open its page to see every soft play venue there.`,
+      answer: `This page lists ${n} venues across ${places} UK towns and cities, grouped by region. Find your nearest town, then open its page to see every venue we list there.`,
     },
     {
       question: `How do you decide which venues are listed for ${hub.label}?`,
@@ -347,4 +429,6 @@ export const GUIDE_HUBS: Record<string, HubSlug[]> = {
   'soft-play-hire-for-parties-uk': ['soft-play-parties'],
   'kids-party-venues-in-worthing': ['soft-play-parties'],
   'santa-at-soft-play-uk': ['soft-play-parties'],
+  'trampoline-parks-in-brighton-and-sussex': ['trampoline-parks'],
+  'soft-play-socks-what-to-pack-uk': ['trampoline-parks'],
 }
