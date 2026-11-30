@@ -584,6 +584,7 @@ export default async function CityPage({ params, searchParams }: PageProps) {
     toddler: coreForFilters.filter((v) => v.toddler_area).length,
     'birthday-parties': coreForFilters.filter((v) => v.parties).length,
     'sen-friendly': coreForFilters.filter((v) => v.sen_friendly).length,
+    'with-cafe': coreForFilters.filter((v) => v.cafe).length,
   }
   // Filter pages exist only for configured cities (FilterPageContent 404s otherwise),
   // so static-only towns (Chester, Exeter …) must not link to them.

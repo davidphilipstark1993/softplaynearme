@@ -1236,6 +1236,10 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
+    "path": "/soft-play/york/admiral-casino",
+    "reason": "phase19-02 (30 Nov 2026): adult slot-machine venue, not soft play"
+  },
+  {
     "path": "/soft-play/york/airborne-bouncy-castles-york",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },

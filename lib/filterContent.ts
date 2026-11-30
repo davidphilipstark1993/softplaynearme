@@ -5,7 +5,7 @@
 
 import { TYPICAL_PARTY_SENTENCE, TYPICAL_HOURS_SENTENCE } from './typicalCosts'
 
-export type FilterSlug = 'toddler' | 'birthday-parties' | 'sen-friendly' | 'open-now'
+export type FilterSlug = 'toddler' | 'birthday-parties' | 'sen-friendly' | 'with-cafe' | 'open-now'
 
 export interface FilterAdvice {
   heading: string
@@ -129,6 +129,14 @@ const filterContentMap: Record<FilterSlug, FilterContentConfig> = {
     }),
   },
 
+  // Data filter: its intro, details and FAQs come from lib/filterIntro.ts, so only styling is used here.
+  'with-cafe': {
+    heroGradient: 'from-amber-500 to-orange-400',
+    badgeClasses: 'bg-amber-50 border-amber-200 text-amber-800',
+    faqHeading: 'Soft Play with a Café: FAQs',
+    faqs: () => [],
+    advice: (cityName) => ({ heading: `Soft play with a café in ${cityName}`, tips: [] }),
+  },
   'open-now': {
     heroGradient: 'from-purple-600 to-indigo-500',
     badgeClasses: 'bg-green-50 border-green-200 text-green-700',

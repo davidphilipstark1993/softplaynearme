@@ -4515,11 +4515,6 @@
     "permanent": true
   },
   {
-    "source": "/soft-play/york/admiral-casino-york-york",
-    "destination": "/soft-play/york/admiral-casino",
-    "permanent": true
-  },
-  {
     "source": "/soft-play/newcastle/walker-activity-dome-sunderland",
     "destination": "/soft-play/newcastle/walker-activity-dome",
     "permanent": true
@@ -7960,11 +7955,6 @@
     "permanent": true
   },
   {
-    "source": "/soft-play/york/admiral-casino-york",
-    "destination": "/soft-play/york/admiral-casino",
-    "permanent": true
-  },
-  {
     "source": "/soft-play/york/adventure-camps-the-mount-school-york-school-holiday-clubs",
     "destination": "/soft-play/york",
     "permanent": true
@@ -8942,6 +8932,16 @@
   {
     "source": "/soft-play/southend/john-burrows-play-ground-southend-on-sea",
     "destination": "/soft-play/southend",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/york/admiral-casino-york-york",
+    "destination": "/soft-play/york",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/york/admiral-casino-york",
+    "destination": "/soft-play/york",
     "permanent": true
   }
 ]

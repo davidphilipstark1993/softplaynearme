@@ -83,6 +83,15 @@ export const filters: FilterConfig[] = [
     introTemplate: 'These soft play centres in {city} cater to children with special educational needs and disabilities, offering quieter sessions and sensory-friendly facilities.',
   },
   {
+    slug: 'with-cafe',
+    name: 'With a Café',
+    dbColumn: 'cafe',
+    metaTitleTemplate: 'Soft Play with a Café in {city}',
+    metaDescriptionTemplate: 'Soft play centres in {city} with an on-site café. See ratings, facilities and contact details.',
+    h1Template: 'Soft Play with a Café in {city}',
+    introTemplate: 'Soft play centres in {city} with an on-site café.',
+  },
+  {
     slug: 'open-now',
     name: 'Open Now',
     dbColumn: null, // Computed from opening_hours

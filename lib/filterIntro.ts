@@ -8,7 +8,7 @@
  * sentence with nothing to say is left out, never padded.
  */
 
-export type DataFilter = 'toddler' | 'birthday-parties' | 'sen-friendly'
+export type DataFilter = 'toddler' | 'birthday-parties' | 'sen-friendly' | 'with-cafe'
 
 export interface FilterIntroVenue {
   name: string
@@ -41,6 +41,7 @@ const WHAT: Record<DataFilter, { has: string; one: string; noun: string }> = {
   toddler: { has: 'have a dedicated toddler area', one: 'has a dedicated toddler area', noun: 'toddler soft play' },
   'birthday-parties': { has: 'host birthday parties', one: 'hosts birthday parties', noun: 'soft play for parties' },
   'sen-friendly': { has: 'are listed as SEN-friendly', one: 'is listed as SEN-friendly', noun: 'SEN-friendly soft play' },
+  'with-cafe': { has: 'have a café', one: 'has a café', noun: 'soft play with a café' },
 }
 
 export function names(list: FilterIntroVenue[], max = 4): string {
@@ -106,7 +107,14 @@ export function buildFilterSections(filter: DataFilter, city: string, venues: Fi
     if (access.length) faqs.push({ question: `Which SEN-friendly soft play in ${city} has wheelchair access?`, answer: `${names(access, 6)}.` })
   }
 
-  if (n >= 2 && cafe.length) details.push(cafe.length === n ? `All of them have a café.` : `${cafe.length === 1 ? `${cafe[0].name} has` : `${names(cafe)} have`} a café.`)
+  if (filter === 'with-cafe') {
+    const toddler = sub((v) => v.toddler_area)
+    const parties = sub((v) => v.parties || v.has_party_rooms)
+    if (toddler.length) details.push(`${toddler.length === 1 ? `${toddler[0].name} also has` : `${names(toddler)} also have`} a separate toddler area.`)
+    if (parties.length) details.push(`${parties.length === 1 ? `${parties[0].name} also hosts` : `${names(parties)} also host`} birthday parties.`)
+    if (toddler.length) faqs.push({ question: `Which soft play with a café in ${city} has a toddler area?`, answer: `${names(toddler, 6)}.` })
+  }
+  if (filter !== 'with-cafe' && n >= 2 && cafe.length) details.push(cafe.length === n ? `All of them have a café.` : `${cafe.length === 1 ? `${cafe[0].name} has` : `${names(cafe)} have`} a café.`)
   if (n >= 2 && parking.length) details.push(parking.length === n ? `All of them have parking.` : `Parking is confirmed at ${names(parking)}.`)
   const priced = venues.filter((v) => money(v.price_from))
   if (priced.length) details.push(`Entry prices we hold: ${priced.slice(0, 4).map((v) => `${v.name} from ${money(v.price_from)}`).join(', ')}.`)
@@ -124,7 +132,7 @@ export function buildFilterSections(filter: DataFilter, city: string, venues: Fi
     details.push(`Best rated by Google reviewers: ${t}.`)
     faqs.push({ question: `Which is the best-rated ${w.noun} in ${city}?`, answer: `Among venues with 20 or more Google reviews: ${t}.` })
   }
-  if (n >= 2 && cafe.length) faqs.push({ question: `Which ${w.noun} in ${city} has a café?`, answer: cafe.length === n ? `All ${n} venues on this page.` : `${names(cafe, 6)}.` })
+  if (filter !== 'with-cafe' && n >= 2 && cafe.length) faqs.push({ question: `Which ${w.noun} in ${city} has a café?`, answer: cafe.length === n ? `All ${n} venues on this page.` : `${names(cafe, 6)}.` })
 
   return { intro, details, faqs: faqs.slice(0, 5) }
 }
