@@ -8,7 +8,7 @@
   {
     "name": "Aberdeen",
     "slug": "aberdeen",
-    "venueCount": 13,
+    "venueCount": 10,
     "avgRating": "4.4"
   },
   {
@@ -110,7 +110,7 @@
   {
     "name": "Birmingham",
     "slug": "birmingham",
-    "venueCount": 31,
+    "venueCount": 29,
     "avgRating": "4.3"
   },
   {
@@ -134,13 +134,13 @@
   {
     "name": "Bolton",
     "slug": "bolton",
-    "venueCount": 28,
-    "avgRating": "4.3"
+    "venueCount": 25,
+    "avgRating": "4.4"
   },
   {
     "name": "Bournemouth",
     "slug": "bournemouth",
-    "venueCount": 25,
+    "venueCount": 22,
     "avgRating": "4.5"
   },
   {
@@ -195,7 +195,7 @@
     "name": "Bury",
     "slug": "bury",
     "venueCount": 10,
-    "avgRating": "4.2"
+    "avgRating": "4.3"
   },
   {
     "name": "Cambridge",
@@ -212,7 +212,7 @@
   {
     "name": "Cardiff",
     "slug": "cardiff",
-    "venueCount": 46,
+    "venueCount": 44,
     "avgRating": "4.3"
   },
   {
@@ -243,7 +243,7 @@
     "name": "Chichester",
     "slug": "chichester",
     "venueCount": 0,
-    "avgRating": "4.4"
+    "avgRating": "4.3"
   },
   {
     "name": "Cirencester",
@@ -266,8 +266,8 @@
   {
     "name": "Colchester",
     "slug": "colchester",
-    "venueCount": 13,
-    "avgRating": "4.2"
+    "venueCount": 11,
+    "avgRating": "4.1"
   },
   {
     "name": "Coldstream",
@@ -297,7 +297,7 @@
     "name": "Crewe",
     "slug": "crewe",
     "venueCount": 7,
-    "avgRating": "4.3"
+    "avgRating": "4.4"
   },
   {
     "name": "Cupar",
@@ -314,8 +314,8 @@
   {
     "name": "Derby",
     "slug": "derby",
-    "venueCount": 13,
-    "avgRating": "4.2"
+    "venueCount": 12,
+    "avgRating": "4.3"
   },
   {
     "name": "Derry / Londonderry",
@@ -326,13 +326,13 @@
   {
     "name": "Doncaster",
     "slug": "doncaster",
-    "venueCount": 18,
-    "avgRating": "4.4"
+    "venueCount": 17,
+    "avgRating": "4.3"
   },
   {
     "name": "Dorchester",
     "slug": "dorchester",
-    "venueCount": 2,
+    "venueCount": 1,
     "avgRating": "4.5"
   },
   {
@@ -350,8 +350,8 @@
   {
     "name": "Dudley",
     "slug": "dudley",
-    "venueCount": 3,
-    "avgRating": "4.5"
+    "venueCount": 2,
+    "avgRating": "4.4"
   },
   {
     "name": "Dumfries",
@@ -374,8 +374,8 @@
   {
     "name": "Edinburgh",
     "slug": "edinburgh",
-    "venueCount": 15,
-    "avgRating": "4.4"
+    "venueCount": 14,
+    "avgRating": "4.3"
   },
   {
     "name": "Egham",
@@ -471,7 +471,7 @@
     "name": "Halesowen",
     "slug": "halesowen",
     "venueCount": 2,
-    "avgRating": "4.4"
+    "avgRating": "4.3"
   },
   {
     "name": "Halifax",
@@ -495,13 +495,13 @@
     "name": "Harwich",
     "slug": "harwich",
     "venueCount": 1,
-    "avgRating": "4.7"
+    "avgRating": "5.0"
   },
   {
     "name": "Hastings",
     "slug": "hastings",
-    "venueCount": 17,
-    "avgRating": "4.4"
+    "venueCount": 14,
+    "avgRating": "4.3"
   },
   {
     "name": "Hatfield",
@@ -554,26 +554,26 @@
   {
     "name": "Huddersfield",
     "slug": "huddersfield",
-    "venueCount": 17,
+    "venueCount": 16,
     "avgRating": "4.4"
   },
   {
     "name": "Hull",
     "slug": "hull",
-    "venueCount": 20,
-    "avgRating": "4.3"
+    "venueCount": 16,
+    "avgRating": "4.4"
   },
   {
     "name": "Inverness",
     "slug": "inverness",
     "venueCount": 3,
-    "avgRating": "4.0"
+    "avgRating": "4.1"
   },
   {
     "name": "Ipswich",
     "slug": "ipswich",
-    "venueCount": 16,
-    "avgRating": "4.5"
+    "venueCount": 13,
+    "avgRating": "4.4"
   },
   {
     "name": "Kettering",
@@ -614,8 +614,8 @@
   {
     "name": "Lincoln",
     "slug": "lincoln",
-    "venueCount": 13,
-    "avgRating": "4.3"
+    "venueCount": 12,
+    "avgRating": "4.4"
   },
   {
     "name": "Lisburn",
@@ -626,7 +626,7 @@
   {
     "name": "Liverpool",
     "slug": "liverpool",
-    "venueCount": 43,
+    "venueCount": 40,
     "avgRating": "4.3"
   },
   {
@@ -674,8 +674,8 @@
   {
     "name": "Manchester",
     "slug": "manchester",
-    "venueCount": 34,
-    "avgRating": "4.3"
+    "venueCount": 30,
+    "avgRating": "4.4"
   },
   {
     "name": "Matlock",
@@ -711,7 +711,7 @@
     "name": "Mossley",
     "slug": "mossley",
     "venueCount": 4,
-    "avgRating": "4.6"
+    "avgRating": "4.5"
   },
   {
     "name": "Musselburgh",
@@ -722,7 +722,7 @@
   {
     "name": "Newcastle",
     "slug": "newcastle",
-    "venueCount": 26,
+    "venueCount": 23,
     "avgRating": "4.3"
   },
   {
@@ -734,14 +734,14 @@
   {
     "name": "Norwich",
     "slug": "norwich",
-    "venueCount": 27,
+    "venueCount": 25,
     "avgRating": "4.4"
   },
   {
     "name": "Nottingham",
     "slug": "nottingham",
-    "venueCount": 28,
-    "avgRating": "4.4"
+    "venueCount": 27,
+    "avgRating": "4.5"
   },
   {
     "name": "Nuneaton",
@@ -753,7 +753,7 @@
     "name": "Oldham",
     "slug": "oldham",
     "venueCount": 7,
-    "avgRating": "4.3"
+    "avgRating": "4.5"
   },
   {
     "name": "Omagh",
@@ -800,8 +800,8 @@
   {
     "name": "Portsmouth",
     "slug": "portsmouth",
-    "venueCount": 16,
-    "avgRating": "4.4"
+    "venueCount": 15,
+    "avgRating": "4.3"
   },
   {
     "name": "Randalstown",
@@ -825,7 +825,7 @@
     "name": "Romsey",
     "slug": "romsey",
     "venueCount": 3,
-    "avgRating": "4.3"
+    "avgRating": "4.5"
   },
   {
     "name": "Rugby",
@@ -843,7 +843,7 @@
     "name": "Scunthorpe",
     "slug": "scunthorpe",
     "venueCount": 3,
-    "avgRating": "4.5"
+    "avgRating": "4.4"
   },
   {
     "name": "Seahouses",
@@ -861,7 +861,7 @@
     "name": "Sheffield",
     "slug": "sheffield",
     "venueCount": 31,
-    "avgRating": "4.5"
+    "avgRating": "4.4"
   },
   {
     "name": "Shifnal",
@@ -902,14 +902,14 @@
   {
     "name": "Southampton",
     "slug": "southampton",
-    "venueCount": 10,
+    "venueCount": 8,
     "avgRating": "4.2"
   },
   {
     "name": "Southend-on-Sea",
     "slug": "southend",
-    "venueCount": 18,
-    "avgRating": "4.3"
+    "venueCount": 17,
+    "avgRating": "4.4"
   },
   {
     "name": "St Austell",
@@ -962,7 +962,7 @@
   {
     "name": "Stoke-on-Trent",
     "slug": "stoke",
-    "venueCount": 11,
+    "venueCount": 10,
     "avgRating": "4.3"
   },
   {
@@ -986,8 +986,8 @@
   {
     "name": "Sunderland",
     "slug": "sunderland",
-    "venueCount": 15,
-    "avgRating": "4.4"
+    "venueCount": 14,
+    "avgRating": "4.3"
   },
   {
     "name": "Swanley",
@@ -998,7 +998,7 @@
   {
     "name": "Swansea",
     "slug": "swansea",
-    "venueCount": 16,
+    "venueCount": 14,
     "avgRating": "4.4"
   },
   {
@@ -1023,7 +1023,7 @@
     "name": "Telford",
     "slug": "telford",
     "venueCount": 3,
-    "avgRating": "4.6"
+    "avgRating": "4.5"
   },
   {
     "name": "Tipton",
@@ -1040,7 +1040,7 @@
   {
     "name": "Walsall",
     "slug": "walsall",
-    "venueCount": 4,
+    "venueCount": 3,
     "avgRating": "4.3"
   },
   {
@@ -1089,7 +1089,7 @@
     "name": "Wolverhampton",
     "slug": "wolverhampton",
     "venueCount": 2,
-    "avgRating": "4.3"
+    "avgRating": "4.4"
   },
   {
     "name": "Wombourne",
@@ -1130,7 +1130,7 @@
   {
     "name": "York",
     "slug": "york",
-    "venueCount": 20,
+    "venueCount": 16,
     "avgRating": "4.4"
   }
 ]

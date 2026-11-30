@@ -13,7 +13,7 @@
 import { getPool, STATIC_BUILD } from './pool'
 import { getStaticTowns, getStaticVenuesByTown } from './staticVenues'
 import { isVisibleVenueType, visibleVenueTypeSql } from './venueTypes'
-import { isVenueIndexable } from './venueContent'
+import { isVenueIndexable, VENUE_FACT_COLUMNS } from './indexing'
 import { getCityBySlug } from './venues'
 
 export interface PricedVenue {
@@ -42,13 +42,12 @@ export async function getPricedVenues(): Promise<PricedVenue[]> {
   if (!STATIC_BUILD) {
     try {
       const { rows } = await getPool().query(
-        `SELECT name, slug, city_slug, price_from, price_to, pricing_hint, updated_by, last_verified_at, website,
-                completeness_score, venue_type
+        `SELECT v.slug, v.city_slug, v.price_to, v.updated_by, v.last_verified_at, v.website, ${VENUE_FACT_COLUMNS}
            FROM venues v
           WHERE v.is_active = true AND v.price_from IS NOT NULL AND ${visibleVenueTypeSql('v')}`,
       )
       return rows
-        .filter((r) => isVenueIndexable(Number(r.completeness_score ?? 0), r.venue_type) && isTrustedPrice(r))
+        .filter((r) => isVenueIndexable(r) && isTrustedPrice(r))
         .map((r) => ({
           name: r.name,
           slug: r.slug,

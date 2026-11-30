@@ -3,12 +3,12 @@ import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { getPool } from '@/lib/pool'
 import { geocodePostcode, geocodeOutcode, isUKOutcode, parseRadius, formatPostcode, isValidUKPostcode } from '@/lib/geo'
-import { NOINDEX_VENUE_TYPES } from '@/lib/venueContent'
+import { INDEXING } from '@/lib/indexing'
 
 // Search covers every real venue (trampoline parks, play farms, leisure centres too),
 // but not the types that aren't venue pages people can visit: public playgrounds,
 // mobile hire and shops. Those are noindex and never in a city's lists either.
-const SEARCHABLE_SQL = `(v.venue_type IS NULL OR v.venue_type NOT IN ('${NOINDEX_VENUE_TYPES.join("','")}'))`
+const SEARCHABLE_SQL = `(v.venue_type IS NULL OR v.venue_type NOT IN ('${INDEXING.neverIndexTypes.join("','")}'))`
 import { citiesBasic } from '@/lib/cityBasics'
 import { getStaticTowns } from '@/lib/staticTowns'
 import { SearchForm } from '@/components/search/SearchForm'

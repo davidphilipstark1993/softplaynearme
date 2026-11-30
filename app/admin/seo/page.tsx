@@ -4,7 +4,7 @@ import { cookies } from 'next/headers'
 import { verifyAdminSessionToken } from '@/lib/adminAuth'
 import { getPool } from '@/lib/pool'
 import { visibleVenueTypeSql } from '@/lib/venueTypes'
-import { NOINDEX_THRESHOLD } from '@/lib/venueContent'
+import { isVenueIndexable, VENUE_FACT_COLUMNS, INDEXING } from '@/lib/indexing'
 import { blogPosts } from '@/lib/blogPosts'
 import { HUB_SLUGS, hubPath } from '@/lib/categoryHubs'
 import { getCityBySlug } from '@/lib/venues'
@@ -18,20 +18,21 @@ export const dynamic = 'force-dynamic'
 export const metadata: Metadata = { title: 'SEO dashboard (admin)', robots: { index: false, follow: false } }
 
 /** Specialist pages need at least this many matching, indexable soft play venues in a town. */
-const MIN_SPECIALIST = 3
+const MIN_SPECIALIST = INDEXING.minFilterVenues
 
 /** Facility → SQL condition. Only `true` counts: false/NULL both mean "not confirmed" in this data. */
-const FACILITIES: { key: string; label: string; sql: string; live?: string }[] = [
-  { key: 'parties', label: 'Parties', sql: 'parties', live: 'birthday-parties' },
-  { key: 'toddler', label: 'Toddler area', sql: 'toddler_area', live: 'toddler' },
-  { key: 'sen', label: 'SEN', sql: '(sen_friendly OR has_sen_sessions)', live: 'sen-friendly' },
-  { key: 'cafe', label: 'Café', sql: 'cafe' },
-  { key: 'baby', label: 'Baby / under-1s', sql: '(baby_area OR under_1s OR has_under_1s)' },
-  { key: 'outdoor', label: 'Outdoor play', sql: '(outdoor_play OR has_outdoor_play)' },
-  { key: 'wheelchair', label: 'Wheelchair access', sql: '(wheelchair_access OR disabled_access)' },
-  { key: 'roleplay', label: 'Role play', sql: "(role_play OR has_role_play OR role_play_area OR name ~* 'role[ -]?play')" },
-  { key: 'parking', label: 'Parking', sql: '(parking OR free_parking)' },
-  { key: 'price', label: 'Price held', sql: '(price_from IS NOT NULL)' },
+type Row = Record<string, unknown>
+const FACILITIES: { key: string; label: string; test: (r: Row) => boolean; live?: string }[] = [
+  { key: 'parties', label: 'Parties', test: (r) => r.parties === true, live: 'birthday-parties' },
+  { key: 'toddler', label: 'Toddler area', test: (r) => r.toddler_area === true, live: 'toddler' },
+  { key: 'sen', label: 'SEN', test: (r) => r.sen_friendly === true || r.has_sen_sessions === true, live: 'sen-friendly' },
+  { key: 'cafe', label: 'Café', test: (r) => r.cafe === true },
+  { key: 'baby', label: 'Baby / under-1s', test: (r) => r.baby_area === true || r.under_1s === true || r.has_under_1s === true },
+  { key: 'outdoor', label: 'Outdoor play', test: (r) => r.outdoor_play === true || r.has_outdoor_play === true },
+  { key: 'wheelchair', label: 'Wheelchair access', test: (r) => r.wheelchair_access === true || r.disabled_access === true },
+  { key: 'roleplay', label: 'Role play', test: (r) => r.role_play === true || r.has_role_play === true || r.role_play_area === true || /role[ -]?play/i.test(String(r.name)) },
+  { key: 'parking', label: 'Parking', test: (r) => r.parking === true || r.free_parking === true },
+  { key: 'price', label: 'Price held', test: (r) => r.price_from != null },
 ]
 
 const FIELDS: { label: string; sql: string }[] = [
@@ -57,13 +58,24 @@ async function loadData() {
     pool.query(`SELECT COALESCE(venue_type, 'unset') AS t, count(*)::int AS n FROM venues WHERE is_active GROUP BY 1 ORDER BY 2 DESC`),
     pool.query(`SELECT count(*)::int AS total, ${FIELDS.map((f, i) => `count(*) FILTER (WHERE ${f.sql})::int AS f${i}`).join(', ')} FROM venues WHERE ${scope}`),
     pool.query(
-      `SELECT city_slug, count(*)::int AS total, ${FACILITIES.map((f) => `count(*) FILTER (WHERE ${f.sql})::int AS ${f.key}`).join(', ')}
-         FROM venues WHERE ${scope} AND completeness_score >= ${NOINDEX_THRESHOLD} GROUP BY city_slug ORDER BY total DESC`,
+      `SELECT v.city_slug, v.under_1s, v.has_under_1s, v.outdoor_play, v.disabled_access, v.role_play, v.has_role_play,
+              v.role_play_area, v.free_parking, ${VENUE_FACT_COLUMNS}
+         FROM venues v WHERE v.is_active AND ${visibleVenueTypeSql('v')}`,
     ),
     pool.query(`SELECT count(*)::int AS groups, COALESCE(sum(n), 0)::int AS rows FROM (SELECT meta_description, count(*) n FROM venues WHERE ${scope} AND meta_description IS NOT NULL GROUP BY 1 HAVING count(*) > 1) d`),
     pool.query(`SELECT name, city_slug, slug, last_verified_at FROM venues WHERE ${scope} AND (last_verified_at IS NULL OR last_verified_at < now() - interval '12 months') ORDER BY last_verified_at NULLS FIRST LIMIT 25`),
   ])
-  return { types: types.rows, fields: fields.rows[0], matrix: matrix.rows, dupMeta: dupMeta.rows[0], stale: stale.rows }
+  // Same rule as the live pages: only indexable venues count towards a specialist page.
+  const byCity = new Map<string, Record<string, number>>()
+  for (const r of matrix.rows) {
+    if (!isVenueIndexable(r)) continue
+    const c = byCity.get(r.city_slug) ?? { total: 0, ...Object.fromEntries(FACILITIES.map((f) => [f.key, 0])) }
+    c.total++
+    for (const f of FACILITIES) if (f.test(r)) c[f.key]++
+    byCity.set(r.city_slug, c)
+  }
+  const matrixRows = [...byCity.entries()].sort((a, b) => b[1].total - a[1].total).map(([city_slug, c]) => ({ city_slug, ...c }))
+  return { types: types.rows, fields: fields.rows[0], matrix: matrixRows as Array<{ city_slug: string } & Record<string, number>>, dupMeta: dupMeta.rows[0], stale: stale.rows }
 }
 
 function classify(url: string): string {

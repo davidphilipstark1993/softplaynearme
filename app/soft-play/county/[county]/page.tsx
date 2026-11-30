@@ -11,7 +11,7 @@ import { getPool, STATIC_BUILD } from '@/lib/pool'
 import { getCityBySlug } from '@/lib/venues'
 import { getStaticTowns, getStaticVenuesByTown, getStaticTownBySlug } from '@/lib/staticVenues'
 import { isVisibleVenueType, visibleVenueTypeSql } from '@/lib/venueTypes'
-import { isVenueIndexable } from '@/lib/venueContent'
+import { isVenueIndexable, VENUE_FACT_COLUMNS } from '@/lib/indexing'
 import { getLocality } from '@/lib/localities'
 import { trimMeta } from '@/lib/metaLength'
 import { HUBS, hubPath } from '@/lib/categoryHubs'
@@ -38,13 +38,14 @@ async function getCountyVenues(county: CountyConfig): Promise<CountyVenue[]> {
       const { rows } = await getPool().query(
         `SELECT id, name, slug, city_slug, city, town, postcode, rating, reviews_count, venue_type, completeness_score,
                 toddler_area, baby_area, under_1s, has_under_1s, sen_friendly, has_sen_sessions, parties, cafe,
-                age_range_min, age_range_max, price_from, prebooking_required, ons_district, ons_county
+                age_range_min, age_range_max, price_from, prebooking_required, ons_district, ons_county,
+                ${VENUE_FACT_COLUMNS}
            FROM venues v
           WHERE v.is_active = true AND ${visibleVenueTypeSql('v')}
             AND (v.ons_county = ANY($1) OR v.ons_district = ANY($2))`,
         [county.adminCounties, county.districts],
       )
-      return rows.filter((v) => isVenueIndexable(Number(v.completeness_score ?? 0), v.venue_type) && inCounty(county, v))
+      return rows.filter((v) => isVenueIndexable(v) && inCounty(county, v))
     } catch (error) {
       console.error(`[County] DB error for ${county.slug}:`, error)
     }
