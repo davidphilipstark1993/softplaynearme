@@ -57,6 +57,9 @@ export interface StaticVenue {
   mainImageUrl?: string | null
   featured?: boolean
   venueType?: string
+  /** ONS local authority district / two-tier county (county pages). */
+  onsDistrict?: string | null
+  onsCounty?: string | null
 }
 
 export interface StaticTown {

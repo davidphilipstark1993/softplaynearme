@@ -4,18 +4,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): ski school"
   },
   {
-    "path": "/soft-play/aberdeen/balgownie-drive-play-area-aberdeen",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/aberdeen/bambini-soft-play-hire-aberdeen",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
-    "path": "/soft-play/aberdeen/buckie-wynd-play-area-aberdeen",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/aberdeen/children-s-adventure-play-area-aberdeen",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
@@ -32,14 +20,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/aberdeen/inchgarth-play-park-aberdeen",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/aberdeen/jesmond-drive-play-area-aberdeen",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/aberdeen/kids-park-aberdeen",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): outdoor playground"
   },
@@ -52,14 +32,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/aberdeen/portlethen-playpark-aberdeen",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/aberdeen/seaview-drive-open-space-play-area-aberdeen",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/aberdeen/westburn-play-park-aberdeen",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
@@ -68,16 +40,8 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/aberdeen/westhill-playground-aberdeen",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/barnsley/bounce-buddies",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
-    "path": "/soft-play/barnsley/oxspring-playground-barnsley",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
     "path": "/soft-play/barnsley/play-area-barnsley",
@@ -88,19 +52,11 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/barnsley/the-secret-playground-barnsley",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/birmingham/banners-gate-golden-jubilee-play-area-birmingham",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
     "path": "/soft-play/birmingham/hamstead-play-park-birmingham",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/birmingham/handsworth-play-area-birmingham",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
@@ -124,16 +80,16 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },
   {
+    "path": "/soft-play/bolton/little-stars-soft-play-limited",
+    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
+  },
+  {
     "path": "/soft-play/bournemouth/abc-leisure-hire-bournemouth",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },
   {
     "path": "/soft-play/bournemouth/adastral-square-playpark-bournemouth",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/bournemouth/adventure-bus-dorset-bournemouth",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },
   {
     "path": "/soft-play/bournemouth/alum-chine-play-park-bournemouth",
@@ -144,28 +100,8 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/bournemouth/bigger-kids-playground",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/bournemouth/bluebell-close-playground-bournemouth",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/bournemouth/boscombe-playground-bournemouth",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/bournemouth/bounce-house-boutique-bournemouth",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
     "path": "/soft-play/bournemouth/bouncy-fun-play-bournemouth",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
-    "path": "/soft-play/bournemouth/brassey-road-playground-bournemouth",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
     "path": "/soft-play/bournemouth/bytheway-playground-bournemouth",
@@ -208,10 +144,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): music class"
   },
   {
-    "path": "/soft-play/bournemouth/pigeon-close-children-s-play-park-bournmouth",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/bournemouth/playground",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
@@ -228,12 +160,20 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },
   {
+    "path": "/soft-play/bournemouth/soft-play-party-hire",
+    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
+  },
+  {
     "path": "/soft-play/bournemouth/spider-bournemouth",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): outdoor playground"
   },
   {
     "path": "/soft-play/bradford/cliff-castle-play-park",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
+  },
+  {
+    "path": "/soft-play/bradford/softplay-toys4kids-ltd-bradford",
+    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },
   {
     "path": "/soft-play/bridlington/bonkers-play-area-bridlington",
@@ -288,15 +228,7 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/cardiff/eastern-leisure-centre-play-area-cardiff",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/cardiff/forest-drive-play-park-cardiff",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/cardiff/forest-farm-natural-play-area-cardiff",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
@@ -324,16 +256,8 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/cardiff/llanishen-park-childrens-playground",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/cardiff/mega-bounce-cardiff",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
-    "path": "/soft-play/cardiff/mill-park-play-area-cardiff",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
     "path": "/soft-play/cardiff/mini-mayhem-softplay-cardiff",
@@ -344,35 +268,11 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/cardiff/pontyclun-playground-cardiff",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/cardiff/pwllgwaun-road-play-area-cardiff",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/cardiff/rhydlafar-playground-cardiff",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/cardiff/roath-park-recreation-ground-play-area-cardiff",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/cardiff/sanatorium-park-play-area-cardiff",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/cardiff/southgate-park-play-area-cardiff",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/cardiff/spytty-park-play-area-cardiff",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/cardiff/talbot-green-play-area-cardiff",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
@@ -424,10 +324,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/colchester/castle-park-playground-colchester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/colchester/childrens-play-area",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
@@ -440,27 +336,11 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/colchester/kids-playground",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/colchester/kings-meadow-playground-colchester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/colchester/little-cubs-soft-play-suffolk",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },
   {
-    "path": "/soft-play/colchester/play-activity-area-colchester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): outdoor play area"
-  },
-  {
     "path": "/soft-play/colchester/st-michael-s-montgomery-playground-colchester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/colchester/woodpecker-lane-play-area-colchester",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
@@ -486,6 +366,10 @@
   {
     "path": "/soft-play/crewe/wheelock-playing-fields-play-area-stoke-on-trent",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
+  },
+  {
+    "path": "/soft-play/derby/awesome-softplays",
+    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },
   {
     "path": "/soft-play/derby/carsington-water-play-area",
@@ -536,28 +420,8 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/doncaster/barnby-dun-playground-doncaster",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/doncaster/bounce-happy-doncaster-bouncy-castles-soft-play-disco-equipment-mobile-cinema-slush-machines-and-more",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
-    "path": "/soft-play/doncaster/cbc-hire-bouncy-castles-and-inflatables",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
-    "path": "/soft-play/doncaster/pit-top-play-grounds-doncaster",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): outdoor playground"
-  },
-  {
     "path": "/soft-play/doncaster/playground-doncaster",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/doncaster/spotty-frogs-soft-play-hire-doncaster",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },
   {
     "path": "/soft-play/dudley/jd-s-bouncy-castle-and-soft-play-hire",
@@ -566,10 +430,6 @@
   {
     "path": "/soft-play/dudley/sycamore-adventure-birmingham",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): outdoor adventure playground"
-  },
-  {
-    "path": "/soft-play/edinburgh/meadows-play-park-edinburgh",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
     "path": "/soft-play/halesowen/the-leasowes-play-area-birmingham",
@@ -585,10 +445,6 @@
   },
   {
     "path": "/soft-play/hastings/galley-hill-play-area-hastings",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/hastings/hastings-adventure-playground-hastings",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
@@ -640,18 +496,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/inverness/hilton-village-play-area-inverness",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/inverness/inshes-district-park-play-area-inverness",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/inverness/inshes-wood-play-area-1-inverness",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/inverness/play-area-inverness",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
@@ -684,27 +528,7 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/ipswich/little-linnie-s-suffolk-soft-play-hire-ipswich",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
     "path": "/soft-play/ipswich/malyon-road-play-area-ipswich",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/ipswich/oak-meadow-playground-ipswich",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/ipswich/pikes-meadow-play-area-ipswich",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/ipswich/ravenswood-park-play-area-ipswich",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/ipswich/rushmere-st-andrew-playground-ipswich",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
@@ -744,19 +568,11 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/leeds/moo-moo-soft-play-hire-wakefield-leeds",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
     "path": "/soft-play/leeds/playground-leeds",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
     "path": "/soft-play/leeds/wharfemeadows-playground-cafe-leeds",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/leeds/woodhouse-moor-playground-leeds",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
@@ -766,10 +582,6 @@
   {
     "path": "/soft-play/leicester/bouncy-days-inflatable-fun-hire-leicester",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
-    "path": "/soft-play/leicester/brocks-hill-play-park-leicester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
     "path": "/soft-play/leicester/children-s-play-area-leicester",
@@ -820,10 +632,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/leicester/little-lane-play-area-leicester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/leicester/narborough-park-play-area-leicester",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
@@ -856,14 +664,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/leicester/st-george-play-area-leicester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/leicester/stonehurst-farm-play-area-leicester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/leicester/windmill-farm-play-area-leicester",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
@@ -872,19 +672,11 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },
   {
-    "path": "/soft-play/lincoln/bristol-drive-play-area-lincoln",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/lincoln/high-st-play-area-lincoln",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
     "path": "/soft-play/lincoln/nene-road-play-area-lincoln",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/lincoln/newark-road-play-area-lincoln",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
@@ -916,32 +708,12 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/liverpool/queens-park-children-s-play-area-liverpool",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/liverpool/the-children-s-play-area-norris-green-liverpool",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/llanelli/llanelli-town-hall-play-area",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/manchester/appy-jacks-bouncy-castle-soft-play-hire-manchester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
-    "path": "/soft-play/manchester/born-2-bounce-bouncy-castle-hire-and-soft-play-hire-stockport-tameside-manchester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
     "path": "/soft-play/manchester/bounce-and-bop-north-west-limited-manchester",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
-    "path": "/soft-play/manchester/brunswick-play-area-manchester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
     "path": "/soft-play/manchester/children-play-area-manchester",
@@ -949,10 +721,6 @@
   },
   {
     "path": "/soft-play/manchester/children-s-play-area-manchester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/manchester/heaton-park-northern-play-area-manchester",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
@@ -970,22 +738,6 @@
   {
     "path": "/soft-play/manchester/scandi-soft-play-manchester",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
-    "path": "/soft-play/manchester/soda-soft-play-manchester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
-    "path": "/soft-play/manchester/sunny-brow-park-play-area-manchester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/manchester/ttt-parties-soft-play-hire-manchester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
-  },
-  {
-    "path": "/soft-play/manchester/wythenshawe-park-play-area-manchester",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
     "path": "/soft-play/mossley/shirebrook-play-area",
@@ -1064,10 +816,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/norwich/childrens-playing-area-longwater-lane-park",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): park playing area"
-  },
-  {
     "path": "/soft-play/norwich/gildencroft-playground-norwich",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
@@ -1096,10 +844,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/norwich/trowse-common-play-area-norwich",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/norwich/woodville-play-park-norwich",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
@@ -1122,6 +866,10 @@
   {
     "path": "/soft-play/nottingham/playground-nottingham",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
+  },
+  {
+    "path": "/soft-play/nottingham/pop-and-play-by-holly-nottingham",
+    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },
   {
     "path": "/soft-play/nottingham/poplar-avenue-playground-nottingham",
@@ -1184,10 +932,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/portsmouth/hayling-island-beach-playground-portsmouth",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/portsmouth/kings-road-play-area-portsmouth",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
@@ -1201,10 +945,6 @@
   },
   {
     "path": "/soft-play/portsmouth/somerstown-adventure-playground-portsmouth",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/portsmouth/somerstown-play-area-portsmouth",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
@@ -1248,10 +988,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },
   {
-    "path": "/soft-play/sheffield/ikea-play-area",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type retail"
-  },
-  {
     "path": "/soft-play/sheffield/manic-bouncy-castles",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },
@@ -1262,10 +998,6 @@
   {
     "path": "/soft-play/sheffield/meadowhall",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type retail"
-  },
-  {
-    "path": "/soft-play/sheffield/meadowhall-riverside-playground",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
     "path": "/soft-play/sheffield/sheffield-bouncy-castle-hire",
@@ -1372,31 +1104,11 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/southend/friars-park-childrens-play-area-the-bunkers",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/southend/gunners-park-toddler-play-area-southend-on-sea",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/southend/john-burrows-play-ground-southend-on-sea",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): outdoor playground"
-  },
-  {
     "path": "/soft-play/southend/jones-memorial-childrens-play-area",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/southend/leigh-library-gardens-play-area",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/southend/lifstan-way-play-area-southend-on-sea",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/southend/manners-way-childrens-play-area",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
@@ -1405,10 +1117,6 @@
   },
   {
     "path": "/soft-play/southend/priory-park-childrens-play-area",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/southend/scott-park-childrens-play-area",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
@@ -1436,14 +1144,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/stoke/kids-play-area-longton-park-stoke",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/stoke/marshall-grove-play-area-stoke-on-trent",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
     "path": "/soft-play/stoke/miles-green-park-stoke-on-trent",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): park"
   },
@@ -1468,10 +1168,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): playgroup"
   },
   {
-    "path": "/soft-play/sunderland/the-playgroup-patch-sunderland",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): playgroup sessions"
-  },
-  {
     "path": "/soft-play/sunderland/washington-village-play-park",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
@@ -1494,10 +1190,6 @@
   {
     "path": "/soft-play/swansea/gors-avenue-play-area-swansea",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/swansea/happy-hearts-wales-soft-play-hire-swansea",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type mobile-hire"
   },
   {
     "path": "/soft-play/swansea/memorial-park-childrens-play-area",
@@ -1585,10 +1277,6 @@
   },
   {
     "path": "/soft-play/york/old-railway-station-play-area-york",
-    "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
-  },
-  {
-    "path": "/soft-play/york/play-area-york",
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {

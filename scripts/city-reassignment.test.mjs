@@ -144,9 +144,14 @@ test('every approved move: old URL 301s once to the new URL, which is live in th
       assert.ok(live.has(finalU) || gone.has(finalU), `${finalU} not in static export`)
       continue
     }
+    // Retired after its move (phase18-01 playgrounds/hire): the new URL is 410, and an old URL that
+    // earned Search Console clicks 301s to the hub instead of into the 410.
+    if (gone.has(newUrl)) {
+      assert.ok([newUrl, `/soft-play/${m.to_city}`].includes(redirects.get(oldUrl)), oldUrl)
+      continue
+    }
     assert.equal(redirects.get(oldUrl), newUrl, oldUrl)
     assert.ok(!redirects.has(newUrl), `${newUrl} is itself redirected`)
-    if (gone.has(newUrl)) continue
     assert.ok(live.has(newUrl), `${newUrl} not in static export`)
     if (byId.has(m.id)) assert.equal(byId.get(m.id).townSlug, m.to_city)
   }
@@ -159,11 +164,18 @@ test('older URLs of a moved venue (slug fixes, earlier moves) also land on the n
   assert.ok([...redirects.values()].filter((d) => finals.has(d)).length > moves.length, 'older redirects were re-pointed')
 })
 
-test('held-back moves are untouched', () => {
+test('held-back moves: kept ones are untouched, decided ones landed (phase18-03/04)', () => {
   assert.equal(held.length, 12)
   for (const m of held) {
-    assert.ok(!redirects.has(`/soft-play/${m.from_city}/${m.from_slug}`), `${m.name} was moved`)
-    if (byId.has(m.id)) assert.equal(byId.get(m.id).townSlug, m.from_city)
+    assert.ok(m.resolved, `${m.name} has no decision`)
+    const from = `/soft-play/${m.from_city}/${m.from_slug}`
+    if (m.resolved.startsWith('moved')) {
+      assert.equal(redirects.get(from), `/soft-play/${m.to_city}/${m.to_slug}`, `${m.name} old URL`)
+      if (byId.has(m.id)) assert.equal(byId.get(m.id).townSlug, m.to_city)
+    } else {
+      assert.ok(!redirects.has(from), `${m.name} was moved`)
+      if (byId.has(m.id)) assert.equal(byId.get(m.id).townSlug, m.from_city)
+    }
   }
 })
 

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { getPool } from '@/lib/pool'
 import { verifyAdminSessionToken } from '@/lib/adminAuth'
+import { refreshOnsGeography } from '@/lib/onsGeography'
 
 const PLANS = new Set(['free', 'premium', 'bespoke'])
 const PLAN_STATUSES = new Set(['inactive', 'active', 'trialing', 'past_due', 'cancelled'])
@@ -193,6 +194,7 @@ export async function POST(req: NextRequest) {
       ]
     )
 
+    await refreshOnsGeography(client, result.rows[0].id)
     return NextResponse.json({ success: true, id: result.rows[0].id, slug: result.rows[0].slug })
   } catch (err) {
     console.error('[admin/venues] POST error:', err)

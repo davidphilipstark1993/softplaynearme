@@ -10,6 +10,8 @@ import { totalPagesFor, hubPagePath } from '@/lib/pagination'
 import { getHubGuide } from '@/lib/hubGuides'
 import { getLondonAreaHubs, londonAreaPath } from '@/lib/londonAreaHubs'
 import { HUB_SLUGS, hubPath } from '@/lib/categoryHubs'
+import { COUNTIES, MIN_COUNTY_VENUES, countyFor, countyPath } from '@/lib/counties'
+import { isVisibleVenueType } from '@/lib/venueTypes'
 
 // Paths that 301 elsewhere (data/redirects.json, served by proxy.ts) are never
 // listed — submitting a URL that immediately redirects is the same mixed signal as
@@ -61,6 +63,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const addedVenueKeys = new Set<string>()
   const cityLastMod = new Map<string, Date>()
   let dbAvailable = false
+  // County pages (lib/counties.ts): listed only with enough indexable venues, same rule as the page.
+  const countyVenues = new Map<string, number>()
+  const countyLastMod = new Map<string, Date>()
   const bumpCity = (citySlug: string, d: Date | undefined) => {
     const merged = later(cityLastMod.get(citySlug), d)
     if (merged) cityLastMod.set(citySlug, merged)
@@ -74,9 +79,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       // venue_pricing / venue_sessions may be missing on an old DB: then count none.
       let result
       try {
-        result = await client.query(`SELECT v.city_slug, v.slug, v.updated_at, ${VENUE_FACT_COLUMNS}, ${VENUE_FACT_COUNTS_SQL} FROM venues v WHERE v.is_active = true`)
+        result = await client.query(`SELECT v.city_slug, v.slug, v.updated_at, v.ons_district, v.ons_county, ${VENUE_FACT_COLUMNS}, ${VENUE_FACT_COUNTS_SQL} FROM venues v WHERE v.is_active = true`)
       } catch {
-        result = await client.query(`SELECT v.city_slug, v.slug, v.updated_at, ${VENUE_FACT_COLUMNS}, 0 AS price_rows, 0 AS session_rows FROM venues v WHERE v.is_active = true`)
+        result = await client.query(`SELECT v.city_slug, v.slug, v.updated_at, v.ons_district, v.ons_county, ${VENUE_FACT_COLUMNS}, 0 AS price_rows, 0 AS session_rows FROM venues v WHERE v.is_active = true`)
       }
 
       dbAvailable = true
@@ -85,6 +90,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         bumpCity(venue.city_slug, updated)
 
         if (!isVenueIndexable(venue)) continue // same rule as the page's noindex (lib/indexing.ts)
+        const county = isVisibleVenueType(venue.venue_type) ? countyFor(venue) : undefined
+        if (county) {
+          countyVenues.set(county.slug, (countyVenues.get(county.slug) ?? 0) + 1)
+          const merged = later(countyLastMod.get(county.slug), updated)
+          if (merged) countyLastMod.set(county.slug, merged)
+        }
 
         const listed = `/soft-play/${venue.city_slug}/${venue.slug}`
         const moved = redirectFor(listed)
@@ -218,10 +229,24 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/about`, changeFrequency: 'monthly', priority: 0.5 },
     { url: `${baseUrl}/contact`, changeFrequency: 'monthly', priority: 0.5 },
     { url: `${baseUrl}/privacy`, changeFrequency: 'yearly', priority: 0.3 },
+    { url: `${baseUrl}/terms`, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/blog`, lastModified: blogLastMod, changeFrequency: 'weekly', priority: 0.7 },
     { url: `${baseUrl}/pricing`, changeFrequency: 'monthly', priority: 0.5 },
+    { url: `${baseUrl}/editorial-policy`, changeFrequency: 'yearly', priority: 0.3 },
+    // Price comparison and tools (SEO programme wave 1, docs/SEO-PROGRAMME.md)
+    { url: `${baseUrl}/soft-play-prices`, lastModified: siteLastMod, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/tools`, changeFrequency: 'monthly', priority: 0.5 },
+    { url: `${baseUrl}/tools/soft-play-cost-calculator`, changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${baseUrl}/tools/party-cost-calculator`, changeFrequency: 'monthly', priority: 0.6 },
     // National category hubs (Phase 5)
     ...HUB_SLUGS.map((s) => ({ url: `${baseUrl}${hubPath(s)}`, lastModified: siteLastMod, changeFrequency: 'weekly' as const, priority: 0.8 })),
+    // County pages. Without the DB we can't count their venues, so list them all (each has 30+).
+    ...COUNTIES.filter((c) => !dbAvailable || (countyVenues.get(c.slug) ?? 0) >= MIN_COUNTY_VENUES).map((c) => ({
+      url: `${baseUrl}${countyPath(c.slug)}`,
+      lastModified: countyLastMod.get(c.slug),
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    })),
   ]
 
   return [...topLevel, ...blogEntries, ...hubEntries, ...londonAreaEntries, ...venueEntries]

@@ -8,7 +8,8 @@
   "to_slug": "jungle-monkeys",
   "method": "locality: district \"Sheffield\" (12.5km)",
   "confidence": "high",
-  "held_because": "reversal: was moved sheffield->barnsley"
+  "held_because": "reversal: was moved sheffield->barnsley",
+  "resolved": "kept (29 Nov 2026): see phase18-04 for why"
  },
  {
   "id": 423,
@@ -19,7 +20,8 @@
   "to_slug": "little-p-s-play-town",
   "method": "locality: parish \"Walsall, unparished area\" (6.0km)",
   "confidence": "high",
-  "held_because": "overrides 12 Nov Birmingham sweep (hand-picked aldridge)"
+  "held_because": "overrides 12 Nov Birmingham sweep (hand-picked aldridge)",
+  "resolved": "kept (29 Nov 2026): see phase18-04 for why"
  },
  {
   "id": 622,
@@ -30,7 +32,8 @@
   "to_slug": "phantom-winger-wacky-warehouse",
   "method": "nearest-hub 22.2km (next lancaster 28.6km)",
   "confidence": "low",
-  "held_because": "reversal: was moved blackpool->bolton"
+  "held_because": "reversal: was moved blackpool->bolton",
+  "resolved": "moved to blackpool by phase18-04 (29 Nov 2026)"
  },
  {
   "id": 720,
@@ -41,7 +44,8 @@
   "to_slug": "tiny-tots-town",
   "method": "locality: bua \"Llanelli\" (3.4km)",
   "confidence": "high",
-  "held_because": "reversal: was moved llanelli->swansea"
+  "held_because": "reversal: was moved llanelli->swansea",
+  "resolved": "kept (29 Nov 2026): see phase18-04 for why"
  },
  {
   "id": 864,
@@ -52,7 +56,8 @@
   "to_slug": "the-wonder-wood",
   "method": "nearest-hub 30.1km (next kings-lynn 37.1km)",
   "confidence": "low",
-  "held_because": "reversal: was moved norwich->ipswich"
+  "held_because": "reversal: was moved norwich->ipswich",
+  "resolved": "moved to norwich by phase18-03 (29 Nov 2026)"
  },
  {
   "id": 1081,
@@ -63,7 +68,8 @@
   "to_slug": "scallywags-indoor-play-centre",
   "method": "locality: parish \"Dudley, unparished area\" (3.9km)",
   "confidence": "high",
-  "held_because": "overrides 12 Nov Birmingham sweep (hand-picked stourbridge)"
+  "held_because": "overrides 12 Nov Birmingham sweep (hand-picked stourbridge)",
+  "resolved": "kept (29 Nov 2026): see phase18-04 for why"
  },
  {
   "id": 1086,
@@ -74,7 +80,8 @@
   "to_slug": "zig-zags-play-and-party",
   "method": "locality: parish \"Dudley, unparished area\" (4.2km)",
   "confidence": "high",
-  "held_because": "overrides 12 Nov Birmingham sweep (hand-picked stourbridge)"
+  "held_because": "overrides 12 Nov Birmingham sweep (hand-picked stourbridge)",
+  "resolved": "kept (29 Nov 2026): see phase18-04 for why"
  },
  {
   "id": 1116,
@@ -85,7 +92,8 @@
   "to_slug": "jr-playhouse-birmingham",
   "method": "locality: bua \"Birmingham\" (11.1km)",
   "confidence": "high",
-  "held_because": "reversal: was moved birmingham->solihull (12 Nov Birmingham sweep)"
+  "held_because": "reversal: was moved birmingham->solihull (12 Nov Birmingham sweep)",
+  "resolved": "kept (29 Nov 2026): see phase18-04 for why"
  },
  {
   "id": 1703,
@@ -96,7 +104,8 @@
   "to_slug": "captain-sandy-s-play-cove",
   "method": "nearest-hub 20.1km (next doncaster 31.9km)",
   "confidence": "medium",
-  "held_because": "reversal: was moved lincoln->doncaster"
+  "held_because": "reversal: was moved lincoln->doncaster",
+  "resolved": "kept (29 Nov 2026): see phase18-04 for why"
  },
  {
   "id": 1721,
@@ -107,7 +116,8 @@
   "to_slug": "east-leake-play-area",
   "method": "ttwa \"Nottingham\" (13.9km)",
   "confidence": "medium",
-  "held_because": "reversal: was moved nottingham->leicester"
+  "held_because": "reversal: was moved nottingham->leicester",
+  "resolved": "kept (29 Nov 2026): see phase18-04 for why"
  },
  {
   "id": 1731,
@@ -118,7 +128,8 @@
   "to_slug": "childs-play-leisure",
   "method": "ttwa \"Nottingham\" (15.9km)",
   "confidence": "medium",
-  "held_because": "reversal: was moved nottingham->leicester"
+  "held_because": "reversal: was moved nottingham->leicester",
+  "resolved": "kept (29 Nov 2026): see phase18-04 for why"
  },
  {
   "id": 1861,
@@ -129,6 +140,7 @@
   "to_slug": "children-s-centre-washington",
   "method": "locality: parish \"Sunderland, unparished area\" (10.3km)",
   "confidence": "high",
-  "held_because": "reversal: was moved sunderland->newcastle"
+  "held_because": "reversal: was moved sunderland->newcastle",
+  "resolved": "kept (29 Nov 2026): see phase18-04 for why"
  }
 ]

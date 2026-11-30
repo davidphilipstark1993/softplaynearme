@@ -18,6 +18,7 @@ import { Footer } from '@/components/layout/Footer'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
 import { buildBreadcrumbSchema, buildFAQSchema, buildItemListSchema, buildCollectionPageSchema } from '@/lib/schema'
 import { JsonLd } from '@/components/seo/JsonLd'
+import { TrackPageEvent } from '@/components/analytics/TrackPageEvent'
 import { getLocationContent } from '@/lib/locationContent'
 import { getPostForCity, getPostsForCity } from '@/lib/blogPosts'
 import { LocationIntro } from '@/components/location/LocationIntro'
@@ -29,7 +30,7 @@ import { formatAddressLine } from '@/lib/sanitize'
 import { FilterSidebar, ActiveFilterBar } from '@/components/search/FilterSidebar'
 import { NewsletterSignup } from '@/components/newsletter/NewsletterSignup'
 import { AdSlot } from '@/components/ads/AdSlot'
-import { isSoftPlayVenueType, VISIBLE_VENUE_TYPES, visibleVenueTypeSql } from '@/lib/venueTypes'
+import { isSoftPlayVenueType, isVisibleVenueType, VISIBLE_VENUE_TYPES, visibleVenueTypeSql } from '@/lib/venueTypes'
 import { getCardQuote, formatLastVerified } from '@/lib/venueCardText'
 import { isVerified } from '@/lib/plans'
 import { FeaturedImpression } from '@/components/venue/FeaturedImpression'
@@ -48,6 +49,7 @@ import { VenueCardFacts } from '@/components/venue/VenueCardFacts'
 import { VenueComparisonTable } from '@/components/location/VenueComparisonTable'
 import { HubGuide, NearbyHubs } from '@/components/location/HubGuide'
 import { NearTown } from '@/components/location/NearTown'
+import { COUNTIES, countyFor, countyPath } from '@/lib/counties'
 import { hubCentre, rankNearest, THIN_HUB_MAX_VENUES, NEAREST_MAX_MILES, NEAREST_SHOW, type NearestCandidate } from '@/lib/nearestVenues'
 import { getHubGuide, buildDataGuide, buildGuideTitle, buildAnswerFirst, composeGuideFaqs } from '@/lib/hubGuides'
 import { listingBoost } from '@/lib/ownerData'
@@ -212,6 +214,8 @@ interface Venue {
   plan?: string
   plan_status?: string
   claimed_by_owner?: boolean
+  ons_district?: string | null
+  ons_county?: string | null
 }
 
 interface VenueFilters {
@@ -256,6 +260,8 @@ function staticToDisplayVenue(sv: StaticVenue): Venue {
     last_verified_at: sv.lastVerified || undefined,
     featured: sv.featured ?? false,
     venue_type: sv.venueType ?? null,
+    ons_district: sv.onsDistrict ?? null,
+    ons_county: sv.onsCounty ?? null,
   }
 }
 
@@ -579,10 +585,20 @@ export default async function CityPage({ params, searchParams }: PageProps) {
     'birthday-parties': coreForFilters.filter((v) => v.parties).length,
     'sen-friendly': coreForFilters.filter((v) => v.sen_friendly).length,
   }
-  const visibleFilters = filters.filter(
+  // Filter pages exist only for configured cities (FilterPageContent 404s otherwise),
+  // so static-only towns (Chester, Exeter …) must not link to them.
+  const visibleFilters = !cityConfig ? [] : filters.filter(
     (f) => (f.slug !== 'open-now' || openNowAvailable) && (!(f.slug in filterSupport) || (hubState.indexable && filterSupport[f.slug] >= INDEXING.minFilterVenues))
   )
   const nearbyCities = cityConfig ? getNearbyCities(city) : []
+  // County pages holding at least 2 of this hub's venues (a hub can straddle a county line).
+  const countyHits = new Map<string, number>()
+  for (const v of allCityVenues) {
+    const c = isVisibleVenueType(v.venue_type) ? countyFor(v) : undefined
+    if (c) countyHits.set(c.slug, (countyHits.get(c.slug) ?? 0) + 1)
+  }
+  const hubCounties = COUNTIES.filter((c) => (countyHits.get(c.slug) ?? 0) >= 2)
+    .sort((a, b) => (countyHits.get(b.slug) ?? 0) - (countyHits.get(a.slug) ?? 0))
 
   // Pagination — see VENUES_PER_PAGE above for why. Clamp to the real last
   // page so an out-of-range ?page= doesn't render an empty grid.
@@ -666,7 +682,7 @@ export default async function CityPage({ params, searchParams }: PageProps) {
   // Use reusable schema builders from lib/schema.ts
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: baseUrl },
-    ...(guide ? [{ name: 'Soft Play', url: `${baseUrl}/soft-play` }] : []),
+    { name: 'Soft Play', url: `${baseUrl}/soft-play` },
     { name: `Soft Play in ${displayName}`, url: `${baseUrl}/soft-play/${city}` },
   ])
 
@@ -780,11 +796,12 @@ export default async function CityPage({ params, searchParams }: PageProps) {
       <JsonLd data={faqSchema} />
       <JsonLd data={itemListSchema} />
       <JsonLd data={collectionPageSchema} />
+      <TrackPageEvent name="city_view" params={{ city_slug: city, page: pageNum }} />
 
       <div className="min-h-screen bg-slate-50">
         <Header />
 
-        <Breadcrumbs items={[...(guide ? [{ label: 'Soft Play', href: '/soft-play' }] : []), { label: `Soft Play in ${displayName}` }]} />
+        <Breadcrumbs items={[{ label: 'Soft Play', href: '/soft-play' }, { label: `Soft Play in ${displayName}` }]} />
 
         {/* Hero */}
         <div className="bg-gradient-to-br from-purple-600 to-pink-500 text-white py-10 sm:py-12 px-4">
@@ -823,26 +840,26 @@ export default async function CityPage({ params, searchParams }: PageProps) {
 
 
         {/* Sticky Filters */}
-        <div className="bg-white border-b border-slate-200 py-3 sticky top-16 z-40">
+        {/* Sticky from tablet up only: on a phone a second sticky bar under the
+            header would hold ~18% of the screen while scrolling the list. */}
+        <div className="bg-white border-b border-slate-200 py-3 md:sticky md:top-16 z-40">
           <div className="max-w-7xl mx-auto px-4 overflow-x-auto">
             <div className="flex gap-2 min-w-max">
-              <Link href={`/soft-play/${city}`}>
-                <Button variant={!filter ? 'default' : 'outline'} size="sm" className={!filter ? 'bg-purple-600' : ''}>
+              <Button asChild variant={!filter ? 'default' : 'outline'} size="sm" className={!filter ? 'bg-purple-600' : ''}>
+                <Link href={`/soft-play/${city}`}>
                   All Venues
-                </Button>
-              </Link>
-              {visibleFilters.map((f) => (
-                <Link key={f.slug} href={`/soft-play/${city}/${f.slug}`}>
-                  <Button variant="outline" size="sm">
-                    {f.name}
-                  </Button>
                 </Link>
-              ))}
-              <Link href={`/soft-play/${city}?filter=other`}>
-                <Button variant={filter === 'other' ? 'default' : 'outline'} size="sm" className={filter === 'other' ? 'bg-purple-600' : ''}>
-                  Other Family Activities
+              </Button>
+              {visibleFilters.map((f) => (
+                <Button key={f.slug} asChild variant="outline" size="sm">
+                  <Link href={`/soft-play/${city}/${f.slug}`}>{f.name}</Link>
                 </Button>
-              </Link>
+              ))}
+              <Button asChild variant={filter === 'other' ? 'default' : 'outline'} size="sm" className={filter === 'other' ? 'bg-purple-600' : ''}>
+                <Link href={`/soft-play/${city}?filter=other`}>
+                  Other Family Activities
+                </Link>
+              </Button>
             </div>
           </div>
         </div>
@@ -909,7 +926,7 @@ export default async function CityPage({ params, searchParams }: PageProps) {
                     <span className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wide text-amber-700 bg-amber-100 border border-amber-200 rounded-full px-2.5 py-1">
                       Sponsored
                     </span>
-                    <span className="text-xs text-slate-400">Placed by our Bespoke partners</span>
+                    <span className="text-xs text-slate-500">Placed by our Bespoke partners</span>
                   </div>
                   <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
                     {sponsoredVenues.map((venue) => (
@@ -1016,7 +1033,7 @@ export default async function CityPage({ params, searchParams }: PageProps) {
             <h2 className="text-lg font-semibold text-slate-700">
               {showCurated ? `All Soft Play in ${displayName} ` : ''}{headlineCount} {headlineCount === 1 ? 'venue' : 'venues'}{!showCurated ? ' found' : ''}
               {totalPages > 1 && (
-                <span className="text-slate-400 font-normal">
+                <span className="text-slate-500 font-normal">
                   {' '}&mdash; showing {(pageNum - 1) * VENUES_PER_PAGE + 1}&ndash;{Math.min(pageNum * VENUES_PER_PAGE, venues.length)}
                 </span>
               )}
@@ -1029,9 +1046,9 @@ export default async function CityPage({ params, searchParams }: PageProps) {
               <MapPin className="w-12 h-12 mx-auto text-slate-300 mb-4" />
               <h3 className="text-xl font-semibold text-slate-700 mb-2">No venues found yet</h3>
               <p className="text-slate-500 mb-6">We&apos;re still building our directory for {displayName}.</p>
-              <Link href="/add-venue">
-                <Button className="bg-purple-600 hover:bg-purple-700">Add a Venue</Button>
-              </Link>
+              <Button asChild className="bg-purple-600 hover:bg-purple-700">
+                <Link href="/add-venue">Add a Venue</Link>
+              </Button>
             </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -1095,7 +1112,7 @@ export default async function CityPage({ params, searchParams }: PageProps) {
                           <Star className="w-3 h-3 text-yellow-400 fill-current" />
                           <span className="text-slate-800">{Number(venue.avg_rating).toFixed(1)}</span>
                           {venue.review_count && venue.review_count > 0 && (
-                            <span className="text-slate-400 font-normal">({venue.review_count.toLocaleString()})</span>
+                            <span className="text-slate-500 font-normal">({venue.review_count.toLocaleString()})</span>
                           )}
                         </div>
                       ) : null}
@@ -1167,7 +1184,7 @@ export default async function CityPage({ params, searchParams }: PageProps) {
                     )}
 
                     {verifiedOn && (
-                      <p className="text-xs text-slate-400 mt-2">
+                      <p className="text-xs text-slate-500 mt-2">
                         Verified {verifiedOn}
                       </p>
                     )}
@@ -1216,27 +1233,27 @@ export default async function CityPage({ params, searchParams }: PageProps) {
           {totalPages > 1 && (
             <nav aria-label="Venue list pages" className="flex flex-wrap items-center justify-center gap-2 mt-8">
               {pageNum > 1 && (
-                <Link href={buildPageHref(pageNum - 1)} rel="prev">
-                  <Button variant="outline" size="sm">Previous</Button>
-                </Link>
+                <Button asChild variant="outline" size="sm">
+                  <Link href={buildPageHref(pageNum - 1)} rel="prev">Previous</Link>
+                </Button>
               )}
               {pageWindow(pageNum, totalPages).map((p, i) =>
                 p === null ? (
-                  <span key={`gap-${i}`} className="px-1 text-slate-400" aria-hidden="true">&hellip;</span>
+                  <span key={`gap-${i}`} className="px-1 text-slate-500" aria-hidden="true">&hellip;</span>
                 ) : p === pageNum ? (
                   <span key={p} aria-current="page" className="inline-flex h-8 min-w-8 items-center justify-center rounded-md bg-purple-600 px-2 text-sm font-medium text-white">
                     {p}
                   </span>
                 ) : (
-                  <Link key={p} href={buildPageHref(p)} aria-label={`Page ${p}`}>
-                    <Button variant="outline" size="sm" className="min-w-8 px-2">{p}</Button>
-                  </Link>
+                  <Button key={p} asChild variant="outline" size="sm" className="min-w-8 px-2">
+                    <Link href={buildPageHref(p)} aria-label={`Page ${p}`}>{p}</Link>
+                  </Button>
                 )
               )}
               {pageNum < totalPages && (
-                <Link href={buildPageHref(pageNum + 1)} rel="next">
-                  <Button variant="outline" size="sm">Next</Button>
-                </Link>
+                <Button asChild variant="outline" size="sm">
+                  <Link href={buildPageHref(pageNum + 1)} rel="next">Next</Link>
+                </Button>
               )}
             </nav>
           )}
@@ -1279,6 +1296,7 @@ export default async function CityPage({ params, searchParams }: PageProps) {
           <AdSlot placement="city_page" city={city} className="mt-12" />
 
           {/* Category Links */}
+          {visibleFilters.length > 0 && (
           <section aria-labelledby="category-heading" className="mt-12">
             <h2 id="category-heading" className="text-xl font-semibold mb-4">Browse by Category in {displayName}</h2>
             <div className="flex flex-wrap gap-2">
@@ -1291,6 +1309,7 @@ export default async function CityPage({ params, searchParams }: PageProps) {
               ))}
             </div>
           </section>
+          )}
 
           {/* Popular Areas — London only, postcode-derived */}
           {city === 'london' && (
@@ -1313,7 +1332,7 @@ export default async function CityPage({ params, searchParams }: PageProps) {
                             : 'hover:bg-purple-50 hover:border-purple-300 cursor-pointer py-1.5 px-3'
                         }
                       >
-                        {a.name}{count > 0 && <span className={isActive ? 'text-purple-100' : 'text-slate-400'}> ({count})</span>}
+                        {a.name}{count > 0 && <span className={isActive ? 'text-purple-100' : 'text-slate-500'}> ({count})</span>}
                       </Badge>
                     </Link>
                   )
@@ -1345,6 +1364,21 @@ export default async function CityPage({ params, searchParams }: PageProps) {
                   <Link key={area} href={href}>
                     <Badge variant="outline" className="hover:bg-purple-50 hover:border-purple-300 cursor-pointer py-1.5 px-3">
                       {area}
+                    </Badge>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {hubCounties.length > 0 && (
+            <section aria-labelledby="county-pages-heading" className="mt-12">
+              <h2 id="county-pages-heading" className="text-xl font-semibold mb-4">Soft play across the county</h2>
+              <div className="flex flex-wrap gap-2">
+                {hubCounties.map((c) => (
+                  <Link key={c.slug} href={countyPath(c.slug)}>
+                    <Badge variant="outline" className="hover:bg-purple-50 hover:border-purple-300 cursor-pointer py-1.5 px-3">
+                      Soft play in {c.name}
                     </Badge>
                   </Link>
                 ))}

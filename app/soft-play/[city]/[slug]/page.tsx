@@ -431,10 +431,11 @@ async function getSimilarVenues(
     try {
       const result = await client.query<SimilarVenue>(
         `SELECT name, slug, postcode, toddler_area, sen_friendly, parties
-         FROM venues
+         FROM venues v
          WHERE city_slug = $1
            AND slug != $2
            AND is_active = true
+           AND ${visibleVenueTypeSql()}
            AND (
              ($3 AND toddler_area = true) OR
              ($4 AND sen_friendly = true) OR
@@ -458,7 +459,7 @@ async function getSimilarVenues(
 
   const staticVenues = getStaticVenuesByTown(citySlug)
   return staticVenues
-    .filter(v => v.slug !== excludeSlug)
+    .filter(v => v.slug !== excludeSlug && isVisibleVenueType(v.venueType))
     .filter(v =>
       (tags.toddler_area && v.toddlerArea) ||
       (tags.sen_friendly && v.senFriendly) ||
@@ -580,7 +581,7 @@ async function getNearbyVenues(citySlug: string, excludeSlug: string): Promise<{
     const client = await pool.connect()
     try {
       const result = await client.query(
-        'SELECT name, slug, postcode FROM venues WHERE city_slug = $1 AND slug != $2 AND is_active = true ORDER BY name LIMIT 6',
+        `SELECT name, slug, postcode FROM venues v WHERE v.city_slug = $1 AND v.slug != $2 AND v.is_active = true AND ${visibleVenueTypeSql()} ORDER BY v.name LIMIT 6`,
         [citySlug, excludeSlug]
       )
       if (result.rows.length > 0) return result.rows
@@ -593,7 +594,7 @@ async function getNearbyVenues(citySlug: string, excludeSlug: string): Promise<{
 
   const staticVenues = getStaticVenuesByTown(citySlug)
   return staticVenues
-    .filter(v => v.slug !== excludeSlug)
+    .filter(v => v.slug !== excludeSlug && isVisibleVenueType(v.venueType))
     .slice(0, 6)
     .map(v => ({ name: v.name, slug: v.slug, postcode: v.postcode }))
 }
@@ -814,8 +815,8 @@ export default async function VenuePage({ params }: PageProps) {
   // Breadcrumb schema – uses reusable builder
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Home', url: baseUrl },
-    ...(guideHub ? [{ name: 'Soft Play', url: `${baseUrl}/soft-play` }] : []),
-    { name: guideHub ? hubLinkName : `Soft Play in ${hubLinkName}`, url: `${baseUrl}${hubLink}` },
+    { name: 'Soft Play', url: `${baseUrl}/soft-play` },
+    { name: hubLinkName, url: `${baseUrl}${hubLink}` },
     { name: venue.name, url: `${baseUrl}/soft-play/${city}/${slug}` },
   ])
 
@@ -835,7 +836,7 @@ export default async function VenuePage({ params }: PageProps) {
         <Header backLink={{ href: hubLink, label: hubLinkName }} />
 
         <Breadcrumbs items={[
-          ...(guideHub ? [{ label: 'Soft Play', href: '/soft-play' }] : county ? [{ label: county }] : []),
+          { label: 'Soft Play', href: '/soft-play' },
           { label: hubLinkName, href: hubLink },
           { label: venue.name },
         ]} />
@@ -1190,7 +1191,7 @@ export default async function VenuePage({ params }: PageProps) {
                           <p className="font-medium text-sm truncate">{nv.name}</p>
                           <p className="text-xs text-slate-500">{nv.postcode}</p>
                         </div>
-                        <Navigation className="w-3.5 h-3.5 text-slate-400 ml-auto flex-shrink-0" />
+                        <Navigation className="w-3.5 h-3.5 text-slate-500 ml-auto flex-shrink-0" />
                       </Link>
                     ))}
                   </div>

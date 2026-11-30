@@ -18,6 +18,7 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import pg from 'pg'
+import { ensureOnsColumns, fillOns } from './lib/ons-fill.mjs'
 
 const { Pool } = pg
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
@@ -51,6 +52,14 @@ async function main() {
 
   const pool = new Pool({ connectionString: DB_URL, ssl: { rejectUnauthorized: false } })
   const client = await pool.connect()
+  // County pages need each venue's ONS area; fill new venues and changed postcodes first.
+  // A postcodes.io outage must not block the rebuild.
+  try {
+    await ensureOnsColumns(client)
+    await fillOns(client)
+  } catch (e) {
+    console.warn('ONS geography fill skipped:', e.message)
+  }
 
   // Fetch all non-closed, active venues. is_active (added in phase 6-01) is the
   // real public-visibility switch — the live site filters on it everywhere, so
@@ -66,7 +75,7 @@ async function main() {
       has_sen_sessions, has_role_play, has_multi_level_play,
       google_maps_url, google_place_id, category, notes,
       last_verified_at, price_from, price_to, pricing_hint,
-      main_image_url, featured, venue_type,
+      main_image_url, featured, venue_type, ons_district, ons_county,
       age_range_min, age_range_max, description_source, has_soft_play
     FROM venues
     WHERE status IS DISTINCT FROM 'closed_permanently'
@@ -157,6 +166,9 @@ async function main() {
       ageRangeMax: v.age_range_max ?? null,
       descriptionSource: v.description_source || null,
       hasSoftPlay: v.has_soft_play ?? null,
+      // ONS local authority (scripts/migrations/phase19-01), used by county pages.
+      onsDistrict: v.ons_district || null,
+      onsCounty: v.ons_county || null,
       lastVerified: v.last_verified_at
         ? localDate(v.last_verified_at)
         : (existing.lastVerified || ''),

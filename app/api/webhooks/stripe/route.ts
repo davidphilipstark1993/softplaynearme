@@ -2,8 +2,40 @@ import { NextRequest, NextResponse } from 'next/server'
 import { getPool } from '@/lib/pool'
 import { constructStripeWebhookEvent } from '@/lib/stripe'
 import { sendPremiumActivatedEmail } from '@/lib/email'
+import { planStatusFor } from '@/lib/plans'
 
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.softplaynearme.co.uk'
+
+interface StripeSubscriptionLike {
+  id: string
+  status: string
+  current_period_end?: number
+  items?: { data?: { current_period_end?: number }[] }
+}
+
+/**
+ * Keeps the venue's plan in step with Stripe after sign-up: a failed Direct Debit pauses
+ * Premium, a cancellation ends it when Stripe ends the subscription (at the end of the
+ * paid period), and each renewal moves plan_renews_at on. Needs the
+ * customer.subscription.updated and .deleted events enabled on the Stripe webhook.
+ */
+async function syncSubscription(sub: StripeSubscriptionLike, deleted: boolean) {
+  const periodEnd = sub.items?.data?.[0]?.current_period_end ?? sub.current_period_end
+  try {
+    const res = await getPool().query(
+      `UPDATE venues
+          SET plan_status = $2,
+              plan_renews_at = COALESCE(to_timestamp($3::double precision), plan_renews_at)
+        WHERE stripe_subscription_id = $1`,
+      [sub.id, planStatusFor(sub.status, deleted), periodEnd ?? null],
+    )
+    if (res.rowCount === 0) console.warn('[webhooks/stripe] No venue for subscription', sub.id)
+    return NextResponse.json({ received: true })
+  } catch (err) {
+    console.error('[webhooks/stripe] subscription sync error:', err)
+    return NextResponse.json({ error: 'Server error' }, { status: 500 })
+  }
+}
 
 /**
  * Handles Checkout Sessions completing. In subscription mode with
@@ -22,6 +54,9 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: 'Invalid signature' }, { status: 401 })
   }
 
+  if (event.type === 'customer.subscription.updated' || event.type === 'customer.subscription.deleted') {
+    return syncSubscription(event.data.object as unknown as StripeSubscriptionLike, event.type === 'customer.subscription.deleted')
+  }
   if (event.type !== 'checkout.session.completed') {
     return NextResponse.json({ received: true })
   }

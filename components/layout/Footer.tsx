@@ -142,6 +142,10 @@ export function Footer({ minimal = false, newsletter = true }: FooterProps) {
               <li><Link href="/play-cafes" className="hover:text-white transition-colors">Play Cafés</Link></li>
               <li><Link href="/soft-play-parties" className="hover:text-white transition-colors">Birthday Parties</Link></li>
               <li><Link href="/sen-soft-play" className="hover:text-white transition-colors">SEN Soft Play</Link></li>
+              <li><Link href="/role-play-centres" className="hover:text-white transition-colors">Role-Play Centres</Link></li>
+              <li><Link href="/trampoline-parks" className="hover:text-white transition-colors">Trampoline Parks</Link></li>
+              <li><Link href="/soft-play-prices" className="hover:text-white transition-colors">Soft Play Prices</Link></li>
+              <li><Link href="/tools" className="hover:text-white transition-colors">Cost Calculators</Link></li>
               <li><Link href="/blog" className="hover:text-white transition-colors">Soft Play Blog</Link></li>
               <li><Link href="/newsletter" className="hover:text-white transition-colors">Newsletter Archive</Link></li>
               <li><Link href="/add-venue" className="hover:text-white transition-colors">Add Your Venue</Link></li>
@@ -152,7 +156,9 @@ export function Footer({ minimal = false, newsletter = true }: FooterProps) {
             <ul className="space-y-2 text-sm">
               <li><Link href="/about" className="hover:text-white transition-colors">About Us</Link></li>
               <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
+              <li><Link href="/editorial-policy" className="hover:text-white transition-colors">Editorial Policy</Link></li>
               <li><Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
+              <li><Link href="/terms" className="hover:text-white transition-colors">Terms of Use</Link></li>
             </ul>
             <div className="mt-6 pt-6 border-t border-slate-800">
               <p className="text-sm text-slate-300 font-medium mb-2">Own a soft play?</p>

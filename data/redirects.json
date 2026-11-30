@@ -121,7 +121,7 @@
   },
   {
     "source": "/soft-play/blackpool/phantom-winger-wacky-warehouse-blackpool",
-    "destination": "/soft-play/bolton/phantom-winger-wacky-warehouse",
+    "destination": "/soft-play/blackpool/phantom-winger-wacky-warehouse",
     "permanent": true
   },
   {
@@ -205,11 +205,6 @@
     "permanent": true
   },
   {
-    "source": "/soft-play/norwich/the-wonder-wood",
-    "destination": "/soft-play/ipswich/the-wonder-wood",
-    "permanent": true
-  },
-  {
     "source": "/soft-play/norwich/fun-2-play",
     "destination": "/soft-play/ipswich/fun-2-play",
     "permanent": true
@@ -226,7 +221,7 @@
   },
   {
     "source": "/soft-play/sheffield/born-2-bounce-bouncy-castle-hire-and-soft-play-hire-stockport-tameside-manchester",
-    "destination": "/soft-play/manchester/born-2-bounce-bouncy-castle-hire-and-soft-play-hire-stockport-tameside-manchester",
+    "destination": "/soft-play/manchester",
     "permanent": true
   },
   {
@@ -546,7 +541,7 @@
   },
   {
     "source": "/soft-play/edinburgh/sure-start-children-s-centre-edinburgh",
-    "destination": "/soft-play/newcastle/sure-start-children-s-centre",
+    "destination": "/soft-play/newcastle/galafield-family-hub",
     "permanent": true
   },
   {
@@ -1081,7 +1076,7 @@
   },
   {
     "source": "/soft-play/sheffield/bounce-happy-doncaster-bouncy-castles-soft-play-disco-equipment-mobile-cinema-slush-machines-and-more",
-    "destination": "/soft-play/doncaster/bounce-happy-doncaster-bouncy-castles-soft-play-disco-equipment-mobile-cinema-slush-machines-and-more",
+    "destination": "/soft-play/doncaster",
     "permanent": true
   },
   {
@@ -1271,7 +1266,7 @@
   },
   {
     "source": "/soft-play/manchester/born-2-bounce-bouncy-castle-hire-and-soft-play-hire-stockport-tameside-manchester-manchester",
-    "destination": "/soft-play/manchester/born-2-bounce-bouncy-castle-hire-and-soft-play-hire-stockport-tameside-manchester",
+    "destination": "/soft-play/manchester",
     "permanent": true
   },
   {
@@ -1571,7 +1566,7 @@
   },
   {
     "source": "/soft-play/brighton/selsey-play-park",
-    "destination": "/soft-play/chichester/selsey-play-park",
+    "destination": "/soft-play/chichester",
     "permanent": true
   },
   {
@@ -1616,7 +1611,7 @@
   },
   {
     "source": "/soft-play/sheffield/cbc-hire-bouncy-castles-and-inflatables",
-    "destination": "/soft-play/doncaster/cbc-hire-bouncy-castles-and-inflatables",
+    "destination": "/soft-play/doncaster",
     "permanent": true
   },
   {
@@ -1911,7 +1906,7 @@
   },
   {
     "source": "/soft-play/birmingham/little-play-barn-birmingham",
-    "destination": "/soft-play/birmingham/little-play-barn",
+    "destination": "/soft-play/birmingham",
     "permanent": true
   },
   {
@@ -2056,7 +2051,7 @@
   },
   {
     "source": "/soft-play/bolton/phantom-winger-wacky-warehouse-bolton",
-    "destination": "/soft-play/bolton/phantom-winger-wacky-warehouse",
+    "destination": "/soft-play/blackpool/phantom-winger-wacky-warehouse",
     "permanent": true
   },
   {
@@ -2601,7 +2596,7 @@
   },
   {
     "source": "/soft-play/newcastle/sure-start-children-s-centre-newcastle",
-    "destination": "/soft-play/newcastle/sure-start-children-s-centre",
+    "destination": "/soft-play/newcastle/galafield-family-hub",
     "permanent": true
   },
   {
@@ -4011,7 +4006,7 @@
   },
   {
     "source": "/soft-play/bolton/little-stars-soft-play-limited-blackpool",
-    "destination": "/soft-play/bolton/little-stars-soft-play-limited",
+    "destination": "/soft-play/bolton",
     "permanent": true
   },
   {
@@ -4056,7 +4051,7 @@
   },
   {
     "source": "/soft-play/ipswich/capel-community-play-area-colchester",
-    "destination": "/soft-play/ipswich/capel-community-play-area",
+    "destination": "/soft-play/ipswich",
     "permanent": true
   },
   {
@@ -4596,7 +4591,7 @@
   },
   {
     "source": "/soft-play/bolton/phantom-winger-wacky-warehouse-blackpool",
-    "destination": "/soft-play/bolton/phantom-winger-wacky-warehouse",
+    "destination": "/soft-play/blackpool/phantom-winger-wacky-warehouse",
     "permanent": true
   },
   {
@@ -4661,7 +4656,7 @@
   },
   {
     "source": "/soft-play/southend/lymington-meadows-playground-bournemouth",
-    "destination": "/soft-play/southampton/lymington-meadows-playground",
+    "destination": "/soft-play/southampton",
     "permanent": true
   },
   {
@@ -4741,7 +4736,7 @@
   },
   {
     "source": "/soft-play/birmingham/little-play-barn-glasgow",
-    "destination": "/soft-play/birmingham/little-play-barn",
+    "destination": "/soft-play/birmingham",
     "permanent": true
   },
   {
@@ -4811,7 +4806,7 @@
   },
   {
     "source": "/soft-play/sunderland/barnes-park-play-area-edinburgh",
-    "destination": "/soft-play/sunderland/barnes-park-play-area",
+    "destination": "/soft-play/sunderland",
     "permanent": true
   },
   {
@@ -5341,7 +5336,7 @@
   },
   {
     "source": "/soft-play/newcastle/sure-start-children-s-centre-edinburgh",
-    "destination": "/soft-play/newcastle/sure-start-children-s-centre",
+    "destination": "/soft-play/newcastle/galafield-family-hub",
     "permanent": true
   },
   {
@@ -5401,7 +5396,7 @@
   },
   {
     "source": "/soft-play/southend/southampton-soft-play-hire-j-w-bouncy-castles-portsmouth",
-    "destination": "/soft-play/southampton/southampton-soft-play-hire-j-w-bouncy-castles",
+    "destination": "/soft-play/southampton",
     "permanent": true
   },
   {
@@ -5721,7 +5716,7 @@
   },
   {
     "source": "/soft-play/birmingham/luxe-soft-play-hire-wolverhampton-birmingham",
-    "destination": "/soft-play/wolverhampton/luxe-soft-play-hire-wolverhampton-birmingham",
+    "destination": "/soft-play/wolverhampton",
     "permanent": true
   },
   {
@@ -6306,7 +6301,7 @@
   },
   {
     "source": "/soft-play/portsmouth/selsey-play-park",
-    "destination": "/soft-play/chichester/selsey-play-park",
+    "destination": "/soft-play/chichester",
     "permanent": true
   },
   {
@@ -6526,7 +6521,7 @@
   },
   {
     "source": "/soft-play/doncaster/bounce-buddies-doncaster",
-    "destination": "/soft-play/barnsley/bounce-buddies",
+    "destination": "/soft-play/barnsley",
     "permanent": true
   },
   {
@@ -6706,12 +6701,12 @@
   },
   {
     "source": "/soft-play/stoke/gutterscroft-play-area-stoke-on-trent",
-    "destination": "/soft-play/crewe/gutterscroft-play-area-stoke-on-trent",
+    "destination": "/soft-play/crewe",
     "permanent": true
   },
   {
     "source": "/soft-play/stoke/greendale-gardens-play-area-stoke-on-trent",
-    "destination": "/soft-play/crewe/greendale-gardens-play-area-stoke-on-trent",
+    "destination": "/soft-play/crewe",
     "permanent": true
   },
   {
@@ -7111,7 +7106,7 @@
   },
   {
     "source": "/soft-play/bridlington/bonkers-play-area",
-    "destination": "/soft-play/bridlington/bonkers-play-area-bridlington",
+    "destination": "/soft-play/bridlington",
     "permanent": true
   },
   {
@@ -7251,7 +7246,7 @@
   },
   {
     "source": "/soft-play/glasgow/little-play-barn-glasgow",
-    "destination": "/soft-play/birmingham/little-play-barn",
+    "destination": "/soft-play/birmingham",
     "permanent": true
   },
   {
@@ -7751,7 +7746,7 @@
   },
   {
     "source": "/soft-play/leeds/junglecatz-soft-play",
-    "destination": "/soft-play/leeds/junglecatz-soft-play-leeds",
+    "destination": "/soft-play/leeds",
     "permanent": true
   },
   {
@@ -7916,7 +7911,7 @@
   },
   {
     "source": "/soft-play/leeds/woodhouse-moor-playground",
-    "destination": "/soft-play/leeds/woodhouse-moor-playground-leeds",
+    "destination": "/soft-play/leeds",
     "permanent": true
   },
   {
@@ -8176,7 +8171,7 @@
   },
   {
     "source": "/soft-play/york/play-area",
-    "destination": "/soft-play/york/play-area-york",
+    "destination": "/soft-play/york",
     "permanent": true
   },
   {
@@ -8397,6 +8392,556 @@
   {
     "source": "/soft-play/york/flying-legends-wacky-warehouse",
     "destination": "/soft-play/york/flying-legends-york",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/leeds/junglecatz-soft-play-leeds",
+    "destination": "/soft-play/leeds",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/sunderland/the-playgroup-patch-sunderland",
+    "destination": "/soft-play/sunderland",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/sunderland/mister-twister-s-jump-centre-sunderland",
+    "destination": "/soft-play/sunderland",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/wolverhampton/luxe-soft-play-hire-wolverhampton-birmingham",
+    "destination": "/soft-play/wolverhampton",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/newcastle/sure-start-children-s-centre",
+    "destination": "/soft-play/newcastle/galafield-family-hub",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/phantom-winger-wacky-warehouse",
+    "destination": "/soft-play/blackpool/phantom-winger-wacky-warehouse",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/ipswich/the-wonder-wood",
+    "destination": "/soft-play/norwich/the-wonder-wood",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-dundee",
+    "destination": "/soft-play/dundee",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-stirling",
+    "destination": "/soft-play/stirling",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-coventry",
+    "destination": "/soft-play/coventry",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-milton-keynes",
+    "destination": "/soft-play/milton-keynes",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-oxford",
+    "destination": "/soft-play/oxford",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-cambridge",
+    "destination": "/soft-play/cambridge",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-reading",
+    "destination": "/soft-play",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-southampton",
+    "destination": "/soft-play/southampton",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-plymouth",
+    "destination": "/soft-play/plymouth",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-exeter",
+    "destination": "/soft-play/exeter",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-swindon",
+    "destination": "/soft-play/swindon",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-wolverhampton",
+    "destination": "/soft-play/wolverhampton",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-stoke-on-trent",
+    "destination": "/soft-play/stoke",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-derby",
+    "destination": "/soft-play/derby",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-chester",
+    "destination": "/soft-play/chester",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-preston",
+    "destination": "/soft-play",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-middlesbrough",
+    "destination": "/soft-play",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-peterborough",
+    "destination": "/soft-play/peterborough",
+    "permanent": true
+  },
+  {
+    "source": "/blog/best-soft-play-in-northampton",
+    "destination": "/soft-play/northampton",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/manchester/wythenshawe-park-play-area-manchester",
+    "destination": "/soft-play/manchester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/colchester/woodpecker-lane-play-area-colchester",
+    "destination": "/soft-play/colchester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/birmingham/little-play-barn",
+    "destination": "/soft-play/birmingham",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/stoke/kids-play-area-longton-park-stoke",
+    "destination": "/soft-play/stoke",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/doncaster/barnby-dun-playground-doncaster",
+    "destination": "/soft-play/doncaster",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/norwich/childrens-playing-area-longwater-lane-park",
+    "destination": "/soft-play/norwich",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bournemouth/pigeon-close-children-s-play-park-bournmouth",
+    "destination": "/soft-play/bournemouth",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/colchester/kids-playground",
+    "destination": "/soft-play/colchester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/birmingham/handsworth-play-area-birmingham",
+    "destination": "/soft-play/birmingham",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/doncaster/bounce-happy-doncaster-bouncy-castles-soft-play-disco-equipment-mobile-cinema-slush-machines-and-more",
+    "destination": "/soft-play/doncaster",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/southend/friars-park-childrens-play-area-the-bunkers",
+    "destination": "/soft-play/southend",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/inverness/inshes-wood-play-area-1-inverness",
+    "destination": "/soft-play/inverness",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/manchester/soda-soft-play-manchester",
+    "destination": "/soft-play/manchester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/sheffield/ikea-play-area",
+    "destination": "/soft-play/sheffield",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/cardiff/sanatorium-park-play-area-cardiff",
+    "destination": "/soft-play/cardiff",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/colchester/kings-meadow-playground-colchester",
+    "destination": "/soft-play/colchester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/liverpool/the-children-s-play-area-norris-green-liverpool",
+    "destination": "/soft-play/liverpool",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/barnsley/the-secret-playground-barnsley",
+    "destination": "/soft-play/barnsley",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/manchester/appy-jacks-bouncy-castle-soft-play-hire-manchester",
+    "destination": "/soft-play/manchester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/aberdeen/westhill-playground-aberdeen",
+    "destination": "/soft-play/aberdeen",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/cardiff/forest-farm-natural-play-area-cardiff",
+    "destination": "/soft-play/cardiff",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/aberdeen/balgownie-drive-play-area-aberdeen",
+    "destination": "/soft-play/aberdeen",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/manchester/ttt-parties-soft-play-hire-manchester",
+    "destination": "/soft-play/manchester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/colchester/castle-park-playground-colchester",
+    "destination": "/soft-play/colchester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bournemouth/brassey-road-playground-bournemouth",
+    "destination": "/soft-play/bournemouth",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/ipswich/pikes-meadow-play-area-ipswich",
+    "destination": "/soft-play/ipswich",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/cardiff/rhydlafar-playground-cardiff",
+    "destination": "/soft-play/cardiff",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/cardiff/spytty-park-play-area-cardiff",
+    "destination": "/soft-play/cardiff",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/hastings/hastings-adventure-playground-hastings",
+    "destination": "/soft-play/hastings",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/leicester/brocks-hill-play-park-leicester",
+    "destination": "/soft-play/leicester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/inverness/inshes-district-park-play-area-inverness",
+    "destination": "/soft-play/inverness",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/aberdeen/inchgarth-play-park-aberdeen",
+    "destination": "/soft-play/aberdeen",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/leicester/st-george-play-area-leicester",
+    "destination": "/soft-play/leicester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/stoke/marshall-grove-play-area-stoke-on-trent",
+    "destination": "/soft-play/stoke",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/southend/lifstan-way-play-area-southend-on-sea",
+    "destination": "/soft-play/southend",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/cardiff/mill-park-play-area-cardiff",
+    "destination": "/soft-play/cardiff",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/edinburgh/meadows-play-park-edinburgh",
+    "destination": "/soft-play/edinburgh",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/inverness/hilton-village-play-area-inverness",
+    "destination": "/soft-play/inverness",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/lincoln/bristol-drive-play-area-lincoln",
+    "destination": "/soft-play/lincoln",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/lincoln/newark-road-play-area-lincoln",
+    "destination": "/soft-play/lincoln",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/southend/manners-way-childrens-play-area",
+    "destination": "/soft-play/southend",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/portsmouth/somerstown-play-area-portsmouth",
+    "destination": "/soft-play/portsmouth",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/york/play-area-york",
+    "destination": "/soft-play/york",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/aberdeen/seaview-drive-open-space-play-area-aberdeen",
+    "destination": "/soft-play/aberdeen",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/aberdeen/jesmond-drive-play-area-aberdeen",
+    "destination": "/soft-play/aberdeen",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/leeds/moo-moo-soft-play-hire-wakefield-leeds",
+    "destination": "/soft-play/leeds",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bournemouth/bluebell-close-playground-bournemouth",
+    "destination": "/soft-play/bournemouth",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bournemouth/boscombe-playground-bournemouth",
+    "destination": "/soft-play/bournemouth",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/aberdeen/buckie-wynd-play-area-aberdeen",
+    "destination": "/soft-play/aberdeen",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/aberdeen/bambini-soft-play-hire-aberdeen",
+    "destination": "/soft-play/aberdeen",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/manchester/heaton-park-northern-play-area-manchester",
+    "destination": "/soft-play/manchester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/manchester/sunny-brow-park-play-area-manchester",
+    "destination": "/soft-play/manchester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/cardiff/pontyclun-playground-cardiff",
+    "destination": "/soft-play/cardiff",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bournemouth/bigger-kids-playground",
+    "destination": "/soft-play/bournemouth",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/cardiff/llanishen-park-childrens-playground",
+    "destination": "/soft-play/cardiff",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/portsmouth/hayling-island-beach-playground-portsmouth",
+    "destination": "/soft-play/portsmouth",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/swansea/happy-hearts-wales-soft-play-hire-swansea",
+    "destination": "/soft-play/swansea",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/leeds/woodhouse-moor-playground-leeds",
+    "destination": "/soft-play/leeds",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/southend/leigh-library-gardens-play-area",
+    "destination": "/soft-play/southend",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/southend/scott-park-childrens-play-area",
+    "destination": "/soft-play/southend",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/doncaster/cbc-hire-bouncy-castles-and-inflatables",
+    "destination": "/soft-play/doncaster",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/ipswich/rushmere-st-andrew-playground-ipswich",
+    "destination": "/soft-play/ipswich",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/ipswich/oak-meadow-playground-ipswich",
+    "destination": "/soft-play/ipswich",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/ipswich/little-linnie-s-suffolk-soft-play-hire-ipswich",
+    "destination": "/soft-play/ipswich",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/aberdeen/portlethen-playpark-aberdeen",
+    "destination": "/soft-play/aberdeen",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bournemouth/bounce-house-boutique-bournemouth",
+    "destination": "/soft-play/bournemouth",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/leicester/soft-play-parties-leicester",
+    "destination": "/soft-play/leicester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bournemouth/adventure-bus-dorset-bournemouth",
+    "destination": "/soft-play/bournemouth",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/sheffield/meadowhall-riverside-playground",
+    "destination": "/soft-play/sheffield",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/manchester/born-2-bounce-bouncy-castle-hire-and-soft-play-hire-stockport-tameside-manchester",
+    "destination": "/soft-play/manchester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/barnsley/oxspring-playground-barnsley",
+    "destination": "/soft-play/barnsley",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/liverpool/queens-park-children-s-play-area-liverpool",
+    "destination": "/soft-play/liverpool",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/manchester/brunswick-play-area-manchester",
+    "destination": "/soft-play/manchester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/cardiff/talbot-green-play-area-cardiff",
+    "destination": "/soft-play/cardiff",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/ipswich/ravenswood-park-play-area-ipswich",
+    "destination": "/soft-play/ipswich",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/cardiff/eastern-leisure-centre-play-area-cardiff",
+    "destination": "/soft-play/cardiff",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/doncaster/spotty-frogs-soft-play-hire-doncaster",
+    "destination": "/soft-play/doncaster",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/cardiff/roath-park-recreation-ground-play-area-cardiff",
+    "destination": "/soft-play/cardiff",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/norwich/trowse-common-play-area-norwich",
+    "destination": "/soft-play/norwich",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/leicester/little-lane-play-area-leicester",
+    "destination": "/soft-play/leicester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/leicester/stonehurst-farm-play-area-leicester",
+    "destination": "/soft-play/leicester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/colchester/play-activity-area-colchester",
+    "destination": "/soft-play/colchester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/doncaster/pit-top-play-grounds-doncaster",
+    "destination": "/soft-play/doncaster",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/southend/john-burrows-play-ground-southend-on-sea",
+    "destination": "/soft-play/southend",
     "permanent": true
   }
 ]

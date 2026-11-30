@@ -110,7 +110,7 @@
   {
     "name": "Birmingham",
     "slug": "birmingham",
-    "venueCount": 30,
+    "venueCount": 29,
     "avgRating": "4.3"
   },
   {
@@ -122,8 +122,8 @@
   {
     "name": "Blackpool",
     "slug": "blackpool",
-    "venueCount": 10,
-    "avgRating": "4.5"
+    "venueCount": 11,
+    "avgRating": "4.4"
   },
   {
     "name": "Bognor Regis",
@@ -134,19 +134,19 @@
   {
     "name": "Bolton",
     "slug": "bolton",
-    "venueCount": 27,
-    "avgRating": "4.3"
+    "venueCount": 25,
+    "avgRating": "4.4"
   },
   {
     "name": "Bournemouth",
     "slug": "bournemouth",
-    "venueCount": 26,
+    "venueCount": 22,
     "avgRating": "4.5"
   },
   {
     "name": "Bradford",
     "slug": "bradford",
-    "venueCount": 15,
+    "venueCount": 14,
     "avgRating": "4.4"
   },
   {
@@ -314,7 +314,7 @@
   {
     "name": "Derby",
     "slug": "derby",
-    "venueCount": 13,
+    "venueCount": 12,
     "avgRating": "4.3"
   },
   {
@@ -424,6 +424,12 @@
     "slug": "galashiels",
     "venueCount": 1,
     "avgRating": "4.9"
+  },
+  {
+    "name": "Gillingham",
+    "slug": "gillingham",
+    "venueCount": 1,
+    "avgRating": null
   },
   {
     "name": "Glasgow",
@@ -566,7 +572,7 @@
   {
     "name": "Ipswich",
     "slug": "ipswich",
-    "venueCount": 14,
+    "venueCount": 13,
     "avgRating": "4.4"
   },
   {
@@ -596,13 +602,13 @@
   {
     "name": "Leeds",
     "slug": "leeds",
-    "venueCount": 45,
+    "venueCount": 44,
     "avgRating": "4.5"
   },
   {
     "name": "Leicester",
     "slug": "leicester",
-    "venueCount": 25,
+    "venueCount": 24,
     "avgRating": "4.3"
   },
   {
@@ -638,7 +644,7 @@
   {
     "name": "London",
     "slug": "london",
-    "venueCount": 59,
+    "venueCount": 60,
     "avgRating": "4.4"
   },
   {
@@ -716,7 +722,7 @@
   {
     "name": "Newcastle",
     "slug": "newcastle",
-    "venueCount": 28,
+    "venueCount": 23,
     "avgRating": "4.3"
   },
   {
@@ -728,13 +734,13 @@
   {
     "name": "Norwich",
     "slug": "norwich",
-    "venueCount": 24,
+    "venueCount": 25,
     "avgRating": "4.4"
   },
   {
     "name": "Nottingham",
     "slug": "nottingham",
-    "venueCount": 28,
+    "venueCount": 27,
     "avgRating": "4.5"
   },
   {
@@ -1082,8 +1088,8 @@
   {
     "name": "Wolverhampton",
     "slug": "wolverhampton",
-    "venueCount": 3,
-    "avgRating": "4.6"
+    "venueCount": 2,
+    "avgRating": "4.4"
   },
   {
     "name": "Wombourne",
@@ -1106,7 +1112,7 @@
   {
     "name": "Wrexham",
     "slug": "wrexham",
-    "venueCount": 1,
+    "venueCount": 2,
     "avgRating": null
   },
   {

@@ -33,3 +33,11 @@ export function isVerified(venue: PlanFields): boolean {
 export function canUpgradeToPaid(venue: PlanFields): boolean {
   return !!venue.claimed_by_owner
 }
+
+/** Stripe subscription status → our plan_status. Only active/trialing keep Premium on (isPaidActive). */
+export function planStatusFor(stripeStatus: string, deleted: boolean): PlanStatus {
+  if (deleted) return 'cancelled'
+  if (stripeStatus === 'active' || stripeStatus === 'trialing') return stripeStatus
+  if (['past_due', 'unpaid', 'incomplete', 'paused'].includes(stripeStatus)) return 'past_due'
+  return 'cancelled' // canceled, incomplete_expired
+}
