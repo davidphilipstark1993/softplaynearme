@@ -137,7 +137,7 @@ export default function RootLayout({
         {/* Google AdSense: site verification and Auto ads */}
         <script
           async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1521157758368352"
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3492700280933184"
           crossOrigin="anonymous"
         />
         <script

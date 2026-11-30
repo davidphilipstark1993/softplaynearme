@@ -8,10 +8,10 @@ here has been changed on the live site.
 `public/ads.txt` already holds the site's real publisher line:
 
 ```
-google.com, pub-1521157758368352, DIRECT, f08c47fec0942fa0
+google.com, pub-3492700280933184, DIRECT, f08c47fec0942fa0
 ```
 
-It matches the `ca-pub-1521157758368352` client in `app/layout.tsx`, so no placeholder is
+It matches the `ca-pub-3492700280933184` client in `app/layout.tsx`, so no placeholder is
 needed. Check that `https://www.softplaynearme.co.uk/ads.txt` returns it as plain text, and
 that AdSense > Sites shows "Authorised" once the site is approved.
 

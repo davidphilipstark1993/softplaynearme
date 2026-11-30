@@ -1,6 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import sharp from 'sharp'
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { registerTsResolver } from './ts-resolve-hook.mjs'
 
 const canStripTypes = Number(process.versions.node.split('.')[0]) >= 22
@@ -82,4 +85,16 @@ test('request guards', { skip }, () => {
   assert.equal(cleanPath('//evil.com'), null)
   assert.equal(cleanPath('/soft-play/hull?x=1'), '/soft-play/hull')
   assert.ok(rateLimit('t', 2) && rateLimit('t', 2) && !rateLimit('t', 2))
+})
+
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..')
+
+test('AdSense: the root layout loads the account tag in <head>, and ads.txt authorises the same publisher', () => {
+  const layout = fs.readFileSync(path.join(ROOT, 'app/layout.tsx'), 'utf8')
+  const head = layout.slice(layout.indexOf('<head>'), layout.indexOf('</head>'))
+  const m = head.match(/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-(pub-\d{16})/)
+  assert.ok(m, 'AdSense script is inside <head> of app/layout.tsx (the one root layout, so every page)')
+  assert.match(head, /crossOrigin="anonymous"/)
+  const adsTxt = fs.readFileSync(path.join(ROOT, 'public/ads.txt'), 'utf8')
+  assert.match(adsTxt, new RegExp(`^google\\.com, ${m[1]}, DIRECT, f08c47fec0942fa0$`, 'm'))
 })
