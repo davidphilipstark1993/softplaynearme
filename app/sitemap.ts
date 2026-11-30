@@ -242,6 +242,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/terms`, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/blog`, lastModified: blogLastMod, changeFrequency: 'weekly', priority: 0.7 },
     { url: `${baseUrl}/pricing`, changeFrequency: 'monthly', priority: 0.5 },
+    { url: `${baseUrl}/editorial-policy`, changeFrequency: 'yearly', priority: 0.3 },
+    // Price comparison and tools (SEO programme wave 1, docs/SEO-PROGRAMME.md)
+    { url: `${baseUrl}/soft-play-prices`, lastModified: siteLastMod, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/tools`, changeFrequency: 'monthly', priority: 0.5 },
+    { url: `${baseUrl}/tools/soft-play-cost-calculator`, changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${baseUrl}/tools/party-cost-calculator`, changeFrequency: 'monthly', priority: 0.6 },
     // National category hubs (Phase 5)
     ...HUB_SLUGS.map((s) => ({ url: `${baseUrl}${hubPath(s)}`, lastModified: siteLastMod, changeFrequency: 'weekly' as const, priority: 0.8 })),
     // County pages. Without the DB we can't count their venues, so list them all (each has 30+).
