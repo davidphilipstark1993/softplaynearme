@@ -125,10 +125,12 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
   // venues: noindex,follow, canonical to the plain hub.
   const isVariation = !!(filter || search || age || facilities || price || special || area || sort)
 
-  // Pagination: pages 2+ are real, distinct lists of venues, so each one is
-  // indexable with a canonical pointing at itself (not at page 1) and is listed
-  // in the sitemap. An out-of-range page number is not a page: noindex, canonical
-  // to the last real page.
+  // Pagination: pages 2+ are the same hub's list split for browsing, not
+  // distinct indexable pages. They are noindex,follow with a canonical to
+  // page 1, and are not listed in the sitemap. Search Console 31 Aug–30 Nov
+  // 2026 showed ?page=2 / ?page=3 URLs indexed for Swansea, Nottingham,
+  // Cardiff, Leeds and Manchester, splitting the hub's ranking signals.
+  // An out-of-range page number is not a page: noindex, canonical to page 1.
   const requested = parsePageParam(page)
   const totalPages = totalPagesFor(core.length)
   const pageNum = Math.min(requested, totalPages)
@@ -139,12 +141,12 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
   const titleText = guideTitle ?? meta.title
   const title = pageNum > 1 ? `${titleText} – Page ${pageNum}` : titleText
   const description = pageNum > 1 ? trimMeta(`${meta.description} Page ${pageNum} of ${totalPages}.`) : meta.description
-  const canonical = `${baseUrl}${isVariation ? hubPagePath(city, 1) : hubPagePath(city, pageNum)}`
+  const canonical = `${baseUrl}${isVariation || pageNum > 1 ? hubPagePath(city, 1) : hubPagePath(city, pageNum)}`
   // A hub with no soft play centre of its own (only family attractions) is not worth indexing yet.
   // Thin hubs (fewer than INDEXING.minHubVenues soft play venues) stay out of the index
   // until they grow; one close to a bigger hub redirects there instead (lib/indexing.ts).
   const hubState = await getHubState(city)
-  const noindex = isVariation || outOfRange || !hubState.indexable || !core.some((v) => isSoftPlayVenueType((v as { venue_type?: string | null }).venue_type))
+  const noindex = isVariation || outOfRange || pageNum > 1 || !hubState.indexable || !core.some((v) => isSoftPlayVenueType((v as { venue_type?: string | null }).venue_type))
 
   const ogImage = getCityOgImage(city)
   return {
