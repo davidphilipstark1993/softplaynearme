@@ -285,7 +285,7 @@ Five items I deliberately did **not** touch.
 
 **2. Regenerate `venuesByTown.json` to unstrand 356 venues** *(fixes the P0)*. `venuesByTown.json` covers 16 towns; `venues.json` has 35. Rebuilding it would populate 16 of the 22 empty city pages. Two routes:
 - `npm run data:rebuild` — regenerates from the **database**, so it needs `DATABASE_URL` and Neon compute (the thing that was exhausted). Freshest data.
-- `npm run data:build` — regenerates from CSV, no DB needed. Safer, possibly staler.
+- `npm run data:rebuild` — regenerates from the Neon DB. The old `npm run data:build` (CSV) was renamed to `data:build:legacy-csv` in Dec 2026: it rebuilds from a stale CSV and would resurrect retired venues, so do not use it to refresh the site.
 
 Either way it's a **bulk data change affecting 16 city pages and ~356 new indexable URLs**, so I'd want your go-ahead plus a diff review. Separately: the 6 genuinely-empty cities (`london`, `manchester`, `birmingham`, `bristol`, `liverpool`, `bolton` — the biggest markets in the country) need either real data or `noindex` until they have it. And `bolton-preston` needs reconciling with the `bolton` route.
 

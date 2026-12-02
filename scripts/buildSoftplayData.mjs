@@ -3,6 +3,14 @@
 /**
  * Build script to convert CSV soft play data to static JSON files
  *
+ * WARNING — legacy CSV rebuild. Do not run this to refresh the site: it
+ * rebuilds data/generated from the stale data/softplay_master_populated.csv
+ * and would bring back hundreds of venues retired since (duplicates, closed
+ * venues, off-category listings). The correct command is
+ * `npm run data:rebuild`, which reads the live Neon database. This script is
+ * kept only for archaeology / one-off CSV comparisons, under the
+ * `data:build:legacy-csv` npm script.
+ *
  * Usage: node scripts/buildSoftplayData.mjs
  *
  * Input:  data/softplay_master_populated.csv
@@ -10,6 +18,11 @@
  *         data/generated/towns.json
  *         data/generated/venuesByTown.json
  */
+
+console.warn(
+  '[buildSoftplayData] WARNING: legacy CSV rebuild — this resurrects retired venues. ' +
+  'Use `npm run data:rebuild` (Neon) to refresh the static export.',
+)
 
 import fs from 'fs'
 import path from 'path'
