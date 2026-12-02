@@ -147,6 +147,15 @@ export default async function BlogPostPage({ params }: PageProps) {
         <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">{post.title}</h1>
         <p className="mt-4 text-lg text-slate-700">{post.excerpt}</p>
 
+        {hubForPost && (
+          <p className="mt-6 rounded-lg border border-purple-200 bg-purple-50 px-4 py-3 text-slate-700">
+            See the full directory for this city:{' '}
+            <Link href={`/soft-play/${hubForPost.slug}`} className="font-semibold text-purple-700 hover:underline">
+              Every soft play centre in {hubForPost.name} →
+            </Link>
+          </p>
+        )}
+
         <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-slate-500">
           <span>Published {new Date(post.publishedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
           <span>· Updated {new Date(post.updatedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</span>

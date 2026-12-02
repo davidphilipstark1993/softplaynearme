@@ -6,7 +6,9 @@ import { blogPosts } from '@/lib/blogPosts'
 import { redirectFor } from '@/lib/redirects'
 import { getVenueCounts } from '@/lib/venueCounts'
 import { isVenueIndexable, staticVenueFacts, VENUE_FACT_COLUMNS, VENUE_FACT_COUNTS_SQL, getHubStates, filterIndexableFromCounts } from '@/lib/indexing'
-import { totalPagesFor, hubPagePath } from '@/lib/pagination'
+// NOTE: hub pagination (?page=2+) is noindex,follow with a canonical to page 1
+// (see app/soft-play/[city]/page.tsx), so it is deliberately not listed here —
+// the same rule as the noindex /open-now filter pages below.
 import { getHubGuide } from '@/lib/hubGuides'
 import { getLondonAreaHubs, londonAreaPath } from '@/lib/londonAreaHubs'
 import { HUB_SLUGS, hubPath } from '@/lib/categoryHubs'
@@ -188,16 +190,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.9,
     })
 
-    // Pages 2+ of a hub's list are indexable (self-canonical), so they are listed.
-    const pages = totalPagesFor(counts.byCity[city] ?? 0)
-    for (let page = 2; page <= pages; page++) {
-      hubEntries.push({
-        url: `${baseUrl}${hubPagePath(city, page)}`,
-        lastModified,
-        changeFrequency: 'weekly',
-        priority: 0.5,
-      })
-    }
+    // Pages 2+ of a hub's list are noindex,follow with a canonical to page 1,
+    // so they are not listed — same rule as the noindex /open-now pages below.
 
     // Filter pages only exist for hubs in data/cities.json (FilterPageContent 404s for
     // static-export-only towns such as Derby or Chester), so only list those.

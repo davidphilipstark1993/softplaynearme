@@ -166,6 +166,22 @@ export default async function Home() {
 
   const cityCounts = counts.byCity
   const venueCountDisplay = formatVenueTotal(counts.total)
+  // Most-searched city hubs, in Search Console order (31 Aug–30 Nov 2026,
+  // 1,548 clicks / 294,720 impressions): Sunderland 8,605 impressions,
+  // Newcastle 7,380, Stoke 5,794, Portsmouth 4,227, Worthing 3,458, Brighton
+  // 2,261, Leicester 3,052, Barnsley 2,968, Bradford 2,340, Huddersfield 2,323.
+  // This is deliberately NOT the venue-count order below — Worthing has only
+  // 3 venues and Brighton 6, so a count-ordered list never surfaces them even
+  // though they are the closest to page 1 (positions 13.4 and 12.9).
+  const MOST_SEARCHED_CITIES = [
+    'sunderland', 'newcastle', 'stoke', 'portsmouth', 'worthing',
+    'brighton', 'leicester', 'barnsley', 'bradford', 'huddersfield',
+  ] as const
+  const mostSearchedCities = MOST_SEARCHED_CITIES.flatMap((slug) => {
+    const city = cities.find((c) => c.slug === slug)
+    return city ? [city] : []
+  })
+
   // Hubs with the most venues first: these are the pages that can actually
   // satisfy a "soft play near me" search, so they get the homepage's text links.
   const topCitiesByVenues = [...cities]
@@ -215,6 +231,27 @@ export default async function Home() {
             </p>
           </div>
           <HeroCarousel />
+        </div>
+      </div>
+
+      {/* Most searched cities — the hubs Google shows most, with live venue counts */}
+      <div className="bg-white py-10 border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-2xl font-bold text-slate-900 mb-2 text-center">Most searched soft play cities</h2>
+          <p className="text-slate-600 text-center mb-6">The cities families search for most — each with its own guide to toddler-friendly, party and SEN-friendly venues.</p>
+          <ul className="flex flex-wrap justify-center gap-2">
+            {mostSearchedCities.map((city) => (
+              <li key={city.slug}>
+                <Link
+                  href={`/soft-play/${city.slug}`}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-purple-200 bg-purple-50 px-4 py-2 text-sm font-medium text-purple-700 hover:border-purple-400 hover:bg-purple-100"
+                >
+                  Soft play in {city.name}
+                  <span className="text-purple-500">({cityCounts[city.slug] ?? 0})</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
 
