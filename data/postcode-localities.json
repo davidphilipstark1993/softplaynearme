@@ -66,7 +66,11 @@
     "SO15": "Southampton",
     "SO17": "Southampton",
     "SO18": "Southampton",
-    "SO19": "Southampton"
+    "SO19": "Southampton",
+    "NE37": "Washington",
+    "NE38": "Washington",
+    "SR7": "Seaham",
+    "DH4": "Houghton-le-Spring"
   },
   "venueOverrides": {
     "18": "Anlaby",
@@ -291,7 +295,10 @@
     "Cannock": "Staffordshire",
     "Southampton": "Hampshire",
     "Romsey": "Hampshire",
-    "Winchester": "Hampshire"
+    "Winchester": "Hampshire",
+    "Washington": "Tyne and Wear",
+    "Seaham": "County Durham",
+    "Houghton-le-Spring": "Tyne and Wear"
   },
   "hubs": {
     "hull": {
@@ -426,6 +433,16 @@
       "nearby": [
         "Bushey",
         "Epsom"
+      ]
+    },
+    "sunderland": {
+      "core": [
+        "Sunderland"
+      ],
+      "nearby": [
+        "Washington",
+        "Seaham",
+        "Houghton-le-Spring"
       ]
     }
   }

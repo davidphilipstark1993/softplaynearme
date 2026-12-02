@@ -857,16 +857,16 @@ export const posts: BlogPost[] = [
   <li><strong><a href="/soft-play/hastings/kidzone-at-missionfiit-hailsham" class="text-purple-700 hover:underline">MissionFIIT Activity Hub</a></strong> — 5.0 stars from 24 reviews.</li>
   <li><strong><a href="/soft-play/hastings/my-tiny-town" class="text-purple-700 hover:underline">My tiny town</a></strong> — 4.9 stars from 62 reviews.</li>
   <li><strong><a href="/soft-play/horley/giggleton" class="text-purple-700 hover:underline">Giggleton</a></strong> — 4.9 stars from 28 reviews.</li>
-  <li><strong><a href="/soft-play/hastings/jumpn-fun-inflatable-park-eastbourne" class="text-purple-700 hover:underline">Jump'n Fun Inflatable Park Eastbourne</a></strong> — 4.8 stars from 194 reviews.</li>
+  <li><strong><a href="/soft-play/eastbourne/jumpn-fun-inflatable-park-eastbourne" class="text-purple-700 hover:underline">Jump'n Fun Inflatable Park Eastbourne</a></strong> — 4.8 stars from 194 reviews.</li>
 </ul>
 
 <h2>The busiest venues</h2>
-<p>Review volume is a good proxy for how many families actually go. <a href="/soft-play/hastings/fort-fun" class="text-purple-700 hover:underline">Fort Fun</a> is the most-reviewed on our list with 732 reviews at 4.2 stars, followed by <a href="/soft-play/hastings/crowhurst-park-holidays-lodges-leisure-hastings" class="text-purple-700 hover:underline">Crowhurst Park | Holidays | Lodges | Leisure</a> (589 reviews, 4.4 stars), <a href="/soft-play/hastings/clambers-playcentre" class="text-purple-700 hover:underline">Clambers Playcentre</a> (433 reviews, 3.7 stars) and <a href="/soft-play/hastings/amazon-adventure-soft-play-previously-minormania" class="text-purple-700 hover:underline">Amazon Adventure Soft Play (previously MinorMania)</a> (407 reviews, 4.5 stars).</p>
+<p>Review volume is a good proxy for how many families actually go. <a href="/soft-play/eastbourne/fort-fun" class="text-purple-700 hover:underline">Fort Fun</a> is the most-reviewed on our list with 732 reviews at 4.2 stars, followed by <a href="/soft-play/hastings/crowhurst-park-holidays-lodges-leisure-hastings" class="text-purple-700 hover:underline">Crowhurst Park | Holidays | Lodges | Leisure</a> (589 reviews, 4.4 stars), <a href="/soft-play/hastings/clambers-playcentre" class="text-purple-700 hover:underline">Clambers Playcentre</a> (433 reviews, 3.7 stars) and <a href="/soft-play/hastings/amazon-adventure-soft-play-previously-minormania" class="text-purple-700 hover:underline">Amazon Adventure Soft Play (previously MinorMania)</a> (407 reviews, 4.5 stars).</p>
 
 <h2>Where the confirmed facilities are</h2>
 <p>Facility information is patchy across smaller venues, so these lists show only what is confirmed on each listing — a venue missing from a list may well have the facility, it just isn’t confirmed in our data.</p>
 <ul>
-  <li><strong>On-site café</strong> (2 of 16): <strong><a href="/soft-play/hastings/fort-fun" class="text-purple-700 hover:underline">Fort Fun</a></strong> and <strong><a href="/soft-play/hastings/kidzone-at-missionfiit-hailsham" class="text-purple-700 hover:underline">MissionFIIT Activity Hub</a></strong>.</li>
+  <li><strong>On-site café</strong> (2 of 16): <strong><a href="/soft-play/eastbourne/fort-fun" class="text-purple-700 hover:underline">Fort Fun</a></strong> and <strong><a href="/soft-play/hastings/kidzone-at-missionfiit-hailsham" class="text-purple-700 hover:underline">MissionFIIT Activity Hub</a></strong>.</li>
   <li><strong>Dedicated toddler area</strong> (2): <strong><a href="/soft-play/hastings/glow-baby-play-centre" class="text-purple-700 hover:underline">Glow Baby Play Centre</a></strong> and <strong><a href="/soft-play/hastings/kidzone-at-missionfiit-hailsham" class="text-purple-700 hover:underline">MissionFIIT Activity Hub</a></strong>.</li>
   <li><strong>Baby area</strong> (2): <strong><a href="/soft-play/hastings/glow-baby-play-centre" class="text-purple-700 hover:underline">Glow Baby Play Centre</a></strong> and <strong><a href="/soft-play/hastings/kidzone-at-missionfiit-hailsham" class="text-purple-700 hover:underline">MissionFIIT Activity Hub</a></strong>.</li>
   <li><strong>Birthday parties</strong> (2): <strong><a href="/soft-play/hastings/daisys-caf-and-soft-play" class="text-purple-700 hover:underline">Daisy’s Café &amp; Soft Play</a></strong> and <strong><a href="/soft-play/hastings/kidzone-at-missionfiit-hailsham" class="text-purple-700 hover:underline">MissionFIIT Activity Hub</a></strong>.</li>
@@ -876,7 +876,7 @@ export const posts: BlogPost[] = [
 
 <h2>Which one to try first</h2>
 <p><strong>Highest rated:</strong> <a href="/soft-play/hastings/glow-baby-play-centre" class="text-purple-700 hover:underline">Glow Baby Play Centre</a> (5.0 stars, 65 reviews).</p>
-<p><strong>Most popular:</strong> <a href="/soft-play/hastings/fort-fun" class="text-purple-700 hover:underline">Fort Fun</a> (732 reviews).</p>
+<p><strong>Most popular:</strong> <a href="/soft-play/eastbourne/fort-fun" class="text-purple-700 hover:underline">Fort Fun</a> (732 reviews).</p>
 <p><strong>If you want a proper café:</strong> <a href="/soft-play/hastings/kidzone-at-missionfiit-hailsham" class="text-purple-700 hover:underline">MissionFIIT Activity Hub</a> (5.0 stars, café confirmed).</p>
 <p><strong>For a birthday party:</strong> <a href="/soft-play/hastings/kidzone-at-missionfiit-hailsham" class="text-purple-700 hover:underline">MissionFIIT Activity Hub</a> (5.0 stars, party facilities confirmed).</p>
 <p><strong>For under-fives:</strong> <a href="/soft-play/hastings/glow-baby-play-centre" class="text-purple-700 hover:underline">Glow Baby Play Centre</a> (5.0 stars, dedicated toddler area).</p>

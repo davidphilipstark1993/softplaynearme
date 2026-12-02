@@ -25,7 +25,9 @@ declare global {
  * API routes all leave it unset and use the database normally.
  *
  * Trade-off: build output is only as fresh as `data/generated/`. Those files are
- * currently produced from a CSV by `npm run data:build`, not from the database,
+ * currently produced from the database by `npm run data:rebuild`, not from the
+ * CSV (the old `data:build` script was renamed to `data:build:legacy-csv`
+ * because it rebuilds from a stale CSV and resurrects retired venues),
  * so refresh them before relying on a static-only build for new venue data.
  */
 export const STATIC_BUILD = process.env.SOFTPLAY_STATIC_BUILD === '1'

@@ -9,6 +9,11 @@
     "lng": -2.09376,
     "source": "os-names:City"
   },
+  "accrington": {
+    "lat": 53.75274,
+    "lng": -2.36424,
+    "source": "os-names:Town"
+  },
   "aldridge": {
     "lat": 52.60541,
     "lng": -1.91722,
@@ -92,6 +97,11 @@
   "bishop-auckland": {
     "lat": 54.66413,
     "lng": -1.6791,
+    "source": "os-names:Town"
+  },
+  "blackburn": {
+    "lat": 53.75007,
+    "lng": -2.48153,
     "source": "os-names:Town"
   },
   "blackpool": {
@@ -199,6 +209,11 @@
     "lng": -0.77902,
     "source": "os-names:City"
   },
+  "chorley": {
+    "lat": 53.65432,
+    "lng": -2.63281,
+    "source": "os-names:Town"
+  },
   "cirencester": {
     "lat": 51.717,
     "lng": -1.96838,
@@ -304,6 +319,11 @@
     "lng": -1.58261,
     "source": "os-names:City"
   },
+  "eastbourne": {
+    "lat": 50.76643,
+    "lng": 0.27813,
+    "source": "os-names:Town"
+  },
   "edinburgh": {
     "lat": 55.95334,
     "lng": -3.18911,
@@ -402,6 +422,11 @@
   "harlow": {
     "lat": 51.76879,
     "lng": 0.09571,
+    "source": "os-names:Town"
+  },
+  "hartlepool": {
+    "lat": 54.68538,
+    "lng": -1.21291,
     "source": "os-names:Town"
   },
   "harwich": {
@@ -503,6 +528,11 @@
     "lat": 52.63361,
     "lng": -1.13346,
     "source": "os-names:City"
+  },
+  "lewes": {
+    "lat": 50.87313,
+    "lng": 0.0104,
+    "source": "os-names:Town"
   },
   "lincoln": {
     "lat": 53.23484,
@@ -634,6 +664,11 @@
     "lng": -1.25765,
     "source": "os-names:City"
   },
+  "peacehaven": {
+    "lat": 50.79566,
+    "lng": 0.00224,
+    "source": "os-names:Town"
+  },
   "perth": {
     "lat": 56.39547,
     "lng": -3.4389,
@@ -662,6 +697,11 @@
   "portsmouth": {
     "lat": 50.79685,
     "lng": -1.09117,
+    "source": "os-names:City"
+  },
+  "preston": {
+    "lat": 53.76055,
+    "lng": -2.69853,
     "source": "os-names:City"
   },
   "randalstown": {
@@ -742,6 +782,11 @@
   "solihull": {
     "lat": 52.41275,
     "lng": -1.77755,
+    "source": "os-names:Town"
+  },
+  "south-shields": {
+    "lat": 54.99819,
+    "lng": -1.43165,
     "source": "os-names:Town"
   },
   "southampton": {
@@ -883,6 +928,11 @@
     "lat": 55.85087,
     "lng": -3.57318,
     "source": "os-names:Village"
+  },
+  "wigan": {
+    "lat": 53.54553,
+    "lng": -2.62969,
+    "source": "os-names:Town"
   },
   "willenhall": {
     "lat": 52.58314,

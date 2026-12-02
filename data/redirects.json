@@ -106,7 +106,7 @@
   },
   {
     "source": "/soft-play/bolton/charlie-park-bolton-preston",
-    "destination": "/soft-play/manchester/charlie-park-bolton-preston",
+    "destination": "/soft-play/wigan/charlie-park-bolton-preston",
     "permanent": true
   },
   {
@@ -1491,7 +1491,7 @@
   },
   {
     "source": "/soft-play/hastings/monkey-bizness-lewes",
-    "destination": "/soft-play/brighton/monkey-bizness-lewes",
+    "destination": "/soft-play/lewes/monkey-bizness-lewes",
     "permanent": true
   },
   {
@@ -1501,7 +1501,7 @@
   },
   {
     "source": "/soft-play/hastings/sky-high-trampoline-park",
-    "destination": "/soft-play/brighton",
+    "destination": "/soft-play/peacehaven/meridian-mayhem",
     "permanent": true
   },
   {
@@ -2706,7 +2706,7 @@
   },
   {
     "source": "/soft-play/sunderland/jumbo-jim-soft-play-sunderland",
-    "destination": "/soft-play/sunderland/jumbo-jim-soft-play",
+    "destination": "/soft-play/south-shields/jumbo-jim-soft-play",
     "permanent": true
   },
   {
@@ -3096,7 +3096,7 @@
   },
   {
     "source": "/soft-play/sunderland/jumbo-jim-2",
-    "destination": "/soft-play/sunderland/jumbo-jim",
+    "destination": "/soft-play/south-shields/jumbo-jim-soft-play",
     "permanent": true
   },
   {
@@ -3306,7 +3306,7 @@
   },
   {
     "source": "/soft-play/brighton/sky-high-trampoline-park",
-    "destination": "/soft-play/brighton",
+    "destination": "/soft-play/peacehaven/meridian-mayhem",
     "permanent": true
   },
   {
@@ -4146,7 +4146,7 @@
   },
   {
     "source": "/soft-play/sunderland/jumbo-jim-soft-play-newcastle",
-    "destination": "/soft-play/sunderland/jumbo-jim-soft-play",
+    "destination": "/soft-play/south-shields/jumbo-jim-soft-play",
     "permanent": true
   },
   {
@@ -7011,7 +7011,7 @@
   },
   {
     "source": "/soft-play/bolton-preston/abuk-soft-play-pemberton-bolton-preston",
-    "destination": "/soft-play/bolton/abuk-soft-play-pemberton-bolton-preston",
+    "destination": "/soft-play/wigan/abuk-soft-play-pemberton-bolton-preston",
     "permanent": true
   },
   {
@@ -7026,7 +7026,7 @@
   },
   {
     "source": "/soft-play/bolton-preston/charlie-park-bolton-preston",
-    "destination": "/soft-play/manchester/charlie-park-bolton-preston",
+    "destination": "/soft-play/wigan/charlie-park-bolton-preston",
     "permanent": true
   },
   {
@@ -7036,17 +7036,17 @@
   },
   {
     "source": "/soft-play/bolton-preston/funtazia-softplay-bolton-preston",
-    "destination": "/soft-play/bolton/funtazia-softplay-bolton-preston",
+    "destination": "/soft-play/blackburn/funtazia-softplay-bolton-preston",
     "permanent": true
   },
   {
     "source": "/soft-play/bolton-preston/jungle-world-leyland-play-park-bolton-preston",
-    "destination": "/soft-play/bolton/jungle-world-leyland-play-park-bolton-preston",
+    "destination": "/soft-play/preston/jungle-world-leyland-play-park-bolton-preston",
     "permanent": true
   },
   {
     "source": "/soft-play/bolton-preston/little-buddies-play-centre-and-cafe-bolton-preston",
-    "destination": "/soft-play/bolton/little-buddies-play-centre-and-cafe-bolton-preston",
+    "destination": "/soft-play/wigan/little-buddies-play-centre-and-cafe-bolton-preston",
     "permanent": true
   },
   {
@@ -7056,47 +7056,47 @@
   },
   {
     "source": "/soft-play/bolton-preston/playtime-play-centre-bolton-preston",
-    "destination": "/soft-play/bolton/playtime-play-centre-bolton-preston",
+    "destination": "/soft-play/accrington/playtime-play-centre-bolton-preston",
     "permanent": true
   },
   {
     "source": "/soft-play/bolton-preston/poachers-wacky-warehouse-bolton-preston",
-    "destination": "/soft-play/bolton/poachers-wacky-warehouse-bolton-preston",
+    "destination": "/soft-play/preston/poachers-wacky-warehouse-bolton-preston",
     "permanent": true
   },
   {
     "source": "/soft-play/bolton-preston/rascals-party-play-centre-bolton-preston",
-    "destination": "/soft-play/bolton/rascals-party-play-centre-bolton-preston",
+    "destination": "/soft-play/preston/rascals-party-play-centre-bolton-preston",
     "permanent": true
   },
   {
     "source": "/soft-play/bolton-preston/red-robin-wacky-warehouse-bolton-preston",
-    "destination": "/soft-play/bolton/red-robin-wacky-warehouse-bolton-preston",
+    "destination": "/soft-play/wigan/red-robin-wacky-warehouse-bolton-preston",
     "permanent": true
   },
   {
     "source": "/soft-play/bolton-preston/run-and-jump-wigan-bolton-preston",
-    "destination": "/soft-play/bolton/run-and-jump-wigan-bolton-preston",
+    "destination": "/soft-play/wigan/run-and-jump-wigan-bolton-preston",
     "permanent": true
   },
   {
     "source": "/soft-play/bolton-preston/temple-of-fun-bolton-preston",
-    "destination": "/soft-play/bolton/temple-of-fun-bolton-preston",
+    "destination": "/soft-play/blackburn/temple-of-fun-bolton-preston",
     "permanent": true
   },
   {
     "source": "/soft-play/bolton-preston/the-secret-garden-play-cafe-bolton-preston",
-    "destination": "/soft-play/bolton/the-secret-garden-play-cafe-bolton-preston",
+    "destination": "/soft-play/chorley/the-secret-garden-play-cafe-bolton-preston",
     "permanent": true
   },
   {
     "source": "/soft-play/bolton-preston/tiny-rockers-bolton-preston",
-    "destination": "/soft-play/bolton/tiny-rockers-bolton-preston",
+    "destination": "/soft-play/chorley/tiny-rockers-bolton-preston",
     "permanent": true
   },
   {
     "source": "/soft-play/bolton-preston/wiggleworks-playspace-bolton-preston",
-    "destination": "/soft-play/bolton/wiggleworks-playspace-bolton-preston",
+    "destination": "/soft-play/chorley/wiggleworks-playspace-bolton-preston",
     "permanent": true
   },
   {
@@ -7941,7 +7941,7 @@
   },
   {
     "source": "/soft-play/newcastle/jumbo-jim-soft-play-newcastle",
-    "destination": "/soft-play/sunderland/jumbo-jim-soft-play",
+    "destination": "/soft-play/south-shields/jumbo-jim-soft-play",
     "permanent": true
   },
   {
@@ -8296,7 +8296,7 @@
   },
   {
     "source": "/soft-play/york/york-soft-play-hire",
-    "destination": "/soft-play/york/york-soft-play-hire-york",
+    "destination": "/soft-play/york",
     "permanent": true
   },
   {
@@ -8941,6 +8941,146 @@
   },
   {
     "source": "/soft-play/york/admiral-casino-york",
+    "destination": "/soft-play/york",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/brighton/magic-castle-soft-play-peacehaven",
+    "destination": "/soft-play/peacehaven/magic-castle-soft-play-peacehaven",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/brighton/monkey-bizness-lewes",
+    "destination": "/soft-play/lewes/monkey-bizness-lewes",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/hastings/kids-play-esk-eastbourne",
+    "destination": "/soft-play/eastbourne/kids-play-esk-eastbourne",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/sunderland/kosmic-kingdom-hartlepool",
+    "destination": "/soft-play/hartlepool/kosmic-kingdom-hartlepool",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/sunderland/jumbo-jim-soft-play",
+    "destination": "/soft-play/south-shields/jumbo-jim-soft-play",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/brighton/meridian-mayhem",
+    "destination": "/soft-play/peacehaven/meridian-mayhem",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/hastings/fort-fun",
+    "destination": "/soft-play/eastbourne/fort-fun",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/hastings/jumpn-fun-inflatable-park-eastbourne",
+    "destination": "/soft-play/eastbourne/jumpn-fun-inflatable-park-eastbourne",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/hastings/leos-play-den",
+    "destination": "/soft-play/eastbourne/leos-play-den",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/abuk-soft-play-pemberton-bolton-preston",
+    "destination": "/soft-play/wigan/abuk-soft-play-pemberton-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/little-buddies-play-centre-and-cafe-bolton-preston",
+    "destination": "/soft-play/wigan/little-buddies-play-centre-and-cafe-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/red-robin-wacky-warehouse-bolton-preston",
+    "destination": "/soft-play/wigan/red-robin-wacky-warehouse-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/run-and-jump-wigan-bolton-preston",
+    "destination": "/soft-play/wigan/run-and-jump-wigan-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/manchester/charlie-park-bolton-preston",
+    "destination": "/soft-play/wigan/charlie-park-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/poachers-wacky-warehouse-bolton-preston",
+    "destination": "/soft-play/preston/poachers-wacky-warehouse-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/rascals-party-play-centre-bolton-preston",
+    "destination": "/soft-play/preston/rascals-party-play-centre-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/jungle-world-leyland-play-park-bolton-preston",
+    "destination": "/soft-play/preston/jungle-world-leyland-play-park-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/the-secret-garden-play-cafe-bolton-preston",
+    "destination": "/soft-play/chorley/the-secret-garden-play-cafe-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/tiny-rockers-bolton-preston",
+    "destination": "/soft-play/chorley/tiny-rockers-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/wiggleworks-playspace-bolton-preston",
+    "destination": "/soft-play/chorley/wiggleworks-playspace-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/funtazia-softplay-bolton-preston",
+    "destination": "/soft-play/blackburn/funtazia-softplay-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/temple-of-fun-bolton-preston",
+    "destination": "/soft-play/blackburn/temple-of-fun-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/playtime-play-centre-bolton-preston",
+    "destination": "/soft-play/accrington/playtime-play-centre-bolton-preston",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/sunderland/jumbo-jim",
+    "destination": "/soft-play/south-shields/jumbo-jim-soft-play",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/nottingham/little-moos-play-barn",
+    "destination": "/soft-play/matlock/little-moo-s-play-barn-ltd",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/nottingham/cyril-s-nut-hut-nottingham",
+    "destination": "/soft-play/nottingham/cyrils-fun-house-nottingham",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/hastings/leo-leisure",
+    "destination": "/soft-play/eastbourne/leos-play-den",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/york/york-soft-play-hire-york",
     "destination": "/soft-play/york",
     "permanent": true
   }

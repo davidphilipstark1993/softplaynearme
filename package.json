@@ -19,7 +19,7 @@
     "db:migrate:billing": "node scripts/migrateBilling.mjs",
     "db:scores": "node scripts/updateCompletenessScores.js",
     "db:clean": "node scripts/cleanFabricatedData.js",
-    "data:build": "node scripts/buildSoftplayData.mjs",
+    "data:build:legacy-csv": "node scripts/buildSoftplayData.mjs",
     "data:rebuild": "node scripts/rebuild-static-json.mjs",
     "import:csv": "node scripts/import-softplay-csv.mjs",
     "import:cities": "node scripts/import-raw-city-csvs.mjs --commit",
