@@ -302,13 +302,25 @@ function kindLabel(venueType: string | null | undefined): string {
  * "{Name}, {Town}: Soft Play Info & Reviews", shortened to fit 60 characters:
  * drop "& Reviews", then "Info", then the town, then the suffix. The name always
  * comes first (these are branded searches) and is never cut mid-word.
+ *
+ * Where it fits, the title carries one concrete fact after the name — the Google
+ * rating first (" · 4.4★"), otherwise the price (" · £1–£7.50"). Search Console
+ * 31 Aug–30 Nov 2026 showed 136 venue pages ranking at positions 4–10 with
+ * 100+ impressions and 0 clicks (e.g. Vikings Play Centre, Loughborough:
+ * 1,076 impressions, position 7.43), so the snippet has to answer faster than
+ * the venue's own site or the map pack. Only facts already on the page are used.
  */
 export function buildVenueSeoTitle(f: VenueFacts, venueType?: string | null): string {
   const name = f.shortName
   const where = f.town && !includesWord(name, f.town) ? `${name}, ${f.town}` : name
   const kind = kindLabel(venueType)
   const reviews = f.rating ? ' & Reviews' : ''
-  const candidates = [
+  const factTail = f.rating
+    ? ` \u00b7 ${f.rating.value.toFixed(1)}\u2605`
+    : f.price
+      ? ` \u00b7 ${f.price}`
+      : ''
+  const bases = [
     `${where}: ${kind} Info${reviews}`,
     `${where}: ${kind} Info`,
     `${where}: ${kind}`,
@@ -318,7 +330,14 @@ export function buildVenueSeoTitle(f: VenueFacts, venueType?: string | null): st
     where,
     name,
   ]
-  for (const t of candidates) if (t.length <= MAX_TITLE) return t
+  // Two passes: first any base with the fact tail, then any base without it,
+  // so a long name still gets its rating/price when a shorter base fits — e.g.
+  // "Vikings Play Centre, Loughborough: Soft Play · 4.4★" (52 chars) wins over
+  // the longer "… Soft Play Info & Reviews" with no fact at all.
+  if (factTail) for (const base of bases) {
+    if (`${base}${factTail}`.length <= MAX_TITLE) return `${base}${factTail}`
+  }
+  for (const base of bases) if (base.length <= MAX_TITLE) return base
   const words = name.split(' ')
   let out = ''
   for (const w of words) {
@@ -360,12 +379,16 @@ export function buildVenueMetaDescription(f: VenueFacts): string {
   const facts: string[] = []
   if (f.rating) facts.push(ratingText(f.rating))
   if (f.hours) facts.push(f.hours)
+  // Price comes before facilities and ages: facts are dropped from the end when
+  // the description runs past 155 characters, and price was previously last, so
+  // it was the first fact lost — e.g. Vikings Play Centre showed its rating and
+  // hours but not its £1–£7.50 price.
+  if (f.price) facts.push(`${f.price} per child`)
   const features = f.features.slice(0, 3)
   // "Facilities: café, party bookings and SEN sessions" (acronyms keep their capitals)
   const lower = (x: string) => (/^[A-Z]{2}/.test(x) ? x : x.charAt(0).toLowerCase() + x.slice(1))
   if (features.length) facts.push(`Facilities: ${joinList(features.map(lower))}`)
   if (f.ages) facts.push(f.ages)
-  if (f.price) facts.push(`${f.price} per child`)
   // Most venue searches are the bare name: people want to find and reach the venue. When
   // there is room, say the page has the ways to do that, naming only what it shows.
   // Needs an address or phone (directions alone is not worth a sentence); dropped first.
