@@ -5,6 +5,11 @@ import type { CuratedVenueGroup } from '@/data/hullCuratedVenues'
  * + venue cards linking to each venue's own official site). Server
  * component — no client-side JS. See data/hullCuratedVenues.ts for the
  * content contract and why this isn't a generic per-city mechanism.
+ *
+ * The venue name is plain text, not only the text of the external link: on the
+ * live Hull page, items whose note was empty rendered as empty bullets in text
+ * extraction (the name and category did not surface), so a venue with no note
+ * looked like a blank list item. The official site is a separate link.
  */
 export function CuratedVenueSection({ group }: { group: CuratedVenueGroup }) {
   if (group.venues.length === 0) return null
@@ -17,15 +22,16 @@ export function CuratedVenueSection({ group }: { group: CuratedVenueGroup }) {
         {group.venues.map((v) => (
           <li key={v.name} className="border border-slate-200 rounded-lg p-4 bg-white">
             <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+              <strong className="font-semibold text-slate-900">{v.name}</strong>
+              <span className="text-xs uppercase tracking-wide text-slate-500">{v.category}</span>
               <a
                 href={v.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-semibold text-purple-600 hover:text-purple-700 underline"
+                className="text-sm font-medium text-purple-600 hover:text-purple-700 underline"
               >
-                {v.name}
+                Official website
               </a>
-              <span className="text-xs uppercase tracking-wide text-slate-500">{v.category}</span>
             </div>
             {v.note && <p className="text-sm text-slate-600 mt-1.5 leading-relaxed">{v.note}</p>}
           </li>
