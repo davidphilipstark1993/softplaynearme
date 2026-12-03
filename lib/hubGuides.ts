@@ -1911,6 +1911,405 @@ const GUIDES: Record<string, HubGuide> = {
       },
     ],
   },
+  crewe: {
+    // Crewe guide, checked 3 December 2026 against each venue's own website or Google listing.
+    // Live page lists 7 venues; data export has 12 rows. The 5 extra rows (Lakemore Farm Park,
+    // Shavington Leisure Centre, Holmes Chapel Community Centre, Polar Palace, UA Trampoline
+    // Park Winsford) do not appear on the live page. Only 3 venues are in Crewe itself
+    // (Funsters, UA Play, Tenpin); Playworld is in Shavington and the rest are in Holmes Chapel,
+    // Congleton, Winsford, Alsager and Haslington, named in their real towns below.
+    // Prices verified from own sites for Funsters, UA Play, Tenpin (bowling), The Play Hut,
+    // UA Trampoline Park Winsford, Plough Inn Wacky Warehouse and Lakemore Farm Park.
+    // Playworld, Just Kidding and Polar Palace do not publish entry prices online.
+    // No Crewe blog post exists (/blog/best-soft-play-in-crewe 404s), so none is linked.
+    // No Nantwich hub page exists (404), so it is not listed in nearbyHubs.
+    // Price/hour conflicts are flagged [VERIFY] in the report, not in the text below.
+    verifiedOn: '3 December 2026',
+    contentUpdated: '2026-12-03',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [{ slug: 'stoke', label: 'Stoke' }, { slug: 'stafford', label: 'Stafford' }, { slug: 'wrexham', label: 'Wrexham' }],
+    sections: [
+      { heading: 'Soft play in Crewe: where it is', paragraphs: [
+        "Crewe has three dedicated soft play and indoor play venues of its own, all within a short drive of each other. [Funsters Soft Play Centre](/soft-play/crewe/funsters-soft-play-centre) is the long-running family-run centre on Stalbridge Road, built around a large multi-level play frame, and is rated 4.1 from 158 reviews. [UA Play Crewe](/soft-play/crewe/ua-play-crewe), in The Warehouse on Mary Street about half a mile from the town centre, is the former Good Time Charlies under its new name, and is rated 4.7 from 33 reviews. [Tenpin Crewe](/soft-play/crewe/tenpin-crewe) at Phoenix Leisure Park on Dunwoody Way is a bowling alley with a small soft play area alongside, rated 4.4 from 331 reviews.",
+        "Just south of Crewe in Shavington is [Playworld](/soft-play/crewe/playworld), a family-run centre on Newcastle Road themed as a trip around the world, with dinosaur, space and landmark zones and a baby sensory area. The other venues listed for Crewe are further afield and belong to their own towns: [Just Kidding Holmes Chapel](/soft-play/crewe/just-kidding-holmes-chapel) and [Holmes Chapel Community Centre](/soft-play/crewe/holmes-chapel-community-centre-stoke-on-trent) are in Holmes Chapel, [The Play Hut](/soft-play/crewe/the-play-hut) is in Congleton, [Polar Palace Play and Party Centre](/soft-play/crewe/polar-palace-play-and-party-centre) and [UA Trampoline Park Winsford](/soft-play/crewe/ua-trampoline-park-winsford) are in Winsford, [Plough Inn Wacky Warehouse](/soft-play/crewe/plough-inn-wacky-warehouse-stoke-on-trent) is at the Plough Inn in Alsager, and [Lakemore Farm Park](/soft-play/crewe/lakemore-farm-park) is a small farm park in Haslington with a play barn. [Shavington Leisure Centre](/soft-play/crewe/shavington-leisure-centre-stoke-on-trent) has no drop-in soft play, only party packages.",
+        "That spread is worth knowing before you set off: the two highest-rated venues in the Crewe listings are not in Crewe at all. [The Play Hut](/soft-play/crewe/the-play-hut) in Congleton is rated 4.8 from 92 reviews, and [Just Kidding Holmes Chapel](/soft-play/crewe/just-kidding-holmes-chapel) is rated 4.7 from 265 reviews. Both are roughly a 15-minute drive from Crewe, so they are realistic alternatives if the town-centre venues are busy or booked up.",
+      ] },
+      { heading: 'Prices: what soft play costs in Crewe', paragraphs: [
+        "Prices vary a lot by venue, age and whether you visit in term time or at peak times, and several venues only show prices inside their booking system. The figures below are as published on each venue's own website on 3 December 2026.",
+        "At [Funsters Soft Play Centre](/soft-play/crewe/funsters-soft-play-centre), a 90-minute morning session is £7.95 per child aged 1 to 12, and weekend and school-holiday sessions are £9.95. Adults and anyone aged 13 and over pay £2.25, 6 to 11 month olds pay £2.25 and under 6 months go free. Term-time baby and toddler sessions (Tuesday to Friday, 9.30am to 2.30pm) are £6.25 per 1 to 4 year old, and Friday night play and eat is £12.95 per child, or £9.95 for play only. Every booking carries a £1.50 booking fee and walk-ins pay £1 extra per child.",
+        "At [UA Play Crewe](/soft-play/crewe/ua-play-crewe), term-time prices are £7.50 for 19 months to 4 years, £8.70 for 5 years and over, £5.50 for 11 to 18 months and £1.75 for 4 to 10 months, with under 4 months free and adults £1. At peak times (weekends, bank holidays, school holidays and inset days) it is £8.95 for anyone aged 11 months and over, £2.50 for 4 to 10 months and £1.75 for adults, with walk-ins paying 50p extra per child. Its Friday after-school special is £5 for play only or £10 for play and eat, from 3pm to 5.15pm.",
+        "At [Tenpin Crewe](/soft-play/crewe/tenpin-crewe), the soft play is the cheapest dedicated option in town: from £3.50 for toddlers aged 1 and 2 and £4.50 for juniors aged 3 to 12, with under 1s free, for two-hour sessions. Bowling is from £8.30 a game booked online, with half-price bowling on Tuesdays.",
+        "Outside Crewe, [The Play Hut](/soft-play/crewe/the-play-hut) in Congleton charges £12 off-peak and £14 at peak for ages 3 to 10, £8 off-peak and £10 at peak for 7 months to 2 years, £2 for 0 to 6 months and £1 off-peak or £2 at peak for adults, for 1.5-hour sessions at peak times. [Plough Inn Wacky Warehouse](/soft-play/crewe/plough-inn-wacky-warehouse-stoke-on-trent) in Alsager charges £6 per child for general admission. [Lakemore Farm Park](/soft-play/crewe/lakemore-farm-park) in Haslington charges £4.50 per person aged 3 and over, including adults, and £2.50 for 2 year olds, with under 2s free — but it is seasonal and closed until Easter 2027. [UA Trampoline Park Winsford](/soft-play/crewe/ua-trampoline-park-winsford) charges £12.20 per person for open jump sessions, £10.95 for family sessions and £9.95 per toddler including one free parent, plus £3 for grip socks; its term-time Stay & Play is free for 0 to 11 months, £6.95 for 12 months to 3 years, £8.95 for 4 years and over and £4.95 for adults.",
+        "We could not find published entry prices for [Playworld](/soft-play/crewe/playworld), [Just Kidding Holmes Chapel](/soft-play/crewe/just-kidding-holmes-chapel) or [Polar Palace Play and Party Centre](/soft-play/crewe/polar-palace-play-and-party-centre). Playworld only shows prices inside its booking system once you pick a date, Just Kidding prices through its booking system, and Polar Palace does not publish entry prices on its own website. Check with them directly before travelling. The cheapest regular option anywhere in the area is the Stay & Play session at [Holmes Chapel Community Centre](/soft-play/crewe/holmes-chapel-community-centre-stoke-on-trent), at £1 per child on Tuesday mornings in term time.",
+      ] },
+      { heading: 'Babies and toddlers', paragraphs: [
+        "[Funsters Soft Play Centre](/soft-play/crewe/funsters-soft-play-centre) has a separate Little Funsters area for under 4s, and on Mondays in term time the whole centre is Little Funsters only, from 9.30am to 2.30pm. Its term-time baby and toddler sessions run Tuesday to Friday, 9.30am to 2.30pm, at £6.25 per 1 to 4 year old.",
+        "[UA Play Crewe](/soft-play/crewe/ua-play-crewe) has a dedicated 0 to 3 years play area and a small enclosed sensory room, alongside its main frame and sports hall. Under 4 month olds go free in both term time and at peak times.",
+        "[Playworld](/soft-play/crewe/playworld) has a baby sensory area, but it is closed during the booked weekend and school-holiday sessions, so bring babies on a term-time weekday, when you can drop in from 10am to 5.30pm with no booking. [Just Kidding Holmes Chapel](/soft-play/crewe/just-kidding-holmes-chapel) has separate baby and toddler areas alongside its main frame, and is for ages 0 to 12. [The Play Hut](/soft-play/crewe/the-play-hut) in Congleton is built around multi-zoned soft play with sensory areas, and is aimed at babies and children up to 10.",
+        "For the youngest children, the gentlest and cheapest outing is the Stay & Play session at [Holmes Chapel Community Centre](/soft-play/crewe/holmes-chapel-community-centre-stoke-on-trent), for ages 6 months to 8 years, on Tuesdays in term time from 9am to 11.30am at £1 per child. [Tenpin Crewe](/soft-play/crewe/tenpin-crewe) also suits toddlers who will not last a full soft play session: its soft play is for younger children, from £3.50 for 1 and 2 year olds, while older siblings bowl.",
+      ] },
+      { heading: 'Birthday parties', paragraphs: [
+        "Most of the venues around Crewe run birthday parties, and the cheapest per-child packages are outside the town itself. [Plough Inn Wacky Warehouse](/soft-play/crewe/plough-inn-wacky-warehouse-stoke-on-trent) in Alsager charges £12 per child, including party food and activities, for groups from eight children. [Funsters Soft Play Centre](/soft-play/crewe/funsters-soft-play-centre) offers private-hire parties from £15.50 per child, and Little Funsters parties for under 4s from £13 per child. [Lakemore Farm Park](/soft-play/crewe/lakemore-farm-park) runs parties from £16 per child for a minimum of 10 children, with a picnic box and animal feed bag each — though the farm is closed until Easter 2027.",
+        "[UA Play Crewe](/soft-play/crewe/ua-play-crewe) offers customisable party packages, including exclusive VIP private hire in the morning (9 to 11am) or afternoon (4 to 6pm) and smaller Silver packages alongside general play, with a Build Your Bear option. [Just Kidding Holmes Chapel](/soft-play/crewe/just-kidding-holmes-chapel) runs party packages with a host and reserved party area, lasting about two hours. [Playworld](/soft-play/crewe/playworld) is a party centre as well as a drop-in venue, with a dedicated party room. [Polar Palace Play and Party Centre](/soft-play/crewe/polar-palace-play-and-party-centre) in Winsford offers Disco and Snow, Build a Bear, Nerf and VIP parties. [UA Trampoline Park Winsford](/soft-play/crewe/ua-trampoline-park-winsford) has three tiers: Silver at £17.95 per person, Gold at £400 for up to 20 people and exclusive VIP from £520.",
+        "If a soft play party is too much, [Shavington Leisure Centre](/soft-play/crewe/shavington-leisure-centre-stoke-on-trent) runs a bouncy castle party for £114.65 for two hours, including soft play toys, scooters and balance bikes, and [Holmes Chapel Community Centre](/soft-play/crewe/holmes-chapel-community-centre-stoke-on-trent) offers bouncy castle and cafe parties. Party prices and availability are set by each venue, so ask them directly.",
+      ] },
+      { heading: 'SEN-friendly soft play', paragraphs: [
+        "None of the venues listed for Crewe is currently marked as SEN-friendly on this site, and none publishes a regular SEN session time for Crewe itself — but several venues nearby run quieter or sensory provision that is worth asking about.",
+        "[UA Play Crewe](/soft-play/crewe/ua-play-crewe) runs SEND sessions and has a small enclosed sensory room; its opening times change around private hires and SEND sessions, so check its Facebook page or ring before setting off. [The Play Hut](/soft-play/crewe/the-play-hut) in Congleton runs SEN sessions, announced on its social media, and asks families to book online in advance. [Just Kidding Holmes Chapel](/soft-play/crewe/just-kidding-holmes-chapel) says some of its centres run SEN and autism evenings — ask the duty manager for times. [Polar Palace Play and Party Centre](/soft-play/crewe/polar-palace-play-and-party-centre) in Winsford runs a sensory room on term-time weekdays from 10am to 2pm, with toddler activities on Wednesdays, Thursdays and Fridays included in the entry price.",
+        "[Playworld](/soft-play/crewe/playworld) has a baby sensory area, but it is shut during the booked weekend and holiday sessions, so a quiet term-time weekday visit is the better option. If your child needs a quieter visit, term-time weekday mornings are generally the calmest time at all of these venues.",
+      ] },
+      { heading: 'Trampoline parks and older children', paragraphs: [
+        "Crewe itself has no trampoline park. The nearest is [UA Trampoline Park Winsford](/soft-play/crewe/ua-trampoline-park-winsford), about 20 minutes away, with more than 50 interconnected trampolines, a climbing wall and a new soft play zone. Open jump sessions are £12.20 per person for over 5s at weekends and in school holidays, family sessions are £10.95 per person, and term-time toddler sessions are £9.95 including one free parent. All bookings are online only and non-refundable, grip socks cost £3 a pair, and there is a £1 administration fee per person if you do not book online in advance. It is closed on Tuesdays in term time.",
+        "[Tenpin Crewe](/soft-play/crewe/tenpin-crewe) is the best option in Crewe for older children: 25 bowling lanes, a laser tag arena, two Houdini escape rooms, pool tables and an arcade, alongside its small soft play. Bowling is from £8.30 a game booked online and half price on Tuesdays. It is open from 10am to midnight Sunday to Thursday and to 1am on Fridays and Saturdays, though soft play sessions end much earlier.",
+        "The dedicated soft play centres top out at age 12: [Funsters Soft Play Centre](/soft-play/crewe/funsters-soft-play-centre) is for ages 1 to 12, [Playworld](/soft-play/crewe/playworld) is for ages 0 to 10 and [Just Kidding Holmes Chapel](/soft-play/crewe/just-kidding-holmes-chapel) is for ages 0 to 12. Children over 12 are welcome at [UA Play Crewe](/soft-play/crewe/ua-play-crewe) as spectators, and its sports hall suits football-loving older children.",
+      ] },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Crewe?',
+        answer:
+          "The cheapest session in the area is Stay & Play at Holmes Chapel Community Centre, at £1 per child on Tuesday mornings in term time, for ages 6 months to 8 years. In Crewe itself, the soft play at Tenpin Crewe is cheapest, from £3.50 for toddlers aged 1 and 2 and £4.50 for juniors aged 3 to 12. Lakemore Farm Park in Haslington charges £4.50 per person aged 3 and over, but it is seasonal and closed until Easter 2027. Funsters charges £7.95 for a morning session and £9.95 at weekends and in school holidays, and UA Play charges from £7.50 in term time and £8.95 at peak.",
+      },
+      {
+        question: 'Where is the best soft play for toddlers in Crewe?',
+        answer:
+          "Funsters has a separate Little Funsters area for under 4s, with term-time baby and toddler sessions at £6.25, and Mondays in term time are Little Funsters only. UA Play has a dedicated 0 to 3 years area and a sensory room. Just Kidding in Holmes Chapel has separate baby and toddler areas, and The Play Hut in Congleton has multi-zoned play with sensory areas. For babies, Playworld has a sensory area, but it is closed at weekends and in school holidays, so visit on a term-time weekday.",
+      },
+      {
+        question: 'Can I book a birthday party at soft play in Crewe?',
+        answer:
+          "Yes. Funsters offers private-hire parties from £15.50 per child and Little Funsters parties from £13 per child. UA Play offers customisable packages including exclusive VIP private hire and smaller Silver packages, with a Build Your Bear option. The cheapest per-child party nearby is at the Plough Inn Wacky Warehouse in Alsager, at £12 per child. UA Trampoline Park in Winsford charges £17.95 per person for Silver parties, £400 for up to 20 for Gold and from £520 for exclusive VIP. Polar Palace in Winsford, Just Kidding in Holmes Chapel and Playworld in Shavington also run parties.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Crewe?',
+        answer:
+          "None of the venues listed for Crewe is currently marked as SEN-friendly. UA Play runs SEND sessions and has a small sensory room, but times change, so check its Facebook page or ring first. The Play Hut in Congleton runs SEN sessions announced on its social media, Just Kidding says some of its centres run SEN and autism evenings, and Polar Palace in Winsford runs a sensory room on term-time weekdays from 10am to 2pm. Term-time weekday mornings are generally the quietest time to visit.",
+      },
+      {
+        question: 'Is there a trampoline park in Crewe?',
+        answer:
+          "No, Crewe itself has no trampoline park. The nearest is UA Trampoline Park in Winsford, with more than 50 interconnected trampolines, a climbing wall and a soft play zone. Open jump sessions are £12.20 per person for over 5s, family sessions are £10.95 and toddler sessions are £9.95 including one free parent, plus £3 for grip socks. Book online in advance: walk-ins are not accepted and bookings are non-refundable. For older children in Crewe itself, Tenpin has bowling from £8.30 a game, laser tag and escape rooms.",
+      },
+      {
+        question: 'What soft play in Crewe is open latest?',
+        answer:
+          "Tenpin Crewe is open latest, until midnight Sunday to Thursday and 1am on Fridays and Saturdays, but that is for bowling and the arcade — its soft play sessions end much earlier, with last bookings at 5pm on weekdays and 6.30pm at weekends and in school holidays. Of the dedicated soft play centres, Funsters stays open latest on Friday nights, until 7pm for its play and eat session. UA Play closes at 5.15pm in term time, and Funsters closes at 2.30pm Monday to Thursday in term time.",
+      },
+      {
+        question: 'Is there soft play near Crewe town centre?',
+        answer:
+          "Yes. UA Play is the closest, in The Warehouse on Mary Street about half a mile from the town centre, with its own car park and an overflow car park at the rear. Funsters is on Stalbridge Road and Tenpin is at Phoenix Leisure Park on Dunwoody Way, both a short drive from the centre. UA Play is closed on Tuesdays in term time, and its hours change around private hires and SEND sessions, so check its Facebook page or ring before setting off.",
+      },
+    ],
+  },
+
+  dartford: {
+    // Checked 3 December 2026. Live page shows 7 venues, matching the 7 data rows, but only
+    // Dinotropolis (Greenhithe/Bluewater) and Sense of Play (Crayford) are in the Dartford area
+    // proper — the other five are already segregated on the live page under "Soft play near
+    // Dartford". Prices verified on the venues' own sites except Sense of Play, whose prices are
+    // owner-supplied on its SPNM listing (not found on its booking page — see [VERIFY]).
+    // No published entry prices found for Kassiopi Cove, Enchanted Wood Land, Kiddos Play Cafe
+    // or MyPlace. Rock Up Lakeside prices are from its Lakeside-specific page (£19.95 starter
+    // climb / £8.95 soft play) — these differ from older generic Rock Up figures, see [VERIFY].
+    // Kassiopi rating conflicts between sources (SPNM 4.2 from 574 vs Google 4.5 from 204).
+    // No Dartford blog post exists (/blog/best-soft-play-in-dartford is a 404), so none is linked.
+    // Mad Play in Greenhithe is a real Dartford-area venue missing from the data — named unlinked.
+    verifiedOn: '3 December 2026',
+    contentUpdated: '2026-12-03',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [{ slug: 'london', label: 'London' }],
+    sections: [
+      { heading: 'Soft play in Dartford: where it is', paragraphs: [
+        "Dartford itself has very little dedicated soft play in the town centre. The two venues in the Dartford area proper are [Dinotropolis Soft Play](/soft-play/dartford/dinotropolis-soft-play), the big dinosaur-themed centre on the Upper Plaza at Bluewater in Greenhithe, and [Sense of Play Ltd](/soft-play/dartford/sense-of-play-ltd), a small private sensory play space in Crayford, on Dartford's edge. Everything else in our Dartford list is really a nearby town: [Kassiopi Cove Indoor Soft Play](/soft-play/dartford/kassiopi-cove-indoor-soft-play) is in Erith, [Enchanted Wood Land, Blackfen](/soft-play/dartford/enchanted-wood-land-blackfen) is in Blackfen near Sidcup, [Rock Up – Climbing centre & soft play – Lakeside](/soft-play/dartford/rock-up-climbing-centre-soft-play-lakeside) is at Lakeside in Grays, across the Dartford Crossing, [Kiddos Play Cafe](/soft-play/dartford/kiddos-play-cafe) is in Brentwood and [MyPlace Soft Play & Parties](/soft-play/dartford/myplace-soft-play-parties) is in Harold Wood, Romford. They are all a short drive from Dartford, but they are not Dartford venues, and the prices and opening times below say so where it matters.",
+        "The gap in the town centre is worth knowing about. The nearest thing to soft play in central Dartford is Fairfield Leisure Centre on Lowfield Street, which runs Active Play and Bounce sessions for under-5s on Tuesday, Thursday and Friday mornings — bookable in advance, with a bouncy castle, soft play and a trampoline — but it is a leisure-centre session, not a soft play centre, and it is not in our directory. The other Dartford-area centre missing from our directory is Mad Play in Greenhithe, a family-run walk-in soft play centre on Charles Street that has been running since 1999, with a toddler area for ages 6 months to 3 years and a main frame for ages 4 to 12.",
+        "In practice, most Dartford families choose between Bluewater and Greenhithe. [Dinotropolis Soft Play](/soft-play/dartford/dinotropolis-soft-play) is the large, book-ahead option inside the shopping centre, while Mad Play in Greenhithe is the walk-in alternative a few minutes away. [Sense of Play Ltd](/soft-play/dartford/sense-of-play-ltd) is a different kind of visit altogether: a private sensory room hired for one family at a time, so there are no crowds and no shared sessions.",
+      ] },
+      { heading: 'Prices: what soft play costs in Dartford', paragraphs: [
+        "Only three of the seven venues publish entry prices, so there is no single Dartford price to quote. [Dinotropolis Soft Play](/soft-play/dartford/dinotropolis-soft-play) is the most expensive and the most detailed: booked online, a peak session (weekends, bank holidays and school holidays) costs £17 per child aged 19 months and over, £3 for babies up to 18 months and £7 for adults aged 16 and over, and everyone needs a pass. On weekdays in term time it sells all-day passes at £16.50 per child and £6.50 per adult, and you can leave and come back. Peak sessions last 90 minutes, and paying on the door costs £2.50 more per person, so booking online is worth doing.",
+        "[Rock Up – Climbing centre & soft play – Lakeside](/soft-play/dartford/rock-up-climbing-centre-soft-play-lakeside) charges £8.95 for soft play for ages 8 and under, with babies aged 0 to 11 months free; soft play is unlimited Monday to Friday in term time and typically lasts two hours at weekends and in school holidays. Its Toddler Climb sessions for under-5s, which include climbing and soft play, cost £13.95, and a Starter Climb for ages 4 and over costs £19.95, with adult climbers at £16.95 and ringside adults at £3.",
+        "[Sense of Play Ltd](/soft-play/dartford/sense-of-play-ltd) charges £12 for under-1s and £18.50 for under-5s and over-5s for a one-hour private session, which makes it the dearest per hour in the list — but the price buys exclusive use of the whole sensory room for your family, with no other families sharing it. We could not find published entry prices for [Kassiopi Cove Indoor Soft Play](/soft-play/dartford/kassiopi-cove-indoor-soft-play), [Enchanted Wood Land, Blackfen](/soft-play/dartford/enchanted-wood-land-blackfen), [Kiddos Play Cafe](/soft-play/dartford/kiddos-play-cafe) or [MyPlace Soft Play & Parties](/soft-play/dartford/myplace-soft-play-parties), so check their own websites or call before you go. For comparison, Mad Play in Greenhithe, which is not yet in our directory, charges £5 for children under one, £8 for ages 2 to 4 and £9 for ages 5 to 12 off-peak, with adults at £2.",
+      ] },
+      { heading: 'Babies and toddlers', paragraphs: [
+        "[Dinotropolis Soft Play](/soft-play/dartford/dinotropolis-soft-play) has a separate zone for children aged 18 months to 3, while the main three-storey Dino Jungle is aimed at ages 4 to 12. Babies up to 18 months cost £3 when booked online with a paying child. [Enchanted Wood Land, Blackfen](/soft-play/dartford/enchanted-wood-land-blackfen) is built for the youngest children: it is a weekend play café for ages from birth to 6, with a soft play frame, role play houses and a sensory room at its sister venue in Welling, and it is only open Friday, Saturday and Sunday.",
+        "[Rock Up – Climbing centre & soft play – Lakeside](/soft-play/dartford/rock-up-climbing-centre-soft-play-lakeside) runs morning Toddler Climb sessions for under-5s that combine climbing with soft play, and babies under one go free in soft play. [Sense of Play Ltd](/soft-play/dartford/sense-of-play-ltd) says all of its sessions are suitable for toddlers, and its calm, private room suits children who find busy soft play centres overwhelming. In the town centre, Fairfield Leisure Centre's Active Play and Bounce sessions are for under-5s with an adult, on Tuesday, Thursday and Friday mornings, and must be booked in advance.",
+      ] },
+      { heading: 'Birthday parties', paragraphs: [
+        "[Dinotropolis Soft Play](/soft-play/dartford/dinotropolis-soft-play) offers two party packages, Silver at £28 per child and Gold at £35 per child, with a private party room and a dedicated host, and a 90-minute session. [Rock Up – Climbing centre & soft play – Lakeside](/soft-play/dartford/rock-up-climbing-centre-soft-play-lakeside) has the widest choice: a Soft Play Party at £18.95 per person for ages 8 and under, a Toddler Party at £20.95 per person for ages 4 and under, and climbing parties from £21.95 to £32.95 per person for ages 4 and over, all with pizza and refreshments and a minimum of 6 to 8 guests.",
+        "[Sense of Play Ltd](/soft-play/dartford/sense-of-play-ltd) offers private sensory party hire at £250 for three hours, for up to 12 children and 16 adults, with exclusive use of the sensory room, messy play and a relaxed, SEN-friendly environment. [Enchanted Wood Land, Blackfen](/soft-play/dartford/enchanted-wood-land-blackfen) hosts private-hire parties for 1st to 6th birthdays at weekends, with the whole venue to yourselves, but it does not publish a party price — ask for a quote. [Kassiopi Cove Indoor Soft Play](/soft-play/dartford/kassiopi-cove-indoor-soft-play) also offers children's parties with exclusive use of the centre, and unofficial parties may not bring in food, party bags or balloons; no party price is published on its website. Mad Play in Greenhithe, not yet in our directory, charges £15 per child on weekdays and £17 at weekends and in school holidays, with a minimum of 12 children.",
+      ] },
+      { heading: 'SEN-friendly soft play', paragraphs: [
+        "The strongest SEN offer in the Dartford area is [Sense of Play Ltd](/soft-play/dartford/sense-of-play-ltd), a private sensory and messy play space in Crayford run by SEN parents. Every session is exclusive hire for one family, so there are no crowds, and the venue says all of its sessions are suitable for children with SEN. It has wheelchair access and parking, and its sensory party packages are designed around a relaxed, SEN-friendly environment.",
+        "[Kassiopi Cove Indoor Soft Play](/soft-play/dartford/kassiopi-cove-indoor-soft-play) in Erith runs dedicated SEN sessions for children with disabilities and additional needs, listed by Bexley Council — contact the venue for times and booking, as they are not on its homepage. [Rock Up – Climbing centre & soft play – Lakeside](/soft-play/dartford/rock-up-climbing-centre-soft-play-lakeside) runs Calm Climbing (SEND) sessions on the first Monday of each month at £11.95, a quieter hour of climbing aimed at visitors with autism and SEND. [Dinotropolis Soft Play](/soft-play/dartford/dinotropolis-soft-play) admits carers free when the child holds an Access Card with a +1 or +2 symbol. None of the other Dartford-listed venues advertises a dedicated SEN session, so it is worth asking them directly before visiting.",
+      ] },
+      { heading: 'Trampoline parks and older children', paragraphs: [
+        "Soft play in Dartford tops out early: [Dinotropolis Soft Play](/soft-play/dartford/dinotropolis-soft-play) is for ages up to 15, but its main Dino Jungle is aimed at ages 4 to 12, and [Rock Up – Climbing centre & soft play – Lakeside](/soft-play/dartford/rock-up-climbing-centre-soft-play-lakeside) limits soft play to ages 8 and under. Older children are better served by climbing and trampolines. Rock Up's climbing walls are for ages 4 and over, with more than 26 walls, a Vertical Drop Slide for climbers over 1.2m and a rotating treadmill wall; a Starter Climb costs £19.95.",
+        "At Bluewater itself, Gravity Active has a trampoline park with Open Jump sessions from 18 months upwards, priced at £17 for a one-hour session on its own website, plus climbing walls and a soft play area of its own — it is not in our directory, so check Gravity's Bluewater page before you go. Across the Dartford Crossing at Lakeside there is also a trampoline park alongside Rock Up. Remember the Dart Charge applies to drivers using the Crossing, which adds to the cost of a Lakeside trip.",
+      ] },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Dartford?',
+        answer:
+          "Of the venues that publish prices, the cheapest entry is a baby ticket at [Dinotropolis Soft Play](/soft-play/dartford/dinotropolis-soft-play) — £3 for babies up to 18 months booked online. For older children, soft play at [Rock Up – Climbing centre & soft play – Lakeside](/soft-play/dartford/rock-up-climbing-centre-soft-play-lakeside) costs £8.95, with babies under one free. [Kassiopi Cove Indoor Soft Play](/soft-play/dartford/kassiopi-cove-indoor-soft-play), [Enchanted Wood Land, Blackfen](/soft-play/dartford/enchanted-wood-land-blackfen), [Kiddos Play Cafe](/soft-play/dartford/kiddos-play-cafe) and [MyPlace Soft Play & Parties](/soft-play/dartford/myplace-soft-play-parties) do not publish entry prices, so we could not compare them.",
+      },
+      {
+        question: 'Which soft play in Dartford is best for toddlers?',
+        answer:
+          "[Enchanted Wood Land, Blackfen](/soft-play/dartford/enchanted-wood-land-blackfen) is designed for ages from birth to 6, with a soft play frame and role play houses, but it is only open Friday to Sunday. [Dinotropolis Soft Play](/soft-play/dartford/dinotropolis-soft-play) has a separate zone for ages 18 months to 3, and [Rock Up – Climbing centre & soft play – Lakeside](/soft-play/dartford/rock-up-climbing-centre-soft-play-lakeside) runs morning Toddler Climb sessions for under-5s and lets babies under one into soft play free. For a quieter visit, [Sense of Play Ltd](/soft-play/dartford/sense-of-play-ltd) in Crayford hires its sensory room to one family at a time.",
+      },
+      {
+        question: 'Can I book a birthday party at soft play in Dartford?',
+        answer:
+          "Yes. [Dinotropolis Soft Play](/soft-play/dartford/dinotropolis-soft-play) charges £28 per child for its Silver package and £35 for Gold, with a private room and host. [Rock Up – Climbing centre & soft play – Lakeside](/soft-play/dartford/rock-up-climbing-centre-soft-play-lakeside) offers soft play parties from £18.95 per person and climbing parties from £21.95. [Sense of Play Ltd](/soft-play/dartford/sense-of-play-ltd) offers private sensory party hire at £250 for three hours. [Enchanted Wood Land, Blackfen](/soft-play/dartford/enchanted-wood-land-blackfen) and [Kassiopi Cove Indoor Soft Play](/soft-play/dartford/kassiopi-cove-indoor-soft-play) both host parties but do not publish party prices.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Dartford?',
+        answer:
+          "Yes — [Sense of Play Ltd](/soft-play/dartford/sense-of-play-ltd) in Crayford is a private sensory play space run by SEN parents, with exclusive hire for one family at a time, wheelchair access and all sessions suitable for children with SEN. [Kassiopi Cove Indoor Soft Play](/soft-play/dartford/kassiopi-cove-indoor-soft-play) in Erith runs dedicated SEN sessions listed by Bexley Council, and [Rock Up – Climbing centre & soft play – Lakeside](/soft-play/dartford/rock-up-climbing-centre-soft-play-lakeside) runs Calm Climbing (SEND) sessions on the first Monday of each month at £11.95. [Dinotropolis Soft Play](/soft-play/dartford/dinotropolis-soft-play) admits carers free for Access Card holders with a +1 or +2 symbol.",
+      },
+      {
+        question: 'What is there for older children near Dartford?',
+        answer:
+          "For children over 8, climbing and trampolines work better than soft play. [Rock Up – Climbing centre & soft play – Lakeside](/soft-play/dartford/rock-up-climbing-centre-soft-play-lakeside) has more than 26 climbing walls for ages 4 and over, from £19.95 for a Starter Climb. Gravity Active at Bluewater has trampoline Open Jump sessions from 18 months upwards at £17 for one hour, plus climbing walls. [Dinotropolis Soft Play](/soft-play/dartford/dinotropolis-soft-play) admits children up to 15, but its main soft play frame is aimed at ages 4 to 12.",
+      },
+      {
+        question: 'What time does soft play open in Dartford, and what opens latest?',
+        answer:
+          "[Rock Up – Climbing centre & soft play – Lakeside](/soft-play/dartford/rock-up-climbing-centre-soft-play-lakeside) opens latest, until 7pm Monday to Friday and 9.30am to 7pm at weekends. [Dinotropolis Soft Play](/soft-play/dartford/dinotropolis-soft-play) is open 10am to 6.30pm on weekdays and 9am to 6.30pm at weekends, with last entry at 5pm on most days and an earlier 4.30pm close to children on Thursdays and Fridays for adult-only sessions. [Kassiopi Cove Indoor Soft Play](/soft-play/dartford/kassiopi-cove-indoor-soft-play) opens 10am to 5pm Monday to Thursday, until 6pm on Friday and Saturday, and until 4pm on Sunday. [Enchanted Wood Land, Blackfen](/soft-play/dartford/enchanted-wood-land-blackfen) is only open Friday 9am to 5pm and Saturday and Sunday 9am to 6pm.",
+      },
+      {
+        question: 'Is there soft play in Dartford town centre?',
+        answer:
+          "There is no dedicated soft play centre in Dartford town centre. The closest option is Fairfield Leisure Centre on Lowfield Street, which runs Active Play and Bounce sessions for under-5s on Tuesday, Thursday and Friday mornings — bookable in advance, with a bouncy castle, soft play and a trampoline. The nearest full soft play centres are at Bluewater and Greenhithe, a short drive from the town centre, with [Sense of Play Ltd](/soft-play/dartford/sense-of-play-ltd) in nearby Crayford as the small, private alternative.",
+      },
+    ],
+  },
+
+  northampton: {
+    // Northampton — checked 3 December 2026. Live page lists exactly 3 venues, matching the 3
+    // rows in data/generated/venues.json; the "Soft play near Northampton" section on the live
+    // page is empty (no Wellingborough/Kettering/Daventry/Towcester/Brackley/Rushden venues shown).
+    // Only Riverside Hub is actually in Northampton itself: Beanz Barn is in Flore (NN7) and
+    // Belle's Playbarn is in Towcester (NN12). Biggest gap: Berzerk Active Play, Moulton Park —
+    // a real in-town soft play centre for under-10s — is NOT in the directory at all, and neither
+    // is Gravity trampoline park in the town centre. Both are named unlinked in the guide.
+    // No venue publishes entry prices on its main web pages (all three show prices only at
+    // booking), so this is kind: 'listings' and the price section says so plainly rather than
+    // quoting third-party figures. Riverside Hub hours conflict: our pages say 9:30am–6pm daily,
+    // Google lists 9:15am–6:30pm Sun, 10am–6:30pm Mon–Thu, 9:30am–6:30pm Fri, 9:15am–7:30pm Sat
+    // [VERIFY]. Beanz Barn runs three timed 2-hour sessions, not all-day drop-in. No standalone
+    // Northampton blog post exists — /blog/best-soft-play-in-northampton 301s to the city page,
+    // so no blog link. nearbyHubs verified in data/generated/towns.json (milton-keynes,
+    // wellingborough and kettering all exist as hub pages).
+    // Generated title kept: "Soft Play in Northampton" is accurate.
+    verifiedOn: '3 December 2026',
+    contentUpdated: '2026-12-03',
+    kind: 'listings',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [{ slug: 'milton-keynes', label: 'Milton Keynes' }, { slug: 'wellingborough', label: 'Wellingborough' }, { slug: 'kettering', label: 'Kettering' }],
+    sections: [
+      { heading: 'Soft play in Northampton: where it is', paragraphs: [
+        "Northampton lists three soft play centres, but only one of them is actually in the town. [Riverside Hub](/soft-play/northampton/riverside-hub-northampton) is on the eastern edge of Northampton at Riverside Park, behind the Mercedes-Benz dealership. The other two are a short drive away: [Beanz Barn](/soft-play/northampton/beanz-barn) is at Hollandstone Farm in Flore, west of the town, and [Belle's Playbarn](/soft-play/northampton/belles-playbarn) is inside the Bell Plantation garden centre in Towcester, to the south.",
+        "All three offer birthday parties, two have a dedicated toddler area, and one — Riverside Hub — is listed as SEN-friendly. The highest rated, from 20 or more reviews each, are Beanz Barn at 4.7 from 92 reviews and Belle's Playbarn at 4.4 from 92 reviews.",
+        "The gap in the list matters more than the count. Berzerk Active Play at Moulton Park is a not-for-profit soft play centre for children up to 10, with an under-4s area, a sensory room and dedicated SEND sessions — and it is not in our directory at all. Until it is added, the Northampton page understates what the town itself has.",
+        "Families willing to travel a little further have bigger options nearby: Tigers Indoor Play has large centres in Daventry and Kettering, and 360 Play at Rushden Lakes has a three-storey play frame, dodgems, a musical carousel and a role-play street. Check their own websites before travelling, as session times and prices change.",
+      ] },
+      { heading: 'Prices: what soft play costs in Northampton', paragraphs: [
+        "None of the three Northampton venues publishes its entry prices on its main web pages, so there is no reliable cheapest option to name. [Beanz Barn](/soft-play/northampton/beanz-barn) does not publish prices at all: you book one of three two-hour sessions (10am–12pm, 12.30–2.30pm or 3.30–5.30pm) and the price is shown at booking. [Belle's Playbarn](/soft-play/northampton/belles-playbarn) also runs two-hour sessions (9.30–11.30am, 12–2pm, 2.30–4.30pm) with prices shown on its booking calendar, and booking is strongly advised because sessions sell out. [Riverside Hub](/soft-play/northampton/riverside-hub-northampton) shows its ticket prices only on its booking page, and every visit must be pre-booked online.",
+        "What is clear is that Riverside Hub is a different kind of ticket: one price covers everything inside — the four-level play frame, go-karts, laser tag, climbing trees, space golf, role-play villages and the free-play arcade — and parking is £2.50 per car, pre-booked with your tickets. The Hub also runs Saver Days with discounted entry, and a loyalty card that earns a free third visit after two stamped visits.",
+        "The practical advice is the same for all three: check the booking page before you travel. Beanz Barn and Belle's Playbarn run timed sessions and turn people away once a session is full, and Riverside Hub sells out at weekends and in school holidays.",
+      ] },
+      { heading: 'Babies and toddlers', paragraphs: [
+        "[Belle's Playbarn](/soft-play/northampton/belles-playbarn) is the most toddler-focused of the three: its wooden play frame was designed for toddlers, with an enclosed baby and toddler area with toadstools, ride-on chickens, logs and an activity wall, plus a twisty slide and climbing tower for older children. Children must be under 148cm tall.",
+        "[Riverside Hub](/soft-play/northampton/riverside-hub-northampton) has gated under-2s and under-5s areas as well as sensory rooms for babies and toddlers, so the youngest children have their own space away from the main frame.",
+        "[Beanz Barn](/soft-play/northampton/beanz-barn) is a forest and treehouse-themed centre built for children up to 10, with a dedicated under-3s area alongside its main play frame, and a café serving food, cakes and drinks. Children must be under 148cm tall and adults must supervise throughout.",
+      ] },
+      { heading: 'Birthday parties', paragraphs: [
+        "All three Northampton venues host birthday parties, but none of them publishes party prices on its main web pages, so ask each venue directly. [Riverside Hub](/soft-play/northampton/riverside-hub-northampton) offers themed party rooms including Candyland and the Pirate Room, with full access to all attractions, a hot food buffet and squash, plus weekday evening parties from 4.30–6.30pm for after-school celebrations.",
+        "[Belle's Playbarn](/soft-play/northampton/belles-playbarn) offers party packages with homemade food and use of a private party room. [Beanz Barn](/soft-play/northampton/beanz-barn) also hosts birthday parties at its farm setting in Flore.",
+      ] },
+      { heading: 'SEN-friendly soft play', paragraphs: [
+        "[Riverside Hub](/soft-play/northampton/riverside-hub-northampton) is the only one of the three listed as SEN-friendly, and it is the strongest SEN option in the area. It has dedicated sensory rooms and calming quiet spaces, almost every activity is designed to be accessible, parents and carers can co-pilot the go-karts for children who need support, and the Access/Nimbus +1 card is accepted for additional adult carers. It also holds monthly SEND-exclusive evening sessions from 6.30–9pm with reduced visitor numbers for a quieter experience.",
+        "Berzerk Active Play at Moulton Park, which is not yet in our directory, also runs dedicated SEND sessions. We could not find dedicated SEN sessions listed at Beanz Barn or Belle's Playbarn.",
+      ] },
+      { heading: 'Trampoline parks and older children', paragraphs: [
+        "[Riverside Hub](/soft-play/northampton/riverside-hub-northampton) is the pick for older children: it is built for ages up to 17, with a four-level play frame, electric go-karts, laser tag, two 10-metre climbing trees, space golf and a free-play arcade, all included in one ticket. Beanz Barn and Belle's Playbarn will not suit older children — both have a 148cm height limit, and Beanz Barn is designed for children up to 10.",
+        "For straight trampolining, Gravity at Sol Central on Mare Fair is the option inside Northampton itself, in the town centre. The nearest dedicated trampoline park further afield is Flip Out at Rushden Lakes.",
+      ] },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Northampton?',
+        answer:
+          "We cannot name a cheapest option: none of the three Northampton venues publishes entry prices on its main web pages. Belle's Playbarn shows prices on its booking calendar and Riverside Hub shows prices on its booking page, while Beanz Barn does not publish prices at all. Check the booking page for the venue you want before you travel.",
+      },
+      {
+        question: 'Which soft play in Northampton is best for toddlers?',
+        answer:
+          "Belle's Playbarn is the most toddler-focused, with a wooden frame designed for toddlers and an enclosed baby and toddler area. Riverside Hub has gated under-2s and under-5s areas plus sensory rooms. Beanz Barn has a dedicated under-3s area alongside its main frame for children up to 10.",
+      },
+      {
+        question: 'Can I book a birthday party at soft play in Northampton?',
+        answer:
+          "Yes — all three Northampton venues host birthday parties. Riverside Hub has themed party rooms including Candyland and the Pirate Room, with a hot food buffet and weekday evening parties. Belle's Playbarn offers party packages with homemade food and a private party room. None of them publishes party prices online, so ask the venue directly.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Northampton?',
+        answer:
+          "Yes. Riverside Hub is the SEN-friendly option of the three listed venues: it has sensory rooms and quiet spaces, and holds monthly SEND-exclusive evening sessions from 6.30–9pm with reduced numbers. Berzerk Active Play at Moulton Park, which is not yet in our directory, also runs dedicated SEND sessions.",
+      },
+      {
+        question: 'What is there for older children in Northampton?',
+        answer:
+          "Riverside Hub is built for ages up to 17, with go-karts, laser tag, two 10-metre climbing trees, space golf and a four-level play frame. Beanz Barn and Belle's Playbarn both have a 148cm height limit, so older children will outgrow them. For trampolining, Gravity at Sol Central on Mare Fair is in the town centre.",
+      },
+      {
+        question: 'Do I need to book soft play in Northampton in advance?',
+        answer:
+          "Yes, for all three. Every visit to Riverside Hub must be pre-booked online, and weekends and school holidays sell out. Belle's Playbarn strongly advises booking, as sessions cannot take walk-ins once full. Beanz Barn runs three timed two-hour sessions a day, so book a session rather than just turning up.",
+      },
+      {
+        question: 'Is there soft play in Northampton town centre?',
+        answer:
+          "No dedicated soft play centre sits in the town centre itself. Riverside Hub is at Riverside Park on the eastern edge of town, Berzerk Active Play is at Moulton Park, and Beanz Barn and Belle's Playbarn are outside the town in Flore and Towcester. The town-centre option for bouncing is Gravity trampoline park at Sol Central on Mare Fair.",
+      },
+    ],
+  },
+
+  southend: {
+    // Prices, hours, ages, toddler/SEN/party details checked 3 December 2026.
+    // Own-site prices verified: Kids Kingdom (kidskingdom-southend.co.uk entry
+    // pricing), Funtopia (funtopiaindooramusementpark.co.uk), The Megacentre
+    // Rayleigh (megacentrerayleigh.co.uk soft play + parties pages), Adventure
+    // Island (adventureisland.co.uk, wristband £30, free park entry), Sealife
+    // Adventure (sealifeadventure.co.uk, entry from £16, annual pass £22).
+    // Monkey Puzzle Maldon prices are quoted from kidify citing the venue's own
+    // monkey-puzzle-entry-prices page, corroborated by countingtoten — see [VERIFY].
+    // Prices for 360 Play Basildon, Monkey Bizness Rochford, Monkey Bizzness
+    // Hockley (walk-in), Lets Go Bonkers and Oxygen Rayleigh come from
+    // third-party listings (SENlens / countingtoten / kidify), NOT from a direct
+    // read of each venue's own price page — see [VERIFY] before publishing.
+    // No published prices found for Little Play Village, The Daisy Patch,
+    // Stay & Play, Dreamy Play Days, The Toddler Town Company or Castle Cove /
+    // Waterside Farm, so none is quoted for them.
+    // Live page (checked 3 Dec 2026) states 17 venues; data/generated/venues.json
+    // has 20 rows with townSlug 'southend'. The fetched city page only rendered
+    // 13 venue cards, but every sampled venue page exists live (Adventure Island,
+    // Sealife Adventure, The Megacentre Rayleigh, Waterside Farm, Monkey Puzzle
+    // at Madison Heights), so the 3-row gap could not be pinned down — [VERIFY].
+    // Only 5 of the 20 rows are Southend-on-Sea proper (SS0/SS1/SS2): Kids Kingdom,
+    // The Daisy Patch, Funtopia, Adventure Island and Sealife Adventure. The rest
+    // are in Benfleet/Hadleigh, Canvey Island, Basildon/Laindon, Rayleigh,
+    // Rochford, Hockley, Burnham-on-Crouch/Southminster and Maldon, and are named
+    // as such below, not as Southend venues.
+    // Duplicate rows [VERIFY]: 'Monkey Puzzle' and 'Monkey Puzzle At Madison
+    // Heights Family Entertainment Centre' are the same Maldon venue; Castle Cove
+    // Soft Play sits inside Waterside Farm Leisure Centre (same Somnes Ave,
+    // Canvey Island address, under 0.1 miles apart). Dreamy Play Days' Bookwhen
+    // listing gives its address as Southminster, not Burnham-on-Crouch.
+    // Price conflicts flagged [VERIFY]: Monkey Bizness Rochford's own page shows
+    // toddler-morning prices of £10.95/£14.95 per child, which do not match the
+    // countingtoten tariff quoted below or the other Monkey Bizness centres'
+    // official 2026 prices; Oxygen Rayleigh's jump price is £13.50 (kidify, Base
+    // Jump branding) against £15.50 (countingtoten, Oxygen branding); Sealife
+    // Adventure's own site says entry from £16 and an annual pass at £22, while
+    // third-party listings show a £20 day ticket with free annual pass.
+    // Title kept: no title comparison done for Southend; keepGeneratedTitle true.
+    // Blog /blog/best-soft-play-in-southend exists and loads (not a 301), updated
+    // 24 Oct 2026, but still says 14 venues — stale against the live 17.
+    verifiedOn: '3 December 2026',
+    contentUpdated: '2026-12-03',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [{ slug: 'colchester', label: 'Colchester' }, { slug: 'dartford', label: 'Dartford' }],
+    sections: [
+      {
+        heading: 'Soft play in Southend: where it is',
+        paragraphs: [
+          "Southend-on-Sea itself has five soft play venues. At Garon Park on Eastern Avenue, [Kids Kingdom Southend](/soft-play/southend/kids-kingdom-southend) (SS2 4FA) is the town's big indoor play centre, for ages 0 to 12 under 5ft 2in, with its Jelly Mountain, a drop slide and laser tag, open daily 10am to 5:30pm. In Chalkwell, [The Daisy Patch](/soft-play/southend/the-daisy-patch) (757 London Road, SS0 9SU) is a small indoor playground just for ages 0 to 5, with a sensory room. On the seafront, [Funtopia Indoor Amusement Park](/soft-play/southend/funtopia-indoor-amusement-park) (Eastern Esplanade, SS1 1EE) is the indoor part of Adventure Island, with a six-storey soft play for ages 10 and under plus four rides and an arcade — and next to it are [Adventure Island](/soft-play/southend/adventure-island-southend-on-sea) itself and [Sealife Adventure](/soft-play/southend/sealife-adventure-southend-on-sea) (SS1 2ER), which are a fairground and an aquarium, not soft play centres.",
+          "The highest-rated venue on this page is [Little Play Village](/soft-play/southend/little-play-village) at 4.9 from 191 reviews — but it is in Hadleigh, Benfleet, not Southend. The best-rated Southend-proper venue is [The Daisy Patch](/soft-play/southend/the-daisy-patch) at 4.5 from 31 reviews, followed by [Adventure Island](/soft-play/southend/adventure-island-southend-on-sea) at 4.4 from 17,791 reviews and [Funtopia Indoor Amusement Park](/soft-play/southend/funtopia-indoor-amusement-park) at 4.4 from 69. The most-reviewed venues are [Adventure Island](/soft-play/southend/adventure-island-southend-on-sea) (17,791 reviews), [Sealife Adventure](/soft-play/southend/sealife-adventure-southend-on-sea) (4,448), [Oxygen Rayleigh](/soft-play/southend/oxygen-rayleigh) (1,134) and [Monkey Bizness Rochford](/soft-play/southend/monkey-bizness-rochford) (933).",
+          "The rest of this page covers the towns around Southend, and they are not Southend venues. Benfleet and Hadleigh have [Little Play Village](/soft-play/southend/little-play-village) (327-331 London Road, SS7 2BT) and [The toddler town company Stay and play](/soft-play/southend/the-toddler-town-company-stay-and-play) (Brunel Road, SS7 4PS). Canvey Island has [Castle Cove Soft Play](/soft-play/southend/castle-cove-soft-play) at Waterside Farm Leisure Centre on Somnes Avenue (SS8 9RA), [Fantasy Island](/soft-play/southend/fantasy-island) (1-3 Eastern Esplanade, SS8 7DN), a seafront funfair with a small soft play area, and [Waterside Farm Leisure Centre](/soft-play/southend/waterside-farm-leisure-centre-southend-on-sea) itself. Basildon has [360 Play Basildon](/soft-play/southend/360-play-basildon-family-entertainment-centre-and-party-venue) at Festival Leisure Park (SS14 3WB) and [Stay & Play](/soft-play/southend/stay-and-play) in Laindon (Durham Road, SS15 6PH). Rayleigh has [The Megacentre Rayleigh](/soft-play/southend/the-megacentre-rayleigh) and [Oxygen Rayleigh](/soft-play/southend/oxygen-rayleigh) (both Brook Road, SS6), Rochford has [Monkey Bizness Rochford](/soft-play/southend/monkey-bizness-rochford) (6 Purdeys Way, SS4 1ND), Hockley has [Monkey Bizzness Adventure Play](/soft-play/southend/monkey-bizzness-adventure-play) (14 Eldon Way, SS5 4AD), and Maldon has [Monkey Puzzle](/soft-play/southend/monkey-puzzle) at Madison Heights (43 Park Drive, CM9 5JQ) and [Lets Go Bonkers](/soft-play/southend/lets-go-bonkers) in Burnham-on-Crouch (Foundry Lane, CM0 8RW), while [Dreamy Play Days](/soft-play/southend/dreamy-play-days) (9a High Street, CM0 7AA) is listed in Southminster. For Colchester, see [soft play in Colchester](/soft-play/colchester), and for Dartford, [soft play in Dartford](/soft-play/dartford).",
+        ],
+      },
+      {
+        heading: 'Prices: what soft play costs in Southend',
+        paragraphs: [
+          "In Southend itself, [Kids Kingdom Southend](/soft-play/southend/kids-kingdom-southend) charges £3.50 off-peak and £4 at peak for under-1s (free with a paying sibling), £5.50/£6.50 for under-2s, £7.75/£9 for ages 2 to 4, £8.75/£10 for ages 5 to 12, and £1.50/£2 for adults and 13 to 17-year-olds, with peak meaning weekends and school or bank holidays; a family meal deal for two adults and two children is £45. [Funtopia Indoor Amusement Park](/soft-play/southend/funtopia-indoor-amusement-park) is simpler: a soft play day pass is £7 per person for ages 10 and under, unlimited for the whole day, and individual rides are £4 each, with one free accompanying adult for guests under 120cm. On the seafront, [Adventure Island](/soft-play/southend/adventure-island-southend-on-sea) is free to enter, with ride wristbands at £30, and [Sealife Adventure](/soft-play/southend/sealife-adventure-southend-on-sea) charges from £16 per ticket, with an annual pass at £22 and under-90cm children free with a paying adult.",
+          "Around Southend, [The Megacentre Rayleigh](/soft-play/southend/the-megacentre-rayleigh) charges £4/£5 for under-1s, £7/£8 for under-2s, £8/£9 for under-4s and £9/£10 for ages 4 to 11 (midweek term time / weekend and holidays), with adults £2.50, for pre-booked two-hour sessions. [Monkey Puzzle](/soft-play/southend/monkey-puzzle) at Madison Heights in Maldon charges £2 for ages 6 to 11 months, £6 for 1-year-olds, £8.50 for ages 2 to 4 and £9.95 for ages 5 and over, for two-hour sessions. [Monkey Bizzness Adventure Play](/soft-play/southend/monkey-bizzness-adventure-play) in Hockley lists walk-in prices of £4 for under-1s (free with a paying sibling), £7 for under-2s, £8 for ages 2 to 4 and £9 for ages 5 to 11, with adults £3. [Lets Go Bonkers](/soft-play/southend/lets-go-bonkers) in Burnham-on-Crouch lists £3.50 for under-2s, £5.95 for ages 2 to 4 and £7.25 for ages 5 and over.",
+          "[360 Play Basildon](/soft-play/southend/360-play-basildon-family-entertainment-centre-and-party-venue) is the dearest on this page: under-1s free, £13.95 off-peak and £14.95 at peak for ages 1 to 3, £15.95/£16.95 for ages 4 to 12, £9.95/£10.95 for ages 13 to 17 and £6.95/£7.95 for adults, with an after-school price from 3pm on term-time weekdays of £9.25 for ages 1 to 3 and £10.25 for ages 4 to 12 — though its own Basildon price table did not render when we checked, so confirm before you go. [Monkey Bizness Rochford](/soft-play/southend/monkey-bizness-rochford) lists under-9-months free, £3.95/£4.95 for ages 9 to 12 months, £7.50/£10.95 for ages 1 to 3 and £8.50/£11.95 for ages 4 and over, with adults £2.50 — but its own site shows different toddler-morning prices, so treat these as a guide only. [Oxygen Rayleigh](/soft-play/southend/oxygen-rayleigh) is a trampoline park: open jump for ages 5 and over is listed from £15.50, with soft-play-only sessions for under-5s at £5 an hour. We could not find published prices for [Little Play Village](/soft-play/southend/little-play-village), [The Daisy Patch](/soft-play/southend/the-daisy-patch), [Stay & Play](/soft-play/southend/stay-and-play), [Dreamy Play Days](/soft-play/southend/dreamy-play-days), [The toddler town company Stay and play](/soft-play/southend/the-toddler-town-company-stay-and-play) or [Castle Cove Soft Play](/soft-play/southend/castle-cove-soft-play), so check with them directly. Prices as published on the venues' own websites on 3 December 2026, except where noted.",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "Southend is well served for under-5s. [The Daisy Patch](/soft-play/southend/the-daisy-patch) in Chalkwell is designed entirely for ages 0 to 5, with unlimited play time, a sensory room and a nut-free policy, and you can bring your own food. [Little Play Village](/soft-play/southend/little-play-village) in Hadleigh is a Montessori-inspired role play village for children under six, with a realistic little street of shops and trades, a sensory play area for babies and a family café; visits are pre-booked. [Dreamy Play Days](/soft-play/southend/dreamy-play-days) in Southminster runs small role play sessions for ages 0 to 5, capped at about 12 children, with free hot drinks, and [The toddler town company Stay and play](/soft-play/southend/the-toddler-town-company-stay-and-play) in Benfleet is also aimed at toddlers.",
+          "[Funtopia Indoor Amusement Park](/soft-play/southend/funtopia-indoor-amusement-park) has a Play Pod for ages 4 and under alongside its six-storey Playstack for ages 10 and under. [Monkey Bizness Rochford](/soft-play/southend/monkey-bizness-rochford) runs toddler activity mornings on term-time weekdays, with a craft or food activity between 10am and 11am for children who enter before 10am, and has separate areas for different age groups plus a sensory room. [Monkey Bizzness Adventure Play](/soft-play/southend/monkey-bizzness-adventure-play) in Hockley has separate under-2s and under-4s areas, a role play zone and a mini football pitch. [The Megacentre Rayleigh](/soft-play/southend/the-megacentre-rayleigh) has an under-5s side to its soft play as well as an over-5s side, and [Oxygen Rayleigh](/soft-play/southend/oxygen-rayleigh) runs structured toddler sessions for walking toddlers to age 5. The live city page lists no venue on this page as having a dedicated toddler area, so these details come from the venues' own sites — ask each venue what is running on the day you visit.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "In Rayleigh, [The Megacentre Rayleigh](/soft-play/southend/the-megacentre-rayleigh) has the most detailed party menu on this page: Soft Play Mania at £15.95 per child (minimum 10 children) for 90 minutes of soft play with a host, a Soft Play Exclusive at £240, and a Party Exclusive at £355 Tuesday to Friday, £435 on Saturdays and £485 on Sundays. In Hockley, [Monkey Bizzness Adventure Play](/soft-play/southend/monkey-bizzness-adventure-play) has a Classic party from £12.95 per child, an Ultimate package from £15.95, a weekday pre-school party from £10.95, and VIP private hire of the whole centre for up to 80 children at £325 Monday to Thursday in term time and £375 on Fridays, weekends, bank holidays and in school holidays.",
+          "[Kids Kingdom Southend](/soft-play/southend/kids-kingdom-southend) offers four party packages with a hot meal included, party rooms for up to 25 children, and a £60 deposit — but publishes no per-child price, so ask for a quote. [The Daisy Patch](/soft-play/southend/the-daisy-patch) has a private party room for up to 18 children. [360 Play Basildon](/soft-play/southend/360-play-basildon-family-entertainment-centre-and-party-venue) and [Stay & Play](/soft-play/southend/stay-and-play) in Laindon both offer parties, [Dreamy Play Days](/soft-play/southend/dreamy-play-days) offers private play session hires, and [Little Play Village](/soft-play/southend/little-play-village) offers exclusive hire for parties — none of them publishes a per-child party price we could verify. [Monkey Bizness Rochford](/soft-play/southend/monkey-bizness-rochford) also offers parties. Package contents and prices change, so confirm with the venue before booking.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly soft play',
+        paragraphs: [
+          "[The Daisy Patch](/soft-play/southend/the-daisy-patch) is the one venue on this page marked SEN-friendly in our listings, and its own site describes a sensory haven — a calm space with sensory development tools for overwhelmed little ones — alongside its main play area for ages 0 to 5. [Monkey Bizzness Adventure Play](/soft-play/southend/monkey-bizzness-adventure-play) in Hockley runs SEN-only sessions on the first Wednesday of the month, 4pm to 6pm, with exclusive play for SEN children and their siblings at reduced capacity. [360 Play Basildon](/soft-play/southend/360-play-basildon-family-entertainment-centre-and-party-venue) offers a SEND session ticket — contact the venue directly for details.",
+          "[Oxygen Rayleigh](/soft-play/southend/oxygen-rayleigh) lists autism-friendly peaceful play sessions on Wednesdays and Sundays, 5pm to 7pm, at £8 for an hour. [Kids Kingdom Southend](/soft-play/southend/kids-kingdom-southend) is listed by the Essex SEND directory as hosting monthly SEN sessions for children of all abilities and ages. [The Megacentre Rayleigh](/soft-play/southend/the-megacentre-rayleigh) also has a sensory room alongside its soft play and laser tag. At Madison Heights in Maldon, the Sk8ters roller rink lists SEND and carer sessions at £6.95. Session times change, so ask each venue what is running and when.",
+        ],
+      },
+      {
+        heading: 'Trampoline parks and older children',
+        paragraphs: [
+          "The trampoline park on this page is [Oxygen Rayleigh](/soft-play/southend/oxygen-rayleigh) (26a Brook Road, Rayleigh SS6 7XL), with interconnected trampolines, a giant airbag, climbing walls, an interactive sports pitch and a mega inflatable; open jump sessions are for ages 5 and over, and climbing is not included in the standard ticket. For older children, [Adventure Island](/soft-play/southend/adventure-island-southend-on-sea) has rides including the Rage rollercoaster, with free park entry and wristbands at £30, and [Funtopia Indoor Amusement Park](/soft-play/southend/funtopia-indoor-amusement-park) has four indoor rides alongside its soft play. [Sealife Adventure](/soft-play/southend/sealife-adventure-southend-on-sea) is a zooquarium with sharks, otters, penguins, meerkats and monkeys, open daily 10am to 7pm.",
+          "On Canvey Island, [Fantasy Island](/soft-play/southend/fantasy-island) is a seaside funfair with rides, an arcade and crazy golf, plus a small soft play area for little ones — a fairground rather than a soft play centre. [The Megacentre Rayleigh](/soft-play/southend/the-megacentre-rayleigh) has Megazone laser tag alongside its soft play, and [Monkey Puzzle](/soft-play/southend/monkey-puzzle) at Madison Heights in Maldon sits in an entertainment complex with ten-pin bowling and the Sk8ters roller rink, so older children have plenty to do there. [Castle Cove Soft Play](/soft-play/southend/castle-cove-soft-play) is the soft play inside [Waterside Farm Leisure Centre](/soft-play/southend/waterside-farm-leisure-centre-southend-on-sea) on Canvey Island. For Colchester, see [soft play in Colchester](/soft-play/colchester).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Southend?',
+        answer:
+          "The cheapest child ticket we verified on a venue's own site is at [Kids Kingdom Southend](/soft-play/southend/kids-kingdom-southend): £3.50 off-peak for under-1s, with under-1s free when accompanied by a paying sibling. [Funtopia Indoor Amusement Park](/soft-play/southend/funtopia-indoor-amusement-park) is £7 per person for a whole-day soft play pass. Around Southend, [Monkey Puzzle](/soft-play/southend/monkey-puzzle) in Maldon lists £2 for babies aged 6 to 11 months, and [Lets Go Bonkers](/soft-play/southend/lets-go-bonkers) in Burnham-on-Crouch lists £3.50 for under-2s — though those two prices come from third-party listings, so confirm before you go. Prices as published on 3 December 2026.",
+      },
+      {
+        question: 'Which soft play in Southend is best for toddlers?',
+        answer:
+          "[The Daisy Patch](/soft-play/southend/the-daisy-patch) in Chalkwell is designed entirely for ages 0 to 5, with a sensory room and unlimited play time. [Little Play Village](/soft-play/southend/little-play-village) in Hadleigh is a role play village for under-6s with a sensory area for babies, and [Dreamy Play Days](/soft-play/southend/dreamy-play-days) in Southminster runs small 0 to 5 sessions capped at about 12 children. [Funtopia Indoor Amusement Park](/soft-play/southend/funtopia-indoor-amusement-park) has a Play Pod for ages 4 and under, and [Monkey Bizness Rochford](/soft-play/southend/monkey-bizness-rochford) runs toddler activity mornings on term-time weekdays.",
+      },
+      {
+        question: 'Where can I have a soft play party in Southend?',
+        answer:
+          "The best-priced verified party is at [The Megacentre Rayleigh](/soft-play/southend/the-megacentre-rayleigh): Soft Play Mania at £15.95 per child (minimum 10), with exclusive hire from £240. [Monkey Bizzness Adventure Play](/soft-play/southend/monkey-bizzness-adventure-play) in Hockley has parties from £12.95 per child (Classic) and £10.95 for a weekday pre-school party, with VIP private hire from £325. [Kids Kingdom Southend](/soft-play/southend/kids-kingdom-southend) offers four party packages with a hot meal included and a £60 deposit, but publishes no per-child price. [The Daisy Patch](/soft-play/southend/the-daisy-patch) has a private party room for up to 18 children, and [360 Play Basildon](/soft-play/southend/360-play-basildon-family-entertainment-centre-and-party-venue) and [Stay & Play](/soft-play/southend/stay-and-play) also offer parties.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Southend?',
+        answer:
+          "[The Daisy Patch](/soft-play/southend/the-daisy-patch) is the one venue on this page marked SEN-friendly in our listings, with a sensory room for ages 0 to 5. [Monkey Bizzness Adventure Play](/soft-play/southend/monkey-bizzness-adventure-play) in Hockley runs SEN-only sessions on the first Wednesday of the month, 4pm to 6pm. [Oxygen Rayleigh](/soft-play/southend/oxygen-rayleigh) lists autism-friendly peaceful play sessions on Wednesdays and Sundays, 5pm to 7pm, at £8 for an hour, and [Kids Kingdom Southend](/soft-play/southend/kids-kingdom-southend) is listed as hosting monthly SEN sessions. [360 Play Basildon](/soft-play/southend/360-play-basildon-family-entertainment-centre-and-party-venue) offers a SEND session ticket — contact the venue for details. Session times change, so ask each venue what is running and when.",
+      },
+      {
+        question: 'Is there a trampoline park in Southend?',
+        answer:
+          "The trampoline park on this page is [Oxygen Rayleigh](/soft-play/southend/oxygen-rayleigh) in Rayleigh, with interconnected trampolines, a giant airbag, climbing walls, an interactive sports pitch and a mega inflatable, plus a soft play area for under-5s. Open jump sessions are for ages 5 and over and are listed from £15.50. There is no trampoline park in Southend-on-Sea itself; for soft play in town, [Kids Kingdom Southend](/soft-play/southend/kids-kingdom-southend) and [Funtopia Indoor Amusement Park](/soft-play/southend/funtopia-indoor-amusement-park) are the main options.",
+      },
+      {
+        question: 'Which soft play in Southend opens latest?',
+        answer:
+          "Most Southend soft play closes between 5pm and 6:30pm. [Kids Kingdom Southend](/soft-play/southend/kids-kingdom-southend) is open daily 10am to 5:30pm, [Monkey Bizness Rochford](/soft-play/southend/monkey-bizness-rochford) is open daily 9:30am to 6pm, and [Funtopia Indoor Amusement Park](/soft-play/southend/funtopia-indoor-amusement-park) opens at 11am and closes between 5pm and 6pm on ordinary weekdays, staying open later in peak season. [The Megacentre Rayleigh](/soft-play/southend/the-megacentre-rayleigh) building is open until 9pm or 10pm on weekdays, but its soft play runs in pre-booked two-hour sessions, so check the session times before travelling.",
+      },
+      {
+        question: 'Is there soft play on Southend seafront?',
+        answer:
+          "Yes. [Funtopia Indoor Amusement Park](/soft-play/southend/funtopia-indoor-amusement-park) on Eastern Esplanade has a six-storey soft play for ages 10 and under, with a day pass at £7 per person, plus four rides and an arcade — it is open all year round. Next to it, [Adventure Island](/soft-play/southend/adventure-island-southend-on-sea) is free to enter, with ride wristbands at £30, and [Sealife Adventure](/soft-play/southend/sealife-adventure-southend-on-sea) is a zooquarium charging from £16 per ticket. Funtopia is next to the main entrance to Southend Pier, with two train stations in walking distance.",
+      },
+    ],
+  },
 }
 
 
