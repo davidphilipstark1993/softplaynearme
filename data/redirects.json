@@ -9083,5 +9083,20 @@
     "source": "/soft-play/york/york-soft-play-hire-york",
     "destination": "/soft-play/york",
     "permanent": true
+  },
+  {
+    "source": "/soft-play/london/area/south-east-london",
+    "destination": "/soft-play/london/area/south-london",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/london/area/south-west-london",
+    "destination": "/soft-play/london/area/south-london",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/london/area/north-west-london",
+    "destination": "/soft-play/london/area/north-london",
+    "permanent": true
   }
 ]
