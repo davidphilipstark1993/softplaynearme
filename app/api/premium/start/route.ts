@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { getPool } from '@/lib/pool'
-import { isStripeConfigured, createPremiumCheckoutSession } from '@/lib/stripe'
+import { isStripeConfigured, createPremiumCheckoutSession, getStripe } from '@/lib/stripe'
+import { TRIAL_DAYS, checkTrialEligibility, findVenue, postcodeFromText } from '@/lib/premiumTrial'
 import { sendAdminClaimNotification } from '@/lib/email'
 
 export async function POST(request: NextRequest) {
@@ -85,18 +86,32 @@ export async function POST(request: NextRequest) {
     )
     const claimId = result.rows[0].id as number
     const accessToken = result.rows[0].access_token as string
+    const billingInterval = interval === 'year' ? 'year' : 'month'
+
+    // First month free, monthly plan only, once per venue (lib/premiumTrial.ts).
+    const venue = await findVenue(client, citySlug?.trim(), venueSlug?.trim())
+    const trial =
+      billingInterval === 'month'
+        ? await checkTrialEligibility(client, getStripe(), {
+            email,
+            venueId: venue?.id ?? null,
+            venueName: venue?.name ?? venueName,
+            postcode: venue?.postcode || postcodeFromText(venueAddress),
+          })
+        : { eligible: false, reason: 'annual plan' }
 
     const session = await createPremiumCheckoutSession({
       email: email.trim().toLowerCase(),
       venueName: venueName.trim(),
       claimId,
       accessToken,
-      interval: interval === 'year' ? 'year' : 'month',
+      interval: billingInterval,
+      trialDays: trial.eligible ? TRIAL_DAYS : 0,
     })
 
     await client.query(
-      `UPDATE venue_claims SET stripe_checkout_session_id = $1 WHERE id = $2`,
-      [session.id, claimId]
+      `UPDATE venue_claims SET stripe_checkout_session_id = $1, trial_offered = $2, trial_refused_reason = $3 WHERE id = $4`,
+      [session.id, trial.eligible, trial.eligible ? null : trial.reason, claimId]
     )
 
     // Let the admin know someone's started Premium sign-up, in case they
@@ -117,7 +132,7 @@ export async function POST(request: NextRequest) {
       throw new Error('Stripe did not return a Checkout URL')
     }
 
-    return NextResponse.json({ authorisationUrl: session.url, token: accessToken })
+    return NextResponse.json({ authorisationUrl: session.url, token: accessToken, freeMonth: trial.eligible })
   } catch (err) {
     console.error('[premium/start] API error:', err)
     return NextResponse.json(

@@ -33,7 +33,7 @@ export default function TermsPage() {
         <h1 className="text-3xl font-bold mb-8">Terms of Use</h1>
 
         <div className="prose prose-slate max-w-none space-y-6 text-slate-600">
-          <p className="text-sm text-slate-500">Last updated: 29 November 2026</p>
+          <p className="text-sm text-slate-500">Last updated: 3 December 2026</p>
 
           <h2 className={H2}>About these terms</h2>
           <p>
@@ -78,6 +78,8 @@ export default function TermsPage() {
             <li><strong>What you get:</strong> the features listed on our <Link href="/pricing" className="text-purple-600 hover:underline">pricing page</Link> when you subscribe, including featured placement in your city and lead notifications by email. Featured placements are labelled as such on the site. Premium never changes a venue&apos;s ratings, reviews or the facilities we show, and we don&apos;t promise any number of visits, enquiries or bookings.</li>
             <li><strong>Price and payment:</strong> £24.99 a month or £249 a year, or the price shown on the pricing page when you subscribe. You pay by Direct Debit through Stripe, so you are covered by the Direct Debit Guarantee. We will give you at least 30 days&apos; notice by email before any price change applies to you.</li>
             <li><strong>Monthly plan:</strong> a rolling monthly contract with no minimum term. It renews each month until you cancel.</li>
+            <li><strong>First month free:</strong> new Premium subscriptions on the monthly plan start with a 30-day free month. You set up your Direct Debit at sign-up, but nothing is collected until the free month ends; then the monthly plan starts at the normal price. We email you 3 days before it ends. If you cancel during the free month, Premium stays on until the free month ends and you pay nothing.</li>
+            <li><strong>One free month per venue:</strong> each venue can have one free month, once. You won&apos;t be offered it if the venue, its premises, your email address or your bank account has already had a free month or a Premium subscription with us, including after cancelling and signing up again. If we find this only after sign-up, for example because the bank account was used for a free month for the same premises, the free month ends straight away and the monthly plan starts at the normal price. We tell you by email if that happens, and you can cancel at any time.</li>
             <li><strong>Annual plan:</strong> billed once a year in advance and renews each year until you cancel.</li>
             <li><strong>Cancelling:</strong> cancel any time from your owner dashboard, or by emailing {EMAIL}. Cancellation stops the next payment; Premium stays on until the end of the period you have already paid for. We don&apos;t refund part-used months or years, except where the law requires it or as set out below.</li>
             <li><strong>Failed payments:</strong> if a Direct Debit fails, Premium features are paused until the payment goes through. If it can&apos;t be collected, the subscription ends.</li>

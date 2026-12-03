@@ -249,10 +249,21 @@ export interface PremiumActivatedEmailOptions {
   venueName: string
   dashboardUrl: string
   billingInterval?: 'month' | 'year'
+  /** Set during a free month: when the trial ends and the first payment is due. */
+  trialEndsAt?: Date | null
+  /** The free month was refused after sign-up (lib/premiumTrial.ts fingerprint check). */
+  freeMonthRefused?: boolean
 }
+
+const longDate = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/London' })
 
 export async function sendPremiumActivatedEmail(opts: PremiumActivatedEmailOptions): Promise<void> {
   const priceLine = opts.billingInterval === 'year' ? '&pound;249/year' : '&pound;24.99/month'
+  const statusLine = opts.trialEndsAt
+    ? `Your first month is free. Nothing is taken until your free month ends on <strong>${longDate(opts.trialEndsAt)}</strong>; after that it&#x27;s ${priceLine} by Direct Debit. We&#x27;ll email you 3 days before. Cancel from your dashboard before then and you won&#x27;t pay anything.`
+    : opts.freeMonthRefused
+    ? `It&#x27;s ${priceLine} by Direct Debit. The first-month-free offer is one per venue, and the bank account you used has already had a free month for these premises, so normal billing has started from today. You can cancel any time from your dashboard.`
+    : `It&#x27;s ${priceLine} by Direct Debit.`
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
@@ -267,7 +278,8 @@ export async function sendPremiumActivatedEmail(opts: PremiumActivatedEmailOptio
 
   <div style="background:#fff;border-radius:12px;padding:24px;border:1px solid #e2e8f0;margin-bottom:16px">
     <p style="font-size:14px;color:#334155;margin:0 0 12px">Hi ${opts.ownerName},</p>
-    <p style="font-size:14px;color:#334155;margin:0 0 12px">Your Premium subscription for <strong>${opts.venueName}</strong> is now active — ${priceLine} by Direct Debit. Featured placement and lead notifications are live on your listing already.</p>
+    <p style="font-size:14px;color:#334155;margin:0 0 12px">Your Premium subscription for <strong>${opts.venueName}</strong> is now active. Featured placement and lead notifications are live on your listing already.</p>
+    <p style="font-size:14px;color:#334155;margin:0 0 12px">${statusLine}</p>
     <p style="font-size:14px;color:#334155;margin:0">You&#x27;re covered by the Direct Debit Guarantee, and you can cancel any time from your dashboard.</p>
   </div>
 
@@ -280,7 +292,41 @@ export async function sendPremiumActivatedEmail(opts: PremiumActivatedEmailOptio
 </body>
 </html>`
 
-  await sendEmail(opts.to, `Your ${opts.venueName} Premium subscription is active`, html)
+  await sendEmail(
+    opts.to,
+    opts.trialEndsAt ? `Your free month of Premium for ${opts.venueName} has started` : `Your ${opts.venueName} Premium subscription is active`,
+    html,
+  )
+}
+
+// ─── Free month ending (3 days before the first payment) ─────────────────────
+
+export async function sendTrialEndingEmail(opts: {
+  to: string
+  ownerName: string
+  venueName: string
+  trialEndsAt: Date
+  dashboardUrl: string
+}): Promise<void> {
+  const when = longDate(opts.trialEndsAt)
+  const html = `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="margin:0;padding:0;background:#f8fafc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1e293b">
+<div style="max-width:520px;margin:0 auto;padding:32px 16px">
+  <div style="background:#fff;border-radius:12px;padding:24px;border:1px solid #e2e8f0;margin-bottom:16px">
+    <p style="font-size:14px;color:#334155;margin:0 0 12px">Hi ${esc(opts.ownerName)},</p>
+    <p style="font-size:14px;color:#334155;margin:0 0 12px">Your free month of Premium for <strong>${esc(opts.venueName)}</strong> ends on <strong>${when}</strong>. After that, Premium is &pound;24.99 a month by Direct Debit. Stripe will tell you the exact date the first payment is taken.</p>
+    <p style="font-size:14px;color:#334155;margin:0">Want to keep Premium? You don&#x27;t need to do anything. Don&#x27;t want it? Cancel from your dashboard before ${when} and you won&#x27;t be charged.</p>
+  </div>
+  <a href="${opts.dashboardUrl}" style="display:block;background:#7c3aed;color:#fff;text-decoration:none;padding:14px 24px;border-radius:9px;font-weight:600;font-size:14px;text-align:center;margin-bottom:16px">
+    Open My Dashboard &#x2192;
+  </a>
+  <p style="font-size:11px;color:#cbd5e1;text-align:center;margin:0">Soft Play Near Me &#xB7; Premium free month reminder</p>
+</div>
+</body>
+</html>`
+  await sendEmail(opts.to, `Your free month of Premium for ${opts.venueName} ends on ${when}`, html)
 }
 
 // ─── Lead notification (Premium/Bespoke venues only) ──────────────────────────

@@ -58,7 +58,8 @@ export async function PATCH(req: NextRequest) {
     if (status === 'verified') {
       const claimResult = await client.query(
         `SELECT venue_name, venue_address, venue_phone, venue_website, city_slug, venue_slug,
-                plan_interest, stripe_customer_id, stripe_subscription_id, status
+                plan_interest, stripe_customer_id, stripe_subscription_id, status,
+                subscription_status, trial_ends_at
          FROM venue_claims WHERE id = $1 LIMIT 1`,
         [id]
       )
@@ -77,6 +78,8 @@ export async function PATCH(req: NextRequest) {
       // abandoned the Stripe page mid-flow gets approved as a normal free
       // listing instead.
       const isPaidPremium = claim.plan_interest === 'premium' && !!claim.stripe_subscription_id
+      // 'trialing' during a free month (lib/premiumTrial.ts), otherwise 'active'.
+      const paidStatus: string = claim.subscription_status === 'trialing' ? 'trialing' : 'active'
 
       // Creates a `venues` row for this claim and points the claim's
       // city_slug/venue_slug at it. Used both for genuinely-new listings
@@ -99,9 +102,10 @@ export async function PATCH(req: NextRequest) {
         await client!.query(
           `INSERT INTO venues
              (name, slug, city_slug, address, phone, website, owner_submitted, claimed_by_owner, needs_review,
-              plan, plan_status, plan_started_at, stripe_customer_id, stripe_subscription_id)
+              plan, plan_status, plan_started_at, stripe_customer_id, stripe_subscription_id,
+              trial_ends_at, plan_renews_at)
            VALUES ($1,$2,$3,$4,$5,$6, true, true, true,
-                   $7, $8, $9, $10, $11)`,
+                   $7, $8, $9, $10, $11, $12, $12)`,
           [
             claim.venue_name,
             slug,
@@ -110,10 +114,11 @@ export async function PATCH(req: NextRequest) {
             claim.venue_phone || null,
             claim.venue_website || null,
             isPaidPremium ? 'premium' : 'free',
-            isPaidPremium ? 'active' : 'inactive',
+            isPaidPremium ? paidStatus : 'inactive',
             isPaidPremium ? new Date() : null,
             isPaidPremium ? claim.stripe_customer_id : null,
             isPaidPremium ? claim.stripe_subscription_id : null,
+            isPaidPremium ? claim.trial_ends_at ?? null : null,
           ]
         )
 
@@ -128,13 +133,14 @@ export async function PATCH(req: NextRequest) {
         // carrying over the Premium plan if the Direct Debit mandate already came through.
         const updateResult = await client.query(
           isPaidPremium
-            ? `UPDATE venues SET claimed_by_owner = true, plan = 'premium', plan_status = 'active',
+            ? `UPDATE venues SET claimed_by_owner = true, plan = 'premium', plan_status = $5,
                  plan_started_at = COALESCE(plan_started_at, CURRENT_TIMESTAMP),
+                 trial_ends_at = $6, plan_renews_at = COALESCE($6, plan_renews_at),
                  stripe_customer_id = $3, stripe_subscription_id = $4
                WHERE city_slug = $1 AND slug = $2`
             : `UPDATE venues SET claimed_by_owner = true WHERE city_slug = $1 AND slug = $2`,
           isPaidPremium
-            ? [claim.city_slug, claim.venue_slug, claim.stripe_customer_id, claim.stripe_subscription_id]
+            ? [claim.city_slug, claim.venue_slug, claim.stripe_customer_id, claim.stripe_subscription_id, paidStatus, claim.trial_ends_at ?? null]
             : [claim.city_slug, claim.venue_slug]
         )
         if (updateResult.rowCount === 0) {
@@ -156,6 +162,14 @@ export async function PATCH(req: NextRequest) {
         }
         await createVenueForClaim(citySlug)
       }
+      // A free month taken before the listing existed: tie the trial record to the venue
+      // now, so the once-per-venue check sees it.
+      await client.query(
+        `UPDATE premium_trials t SET venue_id = v.id
+           FROM venue_claims c JOIN venues v ON v.city_slug = c.city_slug AND v.slug = c.venue_slug
+          WHERE c.id = $1 AND t.claim_id = c.id AND t.venue_id IS NULL`,
+        [id]
+      ).catch((e) => console.warn('[admin/claims] trial link skipped:', (e as Error).message))
     }
 
     await client.query(

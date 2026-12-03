@@ -36,6 +36,8 @@ export async function createPremiumCheckoutSession(opts: {
   claimId: number
   accessToken: string
   interval?: BillingInterval
+  /** Free days before the first payment. Monthly plan only; ignored for annual. */
+  trialDays?: number
 }): Promise<Stripe.Checkout.Session> {
   const stripe = getStripe()
   const configId = process.env.STRIPE_BACS_PAYMENT_METHOD_CONFIG_ID
@@ -45,6 +47,7 @@ export async function createPremiumCheckoutSession(opts: {
   const interval: BillingInterval = opts.interval === 'year' ? 'year' : 'month'
   const unitAmount = interval === 'year' ? PREMIUM_ANNUAL_PENCE : PREMIUM_MONTHLY_PENCE
   const planLabel = interval === 'year' ? 'Premium (annual)' : 'Premium'
+  const trialDays = interval === 'month' && opts.trialDays && opts.trialDays > 0 ? opts.trialDays : 0
 
   return stripe.checkout.sessions.create({
     mode: 'subscription',
@@ -80,13 +83,56 @@ export async function createPremiumCheckoutSession(opts: {
       claim_id: String(opts.claimId),
       venue_name: opts.venueName.slice(0, 200),
       billing_interval: interval,
+      trial_days: String(trialDays),
     },
-    success_url: `${BASE_URL}/premium/success?token=${opts.accessToken}&interval=${interval}&session_id={CHECKOUT_SESSION_ID}`,
+    // First month free (lib/premiumTrial.ts decides who gets it). Checkout still takes the
+    // Direct Debit mandate up front; nothing is collected until the trial ends. If the
+    // mandate is somehow missing when the trial ends, the subscription cancels instead of
+    // sitting unpaid.
+    ...(trialDays
+      ? {
+          subscription_data: {
+            trial_period_days: trialDays,
+            trial_settings: { end_behavior: { missing_payment_method: 'cancel' as const } },
+            metadata: { claim_id: String(opts.claimId), trial_days: String(trialDays) },
+          },
+        }
+      : {}),
+    success_url: `${BASE_URL}/premium/success?token=${opts.accessToken}&interval=${interval}${trialDays ? '&trial=1' : ''}&session_id={CHECKOUT_SESSION_ID}`,
     cancel_url: `${BASE_URL}/premium?cancelled=1`,
     // Dashboard label for tracking this checkout flow, per Stripe's current
     // API guidance — needs a random suffix to stay unique.
     integration_identifier: `softplaynearme_premium_${randomLetters(8)}`,
   })
+}
+
+export interface SubscriptionDetails {
+  id: string
+  status: string
+  trialEnd: Date | null
+  currentPeriodEnd: Date | null
+  /** Bacs bank-account fingerprint (same account = same fingerprint), when Stripe has one. */
+  paymentFingerprint: string | null
+}
+
+/** The subscription's status, trial end and the fingerprint of the bank account behind it. */
+export async function getSubscriptionDetails(subscriptionId: string): Promise<SubscriptionDetails> {
+  const sub = await getStripe().subscriptions.retrieve(subscriptionId, { expand: ['default_payment_method'] })
+  const pm = sub.default_payment_method && typeof sub.default_payment_method === 'object' ? sub.default_payment_method : null
+  const periodEnd = sub.items?.data?.[0]?.current_period_end
+  return {
+    id: sub.id,
+    status: sub.status,
+    trialEnd: sub.trial_end ? new Date(sub.trial_end * 1000) : null,
+    currentPeriodEnd: periodEnd ? new Date(periodEnd * 1000) : null,
+    paymentFingerprint: pm?.bacs_debit?.fingerprint ?? pm?.card?.fingerprint ?? null,
+  }
+}
+
+/** Ends a free trial now, so normal billing starts (used when the bank account already had one). */
+export async function endTrialNow(subscriptionId: string): Promise<SubscriptionDetails> {
+  await getStripe().subscriptions.update(subscriptionId, { trial_end: 'now', proration_behavior: 'none' })
+  return getSubscriptionDetails(subscriptionId)
 }
 
 /**

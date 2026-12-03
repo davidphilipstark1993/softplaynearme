@@ -64,8 +64,8 @@ export default async function PremiumPage({ searchParams }: PremiumPageProps) {
             Get Featured &amp; Get Leads
           </h1>
           <p className="text-purple-100 text-lg max-w-lg mx-auto">
-            £24.99/month by Direct Debit — a rolling month-to-month contract, cancel any time.
-            Set-up takes about 2 minutes.
+            First month free, then £24.99/month by Direct Debit. A rolling month-to-month
+            contract: cancel any time. Set-up takes about 2 minutes.
           </p>
         </div>
       </div>

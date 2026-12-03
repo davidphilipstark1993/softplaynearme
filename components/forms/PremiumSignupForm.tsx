@@ -90,7 +90,7 @@ export function PremiumSignupForm({
               interval === 'month' ? 'bg-purple-600 text-white' : 'text-slate-600'
             )}
           >
-            Monthly — £24.99/mo
+            Monthly — first month free
           </button>
           <button
             type="button"
@@ -168,7 +168,7 @@ export function PremiumSignupForm({
       <p className="text-center text-xs text-slate-500">
         {interval === 'year'
           ? '£249/year, billed annually — cancel any time.'
-          : '£24.99/month, rolling month-to-month — no fixed term, cancel any time.'}{' '}
+          : 'First month free, then £24.99/month, rolling month-to-month — cancel any time, and if you cancel during the free month you pay nothing. One free month per venue; Stripe shows on the next page whether yours applies.'}{' '}
         You&apos;ll set up your Direct Debit securely on Stripe — we never see or store your bank details.
       </p>
     </form>

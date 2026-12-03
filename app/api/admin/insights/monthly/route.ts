@@ -34,7 +34,7 @@ export async function POST(req: NextRequest) {
       JOIN venue_claims c ON c.city_slug = v.city_slug AND c.venue_slug = v.slug
       WHERE v.claimed_by_owner = true
         AND v.plan IN ('premium', 'bespoke')
-        AND v.plan_status = 'active'
+        AND v.plan_status IN ('active', 'trialing')
         AND c.email IS NOT NULL
       ORDER BY v.id, c.created_at DESC
     `)
