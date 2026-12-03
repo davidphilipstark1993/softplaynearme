@@ -1304,10 +1304,6 @@
     "reason": "phase18-01 (27 Nov 2026, AdSense clean-up): venue_type park-playground"
   },
   {
-    "path": "/soft-play/huddersfield/the-magical-forest-playgym",
-    "reason": "fix-forward 3 Dec 2026: The Magical Forest playgym retired (closed or not a soft play centre)"
-  },
-  {
     "path": "/soft-play/leicester/beanies-soft-play-leicester",
     "reason": "fix-forward 3 Dec 2026: Beanies Soft Play retired (closed or not a soft play centre)"
   },
@@ -1342,10 +1338,6 @@
   {
     "path": "/soft-play/barnsley/be-our-guest-yorkshire",
     "reason": "fix-forward 3 Dec 2026: Be Our Guest Yorkshire retired (closed or not a soft play centre)"
-  },
-  {
-    "path": "/soft-play/leicester/what-a-goal-leicester",
-    "reason": "fix-forward 3 Dec 2026: What A Goal retired (closed or not a soft play centre)"
   },
   {
     "path": "/soft-play/leicester/ninja-warrior-uk-adventure",

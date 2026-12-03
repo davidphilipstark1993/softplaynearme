@@ -109,6 +109,9 @@ const MERGED_AFTER_MOVE = new Map([
   [1894, '/soft-play/mossley/tumbles-play-place-2'],
   // phase18-01 (27 Nov 2026): the sports complex is the building the Romsey Rapids soft play is in.
   [1799, '/soft-play/romsey/romsey-rapids-soft-play'],
+  // fix-forward (3 Dec 2026): moved Halifax -> Huddersfield, then superseded by Happy Adventures
+  // at the same address — both URLs 301 straight to the surviving listing.
+  [521, '/soft-play/huddersfield/happy-adventures-play-village'],
 ])
 // Refiled again after phase 13 onto a smaller town hub (19 Nov 2026 Hampshire batch: Romsey/Winchester
 // split off Southampton). Their phase-13 URLs now 301 on to the town hub.
