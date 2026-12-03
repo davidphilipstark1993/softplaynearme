@@ -35,7 +35,7 @@ import { getCardQuote, formatLastVerified } from '@/lib/venueCardText'
 import { isVerified } from '@/lib/plans'
 import { FeaturedImpression } from '@/components/venue/FeaturedImpression'
 import { LONDON_AREAS, getLondonAreaSlug } from '@/lib/londonAreas'
-import { getLondonAreaHubs, londonAreaPath } from '@/lib/londonAreaHubs'
+import { getLondonAreaHubs, getLondonAreaGroups, londonAreaPath } from '@/lib/londonAreaHubs'
 import { getCityVenueCount } from '@/lib/venueCounts'
 import { computeCityStats, rankTopRated, smoothedRating, MIN_REVIEWS_FOR_TOP_RATED, RATING_PRIOR_MEAN } from '@/lib/cityStats'
 import { buildCityIntro, buildCityFaqs } from '@/lib/cityContent'
@@ -294,7 +294,7 @@ async function getVenues(citySlug: string, opts: VenueFilters = {}): Promise<Ven
   // applied as a post-fetch filter uniformly across both the live-DB and
   // static-fallback paths below rather than in SQL.
   const applyAreaFilter = (list: Venue[]): Venue[] =>
-    citySlug === 'london' && area
+    citySlug === 'london' && area && LONDON_AREAS.some((a) => a.slug === area)
       ? list.filter((v) => getLondonAreaSlug(v.postcode) === area)
       : list
   try {
@@ -626,17 +626,14 @@ export default async function CityPage({ params, searchParams }: PageProps) {
     return `/soft-play/${city}${qs ? `?${qs}` : ''}`
   }
 
-  // Popular-areas counts for London — a second, unfiltered fetch so the area
-  // pills always show true totals regardless of whatever filters are active.
+  // Popular-areas counts for London — from the same groups the area pages use
+  // (lib/londonAreaHubs.ts), so the pills match the area pages exactly: nearby-
+  // town venues (Bushey, Epsom) are left out of both.
   const londonAreaCounts: Record<string, number> = {}
   // Areas big enough for their own page (/soft-play/london/area/{area}); the rest stay as filters.
   const londonAreaPages = city === 'london' ? new Set((await getLondonAreaHubs()).map((a) => a.slug)) : new Set<string>()
   if (city === 'london') {
-    const allLondonVenues = await getVenues('london', {})
-    for (const v of allLondonVenues) {
-      const slug = getLondonAreaSlug(v.postcode)
-      if (slug) londonAreaCounts[slug] = (londonAreaCounts[slug] || 0) + 1
-    }
+    for (const [slug, venues] of await getLondonAreaGroups()) londonAreaCounts[slug] = venues.length
   }
 
   // Use content generator for rich intros and FAQs

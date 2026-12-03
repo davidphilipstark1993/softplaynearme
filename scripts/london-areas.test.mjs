@@ -1,4 +1,4 @@
-// London area sub-hubs (lib/londonAreaHubs.ts): only areas with 5+ venues get a page, and the
+// London area sub-hubs (lib/londonAreaHubs.ts): only areas with 4+ venues get a page, and the
 // /soft-play/london/area/{area} URLs can't collide with a venue.
 import test from 'node:test'
 import assert from 'node:assert/strict'
@@ -14,7 +14,7 @@ test('no London venue uses the reserved slug "area"', () => {
   assert.ok(!venues.some((v) => v.townSlug === 'london' && v.slug === 'area'))
 })
 
-test('area pages: only areas with 5+ main-list venues, nearby-town venues excluded', { skip }, async () => {
+test('area pages: only areas with 4+ main-list venues, nearby-town venues excluded', { skip }, async () => {
   const { MIN_AREA_VENUES } = await import('../lib/londonAreaContent.ts')
   const { getLondonAreaSlug } = await import('../lib/londonAreas.ts')
   const loc = JSON.parse(fs.readFileSync(new URL('../data/postcode-localities.json', import.meta.url), 'utf8'))
@@ -24,8 +24,11 @@ test('area pages: only areas with 5+ main-list venues, nearby-town venues exclud
   const counts = {}
   for (const v of main) { const a = getLondonAreaSlug(v.postcode); if (a) counts[a] = (counts[a] ?? 0) + 1 }
   const pages = Object.entries(counts).filter(([, n]) => n >= MIN_AREA_VENUES).map(([a]) => a)
-  assert.ok(pages.length >= 3, `only ${pages.length} areas qualify`)
-  assert.ok(!pages.includes('central-london'), 'central London has too few venues for a page')
+  assert.deepEqual(pages.sort(), ['east-london', 'north-london', 'south-london', 'west-london'], 'four area pages, no central / north-west / south-east / south-west')
+  assert.equal(counts['west-london'], 4, 'West London has exactly 4 venues — the MIN_AREA_VENUES floor')
+  assert.equal(counts['north-london'], 17)
+  assert.equal(counts['east-london'], 14)
+  assert.equal(counts['south-london'], 23)
 })
 
 test('area FAQ and summary come from the area venues and stay within limits', { skip }, async () => {

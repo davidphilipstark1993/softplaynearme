@@ -619,7 +619,7 @@ const GUIDES: Record<string, HubGuide> = {
 
   london: {
     // From our listings (Google Places addresses, types and status, checked 17 November 2026).
-    // London is split into area pages (lib/londonAreaHubs.ts) where an area has 5+ venues.
+    // London is split into area pages (lib/londonAreaHubs.ts) where an area has 4+ venues.
     kind: 'listings',
     contentUpdated: '2026-11-17',
     keepGenericFaqs: [/^How many soft play/, /best rated/],
@@ -631,7 +631,7 @@ const GUIDES: Record<string, HubGuide> = {
       {
         heading: 'Soft play in London, by area',
         paragraphs: [
-          "London is too big to browse as one list, so the areas with enough venues have their own pages: [soft play in North London](/soft-play/london/area/north-london), [East London](/soft-play/london/area/east-london), [South East London](/soft-play/london/area/south-east-london), [South West London](/soft-play/london/area/south-west-london) and [North West London](/soft-play/london/area/north-west-london). West London venues ([Snakes & Ladders](/soft-play/london/snakes-ladders-london) in Brentford, [Two Plus Cafe](/soft-play/london/two-plus-cafe), [Bella Boos](/soft-play/london/bella-boos) in Hammersmith and [Sammy's Soft Play](/soft-play/london/sammy-s-soft-play)) are in the main list below.",
+          "London is too big to browse as one list, so each part of the city has its own page: [soft play in North London](/soft-play/london/area/north-london), [East London](/soft-play/london/area/east-london), [South London](/soft-play/london/area/south-london) and [West London](/soft-play/london/area/west-london).",
         ],
       },
       {
@@ -657,17 +657,22 @@ const GUIDES: Record<string, HubGuide> = {
       {
         question: 'Where is soft play in north London?',
         answer:
-          "Clowntown in North Finchley, Ladybird and Ballooon in Barnet, Red Stairs in High Barnet, Funlord at Edmonton Green and Kids n'Joy in Crouch End are among the venues on our North London page, and Sobell Leisure Centre is in Islington. Topsy Turvy World in Hendon is on our North West London page.",
+          "Clowntown in North Finchley, Ladybird and Ballooon in Barnet, Red Stairs in High Barnet, Funlord at Edmonton Green, Kids n'Joy in Crouch End and Topsy Turvy World in Hendon are among the venues on our [North London page](/soft-play/london/area/north-london), and Sobell Leisure Centre is in Islington.",
       },
       {
         question: 'Where is soft play in east London?',
         answer:
-          "Kidspace in Romford, Owls Play Centre in Ilford, Kinder Island in Bow, Rainforest Soft Play in Hackney, Safari Soft Play in Chingford, Dreami Play Café in Bethnal Green and It Takes a Village in Walthamstow are among the venues on our East London page.",
+          "Kidspace in Romford, Owls Play Centre in Ilford, Kinder Island in Bow, Rainforest Soft Play in Hackney, Safari Soft Play in Chingford, Dreami Play Café in Bethnal Green and It Takes a Village in Walthamstow are among the venues on our [East London page](/soft-play/london/area/east-london).",
       },
       {
         question: 'Where is soft play in south London?',
         answer:
-          "South East London has Kubz Klub in Eltham, Globetrotters in Bexleyheath, Crazy Club in Sidcup, Macaroni Penguin in Kidbrooke, Littleville in Orpington and Discovery Planet in Surrey Quays. South West London has Bertie and Boo in Balham, Gambado Chelsea in Fulham, Millie & Maisie in Clapham and Kiddistop in Sutton.",
+          "Kubz Klub in Eltham, Globetrotters in Bexleyheath, Crazy Club in Sidcup, Macaroni Penguin in Kidbrooke, Littleville in Orpington and Discovery Planet in Surrey Quays are in the south-east, and Bertie and Boo in Balham, Gambado Chelsea in Fulham, Millie & Maisie in Clapham and Kiddistop in Sutton are in the south-west — all of them are on our [South London page](/soft-play/london/area/south-london).",
+      },
+      {
+        question: 'Where is soft play in west London?',
+        answer:
+          "Snakes & Ladders in Brentford, Two Plus Cafe, Bella Boos in Hammersmith and Sammy's Soft Play are among the venues on our [West London page](/soft-play/london/area/west-london).",
       },
       {
         question: 'Are there play cafés for toddlers in London?',

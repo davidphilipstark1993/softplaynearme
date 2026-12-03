@@ -57,7 +57,7 @@ test('data guide: London gets a by-area section using lib/londonAreas.ts prefixe
   const g = buildDataGuide('london', 'London', venues)
   const areas = g.sections.find((s) => s.heading === 'Soft play in London by area').paragraphs.join('\n')
   assert.match(areas, /^East London \(E\): 2 centres, including/m)
-  assert.match(areas, /^South East London \(SE\): 1 centre, including/m)
+  assert.match(areas, /^South London \(SE, SW\): 2 centres, including/m)
   assert.match(areas, /^North London \(N\): 1 centre/m)
 })
 
@@ -124,7 +124,7 @@ test('guide hubs: every link in a guide goes to a live venue, hub or blog post (
   const redirects = new Set(read('data/redirects.json').map((r) => r.source))
   const { blogPosts } = await import('../lib/blogPosts.ts')
   const posts = new Set(blogPosts.map((p) => `/blog/${p.slug}`))
-  // London area pages (lib/londonAreaHubs.ts) that exist: 5+ main-list venues in the area
+  // London area pages (lib/londonAreaHubs.ts) that exist: 4+ main-list venues in the area
   const { getLondonAreaSlug, LONDON_AREAS } = await import('../lib/londonAreas.ts')
   const { MIN_AREA_VENUES, londonAreaPath } = await import('../lib/londonAreaContent.ts')
   const loc = read('data/postcode-localities.json')

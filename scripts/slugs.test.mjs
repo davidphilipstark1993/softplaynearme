@@ -42,6 +42,8 @@ const live = new Set([
   ...readJson('data/cities.json').flatMap((c) => FILTERS.map((f) => `/soft-play/${c.slug}/${f}`)),
   ...blogSlugs,
   '/soft-play', // the all-towns index: where retired guides for towns with no hub go
+  // London area sub-hubs (lib/londonAreas.ts): all four have 4+ venues, so all four are live pages.
+  ...['north-london', 'east-london', 'south-london', 'west-london'].map((a) => `/soft-play/london/area/${a}`),
 ])
 const bySource = new Map(redirects.map((r) => [r.source, r.destination]))
 
