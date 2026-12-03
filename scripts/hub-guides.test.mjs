@@ -66,7 +66,7 @@ test('data guide: only the listed hubs, and not for tiny hubs', { skip }, async 
   for (const slug of ['london', 'birmingham', 'manchester', 'edinburgh', 'liverpool', 'bristol', 'leeds', 'swansea', 'glasgow', 'sheffield', 'stoke', 'sunderland', 'southend', 'barnsley', 'huddersfield', 'lincoln', 'bradford', 'halifax', 'cardiff', 'york', 'bolton', 'doncaster']) assert.ok(hasDataGuide(slug), slug)
   for (const slug of ['norwich', 'newcastle', 'portsmouth', 'leicester', 'beverley', 'crewe', 'nottingham', 'blackpool', 'worthing', 'brighton', 'hull']) assert.equal(hasDataGuide(slug), false, slug)
   assert.equal(buildDataGuide('hull', 'Hull', BHAM.slice(0, 3)), undefined)
-  assert.equal(getHubGuide('southend'), undefined, 'a hub without a written guide has none')
+  assert.equal(getHubGuide('doncaster'), undefined, 'a hub without a written guide has none')
 })
 
 // ── Brighton & Worthing (hand-written guide hubs) ──────────────────────────────────────
@@ -136,7 +136,7 @@ test('guide hubs: every link in a guide goes to a live venue, hub or blog post (
   for (const a of LONDON_AREAS) if ((counts[a.slug] ?? 0) >= MIN_AREA_VENUES) hubs.add(londonAreaPath(a.slug))
   // Portsmouth is not listed: its guide links Cubano Beach Club Waterlooville, which is live on
   // the site (Neon) but missing from data/generated/venues.json until the next data:rebuild.
-  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton']) {
+  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend']) {
     const g = getHubGuide(city)
     const text = [...g.sections.flatMap((s) => s.paragraphs), ...g.faqs.map((f) => f.answer)].join(' ')
     for (const [, href] of text.matchAll(/\]\((\/[^)]+)\)/g)) {
