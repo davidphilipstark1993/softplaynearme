@@ -682,11 +682,15 @@ const GUIDES: Record<string, HubGuide> = {
     ],
   },
   newcastle: {
-    // From our listings (Google Places names, types and postcodes; council areas and wards
-    // from postcodes.io), checked 25 November 2026. No prices or session times are held for
-    // these venues, so none are quoted. Title kept: Newcastle is outside the 12 Nov override group.
+    // Prices below are from each venue's own website, checked 2 December 2026.
+    // Fun Shack, Round The Twist, Captain Ted's, Story Book Wacky Warehouse,
+    // Acorn and Oak, Babyccinos, The Sensory Play Den, Inflata Nation,
+    // InflateSpace, Jump 360, Jump Giants, Airbox and Newcastle Trampoline
+    // Park (Better) all publish prices. No published prices were found for
+    // CJ's Funhouse, Moobears or the smaller play cafes, so kind stays
+    // 'listings' until those are verified.
     kind: 'listings',
-    contentUpdated: '2026-11-25',
+    contentUpdated: '2026-12-02',
     keepGeneratedTitle: true,
     keepGenericFaqs: [/^How many soft play/, /best rated/],
     nearbyHubs: [
@@ -703,15 +707,24 @@ const GUIDES: Record<string, HubGuide> = {
         ],
       },
       {
+        heading: 'What soft play costs in Newcastle',
+        paragraphs: [
+          "The big frames are the priciest. [Fun Shack](/soft-play/newcastle/fun-shack-newcastle) charges £8 for ages 1-2, £10 for ages 3-4 and £12 for ages 5-14 on term-time weekdays, rising to £9.50, £12.50 and £15 at weekends and in school holidays; adults pay £2 and under-1s are free with an older sibling or £4 without one. Admission buys 90 minutes. [Round The Twist](/soft-play/newcastle/round-the-twist-newcastle) charges £11 off-peak and £13 at peak times for ages 1-4 and 13-15, and £13 off-peak and £15 at peak for ages 5-12; under-1s are £6 (free with a paying sibling), adults and over-16s pay £2.50, and visits are limited to 2.5 hours.",
+          "The cheaper end is good value. [Story Book Wacky Warehouse](/soft-play/newcastle/story-book-wacky-warehouse-newcastle) is £6 per child for general admission, with adults and under-1s free, and a term-time Tots Club at £4.50. [Captain Ted's](/soft-play/newcastle/captain-ted-s-newcastle) in Gosforth is £6.95 on term-time weekdays and £8.95 at weekends and in school holidays, with under-1s at £3.95, for children aged 0-10 in sessions of up to two hours. [Acorn and Oak](/soft-play/newcastle/acorn-and-oak-soft-play-newcastle) in Whitley Bay is £7.75 for children 12 months and over and £4.75 for under-12-months, with adults free and sessions lasting 1 hour 45 minutes, for ages 0-8. Its party packages are £13 per child for a shared party (minimum 8 children) or £330 for exclusive use.",
+          "For babies and toddlers, [Babyccinos](/soft-play/newcastle/babyccinos-wallsend) in Wallsend is £4.50 per child aged 3 months to 5 years for a 90-minute session, with under-3-months and grown-ups free; it runs three sessions a day (9:30am, 11:30am and 1:30pm), Monday to Friday only. [The Sensory Play Den](/soft-play/newcastle/the-sensory-play-den-newcastle) in Hebburn charges £4.50 for a 90-minute sensory room session and £7.50 for role play, with a SEN-only session at £9. Prices change with the school calendar, so check the venue's own site before you go.",
+        ],
+      },
+      {
         heading: 'Babies, toddlers and sensory play',
         paragraphs: [
-          "Babyccinos in Wallsend is listed with both a toddler area and a baby area. The Sensory Play Den in Hebburn is a sensory venue and is listed with a baby area and SEN sessions. For a smaller, quieter visit than the big frames, Lemon Tree Softplay Cafe, brood Play Cafe and Kiddies Play Cafe are play cafés. Age limits differ from venue to venue, so check before you go if you have a baby and an older child with you.",
+          "Babyccinos in Wallsend is listed with both a toddler area and a baby area, and its own site prices a 90-minute session at £4.50 per child aged 3 months to 5 years, with under-3-months free. The Sensory Play Den in Hebburn is a sensory venue for children under 8, listed with a baby area and SEN sessions: its SEN-only session is £9 for 90 minutes of access to both the sensory and role-play areas, with numbers limited and music kept quiet. [Acorn and Oak](/soft-play/newcastle/acorn-and-oak-soft-play-newcastle) also has a bookable sensory room for children up to age 2 at £15 per hour. For a smaller, quieter visit than the big frames, Lemon Tree Softplay Cafe, brood Play Cafe and Kiddies Play Cafe are play cafés. Age limits differ from venue to venue, so check before you go if you have a baby and an older child with you.",
         ],
       },
       {
         heading: 'Trampolines and inflatables for older children',
         paragraphs: [
           "Once a soft play frame stops being a challenge, the trampoline parks we list are [Jump 360](/soft-play/newcastle/jump-360-newcastle-trampoline-park) at Forest Hall, [Newcastle Trampoline Park, Soft Play and Gym](/soft-play/newcastle/newcastle-trampoline-park-soft-play-and-gym-newcastle) on West Road (NE4), [Jump Giants](/soft-play/newcastle/jump-giants-newcastle-trampoline-park-softplay) in Gateshead (NE8), which also has soft play, and [Airbox Bounce](/soft-play/newcastle/airbox-bounce-trampoline-park-newcastle) in Cramlington. InflateSpace at Benfield and Inflata Nation at Royal Quays are inflatable parks.",
+          "Jump 360 charges £13.50 off-peak and £15.50 at peak for a one-hour jump (ages 4+), with toddler and family sessions at £9.50 per person and grip socks at £3 a pair. [InflateSpace](/soft-play/newcastle/inflatespace) is £13.50 off-peak and £16.50 at peak for an hour (ages 4+), with grip socks included. [Inflata Nation](/soft-play/newcastle/inflata-nation-inflatable-theme-park) is £11.99 per hour for ages 4-15 and adults, and £6.99 for under-4s, with spectators free. [Jump Giants](/soft-play/newcastle/jump-giants-newcastle-trampoline-park-softplay) charges £16.95 for 60 minutes of open jump or £22.50 for 90 minutes, with its under-5s soft play at £4 per child and support sessions at £9.50. [Airbox Bounce](/soft-play/newcastle/airbox-bounce-trampoline-park-newcastle) charges £10 for open jump, £7.50 for toddler jump (under-4s, extra adult £5) and £5 on weekdays or £6 at weekends for soft play (ages 12 and under), and runs SEN sessions on Tuesday afternoons and Sunday mornings. [Newcastle Trampoline Park, Soft Play and Gym](/soft-play/newcastle/newcastle-trampoline-park-soft-play-and-gym-newcastle) charges £11.50 at peak and £8.50 off-peak for general jump sessions, with soft play from £3.50 for an adult and one child under 2.",
         ],
       },
     ],
@@ -732,23 +745,34 @@ const GUIDES: Record<string, HubGuide> = {
           "Yes. Lilyput Lane and Kiddies Play Cafe are in Felling, Dunston Activity Centre is in Dunston, and Le Petit Playhouse and Pineapple and Bears Play Hub are around Blaydon. Jump Giants in Gateshead is a trampoline park with soft play.",
       },
       {
+        question: 'How much does soft play cost in Newcastle?',
+        answer:
+          "The cheapest published prices are Babyccinos in Wallsend and the Sensory Play Den's sensory room, both £4.50, and Story Book Wacky Warehouse at £6 per child with adults free. Captain Ted's is £6.95 on term-time weekdays and £8.95 at weekends, Acorn and Oak is £7.75 for children 12 months and over, Fun Shack is £8 to £12 on term-time weekdays depending on age, and Round The Twist is £11 to £13 off-peak. Trampoline parks cost more: Airbox open jump is £10, Jump 360 is £13.50 off-peak or £15.50 at peak for an hour, and Jump Giants open jump is £16.95 for 60 minutes.",
+      },
+      {
+        question: 'Where can I go soft play late in the evening near Newcastle?',
+        answer:
+          "Round The Twist is open until 7:30pm on Fridays and Saturdays, and Jump Giants in Gateshead is open until 7:30pm. Jump 360 and InflateSpace stay open until 8pm in term time, and Airbox is open until 7pm on Fridays. Most of the play cafes close much earlier: Babyccinos closes at 3pm and only opens Monday to Friday, and The Sensory Play Den closes at 3pm Monday to Thursday and Saturday, and 5pm on Fridays.",
+      },
+      {
         question: 'Is there sensory or SEN-friendly soft play near Newcastle?',
         answer:
-          "The Sensory Play Den in Hebburn is a sensory play venue and is listed with SEN sessions and a baby area. Play cafés are usually smaller and calmer than the big frames; ask any venue whether it runs a quieter session and when.",
+          "The Sensory Play Den in Hebburn is a sensory play venue for children under 8 and runs SEN-only sessions at £9 for 90 minutes, with both the sensory and role-play areas open, limited numbers and quiet music. Its sensory room is £4.50 and role play £7.50. Acorn and Oak in Whitley Bay has a bookable sensory room for children up to age 2 at £15 per hour. Airbox Bounce in Cramlington runs SEN sessions on Tuesday afternoons and Sunday mornings, and Jump Giants runs support sessions at £9.50. Play cafés are usually smaller and calmer than the big frames; ask any venue whether it runs a quieter session and when.",
       },
       {
         question: 'Where are the trampoline parks near Newcastle?',
         answer:
-          "Jump 360 at Forest Hall, Newcastle Trampoline Park on West Road, Jump Giants in Gateshead and Airbox Bounce in Cramlington. InflateSpace at Benfield and Inflata Nation at Royal Quays are inflatable parks.",
+          "Jump 360 at Forest Hall (£13.50 off-peak, £15.50 peak for an hour), Newcastle Trampoline Park on West Road (£11.50 peak, £8.50 off-peak), Jump Giants in Gateshead (£16.95 for 60 minutes, with soft play for under-5s at £4) and Airbox Bounce in Cramlington (£10 open jump). InflateSpace at Benfield (£13.50 off-peak, £16.50 peak) and Inflata Nation at Royal Quays (£11.99 per hour) are inflatable parks.",
       },
     ],
   },
   portsmouth: {
-    // From our listings (Google Places names, types and postcodes; council areas and wards from
-    // postcodes.io), checked 25 November 2026. No prices are held, so none are quoted.
-    // Title kept: Portsmouth is a benchmark hub in the 12 Nov title comparison.
-    kind: 'listings',
-    contentUpdated: '2026-11-25',
+    // Prices, hours, ages and sessions checked against each venue's own website
+    // on 2 December 2026. Southsea Play Cafe and Buckland Park publish no admission
+    // price, so none is quoted for them. Title kept: Portsmouth is a benchmark hub
+    // in the 12 Nov title comparison.
+    verifiedOn: '2 December 2026',
+    contentUpdated: '2026-12-02',
     keepGeneratedTitle: true,
     keepGenericFaqs: [/^How many soft play/, /best rated/],
     nearbyHubs: [
@@ -760,19 +784,34 @@ const GUIDES: Record<string, HubGuide> = {
         heading: 'Soft play in Portsmouth: where it is',
         paragraphs: [
           "On Portsea Island, Southsea has [Exploria](/soft-play/portsmouth/exploria) in the Pyramids Centre on the seafront and [Southsea Play Cafe](/soft-play/portsmouth/southsea-play-cafe-ltd) on Osborne Road. North of the city centre are [Sovereigns Wacky Warehouse](/soft-play/portsmouth/sovereigns-wacky-warehouse) on Kingston Crescent and [Buckland Park Play Centre](/soft-play/portsmouth/buckland-park-play-centre) (PO2), and [Farmhouse Wacky Warehouse](/soft-play/portsmouth/farmhouse-wacky-warehouse) is in Baffins (PO3). [PlayZone](/soft-play/portsmouth/playzone) at Cosham (PO6) is the most-reviewed soft play in our Portsmouth listings.",
-          "This page also covers the towns around the harbour. Gosport has [Monkey Bizness Gosport](/soft-play/portsmouth/monkey-bizness-gosport) and [Wild Wonderland](/soft-play/portsmouth/wild-wonderland-gosport) in Bridgemary and [PlayDaze](/soft-play/portsmouth/playdaze-indoor-play-centre) in Elson. Fareham has [Wonder](/soft-play/portsmouth/wonder) and [Sweet Peas Role Play Cafe](/soft-play/portsmouth/sweet-peas-role-play-cafe-craft-and-party-venue), with [Little Big Village](/soft-play/portsmouth/little-big-village-childrens-role-play-and-cafe) at Locks Heath and [Little Giggle Street](/soft-play/portsmouth/little-giggle-street) in Whiteley Shopping Centre. To the north, Cubano Beach Club is in Waterlooville and [Play Planet](/soft-play/portsmouth/play-planet-horndean) in Horndean.",
+          "This page also covers the towns around the harbour. Gosport has [Monkey Bizness Gosport](/soft-play/portsmouth/monkey-bizness-gosport) and [Wild Wonderland](/soft-play/portsmouth/wild-wonderland-gosport) in Bridgemary and [PlayDaze](/soft-play/portsmouth/playdaze-indoor-play-centre) in Elson. Fareham has [Wonder](/soft-play/portsmouth/wonder) and [Sweet Peas Role Play Cafe](/soft-play/portsmouth/sweet-peas-role-play-cafe-craft-and-party-venue), with [Little Big Village](/soft-play/portsmouth/little-big-village-childrens-role-play-and-cafe) at Locks Heath and [Little Giggle Street](/soft-play/portsmouth/little-giggle-street) in Whiteley Shopping Centre. To the north, [Cubano Beach Club](/soft-play/portsmouth/cubano-beach-club-waterlooville) in Waterlooville is a preschool play centre for ages 1–4, and [Play Planet](/soft-play/portsmouth/play-planet-horndean) is in Horndean.",
+        ],
+      },
+      {
+        heading: 'Prices: what soft play costs around Portsmouth',
+        paragraphs: [
+          "The cheapest big-frame play is at the Wacky Warehouses: [Farmhouse Wacky Warehouse](/soft-play/portsmouth/farmhouse-wacky-warehouse) is £5 per child and [Sovereigns Wacky Warehouse](/soft-play/portsmouth/sovereigns-wacky-warehouse) is £6 per child, with adults and babies under 12 months free at both. [Exploria](/soft-play/portsmouth/exploria) charges from £4 for play, from £6 for bounce and from £6.95 for play and bounce (ages 5+), with a family ticket for up to four people from £30; supervising adults go free, but Exploria grip socks cost £2 extra per pair.",
+          "[PlayZone](/soft-play/portsmouth/playzone) runs 1.5-hour sessions for ages 0–14: under-1s £1, children 3 and under £8.75 on weekday term-time sessions (£9.95 at weekends and in holidays), children 4–14 £10.50 (£11.50 at weekends and in holidays), and accompanying adults £2.80. In Gosport, [Monkey Bizness Gosport](/soft-play/portsmouth/monkey-bizness-gosport) charges off-peak £7.95 for ages 1–3 and £8.95 for ages 4+, rising to £10.95 and £11.95 at peak times (weekends, school holidays, bank holidays and teacher training days); under-9-month-olds go free and adults pay £2.50. [Wild Wonderland](/soft-play/portsmouth/wild-wonderland-gosport) is for ages 0–9: off-peak £7.45 for ages 1–3 and £8.45 for ages 4–9, peak £8.35 and £9.55, with adults £1.60. [PlayDaze](/soft-play/portsmouth/playdaze-indoor-play-centre) in Elson charges £6.75 for ages 1–3 and £7.75 for ages 4+, with adults £1.25.",
+          "Cubano Beach Club's preschool sessions are £5 per child, with adults and babies in arms free. Prices change, so confirm with the venue before travelling.",
         ],
       },
       {
         heading: 'Role play and play cafés',
         paragraphs: [
-          "Not every venue here is a climbing frame. Sweet Peas in Fareham and Little Big Village at Locks Heath are role-play cafés, which suit imaginative younger children, and Southsea Play Cafe is a play café. All three are listed with a café; Sweet Peas also takes party bookings.",
+          "Not every venue here is a climbing frame. Sweet Peas in Fareham and Little Big Village at Locks Heath are role-play cafés, which suit imaginative younger children, and Southsea Play Cafe is a play café. [Sweet Peas](/soft-play/portsmouth/sweet-peas-role-play-cafe-craft-and-party-venue) charges £5.75 per child, £3 for adults and £1.50 for non-walkers, with no sessions and no time limit — you can stay all day. [Little Big Village](/soft-play/portsmouth/little-big-village-childrens-role-play-and-cafe) runs 90-minute sessions at £7.25 per walking child, with the first adult free, additional adults £2.50 and pre-walkers £3.50. [Little Giggle Street](/soft-play/portsmouth/little-giggle-street) in Whiteley runs pre-booked 90-minute sessions at £11.75 per toddler or child, including one adult and a baby in arms. [Wonder](/soft-play/portsmouth/wonder) in Fareham Shopping Centre is priced from £12.50 for one adult and one child, with additional children from £7.50 and babies under 1 free; it is for children up to 8 years old.",
+          "Southsea Play Cafe runs 2-hour sessions and recommends booking, as it can close for private bookings — check its booking page before travelling, especially at weekends. Its admission price is not published on its website.",
+        ],
+      },
+      {
+        heading: 'Toddler mornings and SEN sessions',
+        paragraphs: [
+          "[PlayZone](/soft-play/portsmouth/playzone) runs a dedicated SEND session every Tuesday morning in term time, 9:30–11am, at £8.50 per person with carers free. [Wild Wonderland](/soft-play/portsmouth/wild-wonderland-gosport) runs SEN after-school sensory sessions, and [Southsea Play Cafe](/soft-play/portsmouth/southsea-play-cafe-ltd) runs SEN sessions — one of its directors has four years' experience in SEN education with a focus on sensory support. Both Wacky Warehouses run a Tots Club for under-5s only on term-time mornings (Farmhouse £3.50 per child), and [Monkey Bizness Gosport](/soft-play/portsmouth/monkey-bizness-gosport) runs toddler activity mornings in term time. [PlayDaze](/soft-play/portsmouth/playdaze-indoor-play-centre) has a sensory room as well as a trampoline track.",
         ],
       },
       {
         heading: 'Days out nearby',
         paragraphs: [
-          "For a longer day, [Staunton Farm](/soft-play/portsmouth/staunton-farm) at Leigh Park, Havant, is a play farm, and [Rock Up Whiteley](/soft-play/portsmouth/rock-up-whiteley) is a climbing and activity centre also in Whiteley Shopping Centre.",
+          "For a longer day, [Staunton Farm](/soft-play/portsmouth/staunton-farm) at Leigh Park, Havant, is a play farm open daily from 10am (closing 5pm April–October, 4pm November–March): adults £13, children aged 3–15 £11, a family ticket £45, under-3s free and essential carers free. [Rock Up Whiteley](/soft-play/portsmouth/rock-up-whiteley) is a climbing and activity centre also in Whiteley Shopping Centre: soft play is £7.95 for ages 7 and under (0–11 months free), Toddler Climb is £12.95 for under-5s, and climbing starts from age 4.",
         ],
       },
     ],
@@ -790,17 +829,196 @@ const GUIDES: Record<string, HubGuide> = {
       {
         question: 'Is there role-play soft play near Portsmouth?',
         answer:
-          "Sweet Peas Role Play Cafe in Fareham and Little Big Village at Locks Heath are role-play cafés with a café on site. They suit younger children who prefer pretend play to a big frame.",
+          "Sweet Peas Role Play Cafe in Fareham and Little Big Village at Locks Heath are role-play cafés with a café on site. They suit younger children who prefer pretend play to a big frame. Sweet Peas is £5.75 per child with no time limit; Little Big Village is £7.25 per walking child for a 90-minute session.",
       },
       {
         question: 'Is there SEN-friendly soft play in Portsmouth?',
         answer:
-          "Southsea Play Cafe and Wild Wonderland in Gosport are listed as SEN-friendly. What that means varies (quiet sessions, smaller groups, sensory equipment), so ask the venue what it offers and when.",
+          "Southsea Play Cafe and Wild Wonderland in Gosport are listed as SEN-friendly, and PlayZone runs a dedicated SEND session on Tuesday mornings in term time (9:30–11am, £8.50 per person, carers free). What each venue offers varies, so ask the venue what it runs and when.",
       },
       {
         question: 'Where can I have a soft play party in Portsmouth?',
         answer:
-          "Farmhouse Wacky Warehouse in Baffins and Sweet Peas in Fareham are listed for party bookings. Other venues may take parties too, so ask the one you like for its current packages and prices.",
+          "Farmhouse and Sovereigns Wacky Warehouse both charge £12 per child for parties. PlayZone parties start at £13.95 per child for a daytime party, Wild Wonderland charges £14.95 per child, Play Planet parties start at £12.95 per child, and Wonder's shared-session parties start at £16.50 per child. Sweet Peas in Fareham also takes party bookings.",
+      },
+      {
+        question: 'Which soft play near Portsmouth opens latest?',
+        answer:
+          "The Wacky Warehouses stay open until 8pm on Fridays and Saturdays (9am–7pm other days, last admission an hour before closing). Rock Up Whiteley is open until 8pm on Saturdays in term time and every day in school holidays. PlayZone runs an over-18s Adult Night on Fridays, 8–10pm, at £11.50 per person. Most other venues close between 3pm and 6pm, and Exploria is closed on Mondays and Tuesdays.",
+      },
+    ],
+  },
+  stoke: {
+    // Prices, hours, ages, toddler/SEN/party details read from each venue's own
+    // website on 2 December 2026 (see verification notes). No prices could be
+    // found for Apple Tree Town (Newcastle site), Butterflies Wonderland or
+    // The Fun Factory, so none are quoted for them.
+    verifiedOn: '2 December 2026',
+    contentUpdated: '2026-12-02',
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [
+      { slug: 'crewe', label: 'Crewe' },
+      { slug: 'stafford', label: 'Stafford' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Stoke-on-Trent: where it is',
+        paragraphs: [
+          "Stoke-on-Trent is six towns, and its soft play is split between two clusters. In Hanley, at Festival Park, [Adventure Mini Village](/soft-play/stoke/adventure-mini-village-stoke) sits inside Waterworld Leisure Resort and [Just Kidding](/soft-play/stoke/just-kidding-stoke) is a short walk away on Etruria Road. In Newcastle-under-Lyme, [Butterflies Wonderland](/soft-play/stoke/butterflies-wonderland-stoke) is on Hassell Street, [Cheeky Monkeys](/soft-play/stoke/cheeky-monkeys-stoke) is in Brampton Park, [Jumbo Fun & Play](/soft-play/stoke/jumbo-fun-play-stoke) is on Liverpool Road, [Lymelight Boulevard](/soft-play/stoke/lymelight-boulevard-stoke) is on the High Street, and [Apple Tree Town](/soft-play/stoke/apple-tree-town-stoke) is on the Loomer Road Industrial Estate at Chesterton.",
+          "South of the city, [The Fun Factory](/soft-play/stoke/the-fun-factory-stoke) is on King Street in Fenton and [New Florence Wacky Warehouse](/soft-play/stoke/new-florence-wacky-warehouse-stoke) is at the New Florence pub on Lightwood Road in Longton. [Castaway Play](/soft-play/stoke/castaway-play-stoke), listed here, is just over the border in Congleton, Cheshire. The highest-rated venue we list is Butterflies Wonderland at 4.9 from 66 reviews, followed by Adventure Mini Village at 4.7 from 61 and Apple Tree Town at 4.6 from 295; the most-reviewed are Castaway Play (4.4 from 885 reviews) and Just Kidding (4.2 from 834).",
+        ],
+      },
+      {
+        heading: 'Prices: what a session costs',
+        paragraphs: [
+          "The cheapest soft play we found is Go Wild at Lymelight Boulevard: £1 for under-12-months, £2.70 for 1–2 year olds, £3.20 for 3–4s and £3.70 for 5–12s. [Cheeky Monkeys](/soft-play/stoke/cheeky-monkeys-stoke) charges £5.50 per child for unlimited play with adults free, and [Jumbo Fun & Play](/soft-play/stoke/jumbo-fun-play-stoke) charges £1 for under-11-months, £5.50 for 11 months to 3 years and £8.50 for 4 and over. [New Florence Wacky Warehouse](/soft-play/stoke/new-florence-wacky-warehouse-stoke) is £6 per child, with adults and under-12-months free and a £4.50 Tots Club in term time.",
+          "[Just Kidding](/soft-play/stoke/just-kidding-stoke) charges £9.50 for play (£13 with a meal) off-peak on term-time weekdays and £12 (£15.50 with a meal) at peak times, for 18 months to 12 years; 4–17 month olds are £5 off-peak and £5.50 at peak, under-3-months are free, and one adult is free per booking. [Adventure Mini Village](/soft-play/stoke/adventure-mini-village-stoke) charges £9.50 per child booked online (£11.50 walk-in), adults £3.50 online (£4.50 walk-in) and £6 for an adult with a baby in arms. [Castaway Play](/soft-play/stoke/castaway-play-stoke) is the dearest: £14.95 at peak for 4–10 year olds, £11.95 off-peak before 2pm and £8.95 after 2pm, plus a £1.50 booking fee. Prices as published on each venue's own website on 2 December 2026; we could not find published prices for Apple Tree Town's Newcastle site, Butterflies Wonderland or The Fun Factory, so check with them directly.",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "[Just Kidding](/soft-play/stoke/just-kidding-stoke) is for ages 0–12 and has separate baby, toddler and junior zones; its Tiny Big Town role-play village next door is booked separately. [Adventure Mini Village](/soft-play/stoke/adventure-mini-village-stoke) has a baby barge play area in the middle of the village, and says it is breastfeeding and bottle-feeding friendly, with high chairs and baby changing. [Apple Tree Town](/soft-play/stoke/apple-tree-town-stoke) is a role-play town for toddlers and young children, with a baby area; on term-time weekdays you can stay and play as long as you like, while weekends and school holidays are two-hour sessions.",
+          "[Cheeky Monkeys](/soft-play/stoke/cheeky-monkeys-stoke) has two play frames and a dedicated under-twos area, and [Jumbo Fun & Play](/soft-play/stoke/jumbo-fun-play-stoke) has a separate baby and toddler play area. [New Florence Wacky Warehouse](/soft-play/stoke/new-florence-wacky-warehouse-stoke) has a designated tots area and runs a Tots Club for under-5s on term-time weekdays. Just outside the city, [The Play Barn @ Round Meadows Farm](/soft-play/stoke/the-play-barn-round-meadows-farm-stoke) at Wetley Rocks has a dedicated soft play space for babies and toddlers and a baby room open on weekday term-time mornings.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "[Butterflies Wonderland](/soft-play/stoke/butterflies-wonderland-stoke) is the most party-focused venue we list: it has its own party rooms, and visitors mention crafts, build-a-bear and dancing. [Just Kidding](/soft-play/stoke/just-kidding-stoke) runs several packages — Gold from £190 for 10 children, Bear Builder from £295 for 10, and Diamond exclusive hire from £490 for 20 — and Tiny Big Town picnic parties start from £115 for 6 to 12 children. [Cheeky Monkeys](/soft-play/stoke/cheeky-monkeys-stoke) charges £9.95 per child (minimum 10) for a 1 hour 45 minute party with a host, hot food with dessert, a party bag and a visit from Cheeky Monkey.",
+          "[Adventure Mini Village](/soft-play/stoke/adventure-mini-village-stoke) parties start from £18.50 per child including food, in a designated party area, and are booked by email or phone rather than online. [Castaway Play](/soft-play/stoke/castaway-play-stoke) offers Gold at £270 for 10 children and Platinum at £320 for 10, both two-hour parties in themed party rooms with a host, food and a return-play voucher for the birthday child. [New Florence Wacky Warehouse](/soft-play/stoke/new-florence-wacky-warehouse-stoke) charges £12 per child for one hour of play plus 30 minutes for food, in a party area for up to 15 children. [Jumbo Fun & Play](/soft-play/stoke/jumbo-fun-play-stoke) and [The Play Barn @ Round Meadows Farm](/soft-play/stoke/the-play-barn-round-meadows-farm-stoke) also run parties; the Play Barn charges £15 per child on weekdays and £17.50 at weekends and holidays, for 10 to 16 children.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly sessions',
+        paragraphs: [
+          "[Just Kidding](/soft-play/stoke/just-kidding-stoke) runs SEN sessions every Wednesday morning from 9:15am to 11:30am and every other Thursday from 3pm to 5pm in off-peak times, with relaxed rules, lower music and free use of its sensory room (ask a member of staff for access; maximum 6 people at a time). [Apple Tree Town](/soft-play/stoke/apple-tree-town-stoke) runs SEND sessions about once a month, with fewer visitors and quieter surroundings, priced as a normal ticket, and offers exclusive hire for SEND groups.",
+          "[The Play Barn @ Round Meadows Farm](/soft-play/stoke/the-play-barn-round-meadows-farm-stoke) holds regular SEN sessions with exclusive access to the whole Play Barn, softer music and reduced capacity. The inflatable park Inflato at Festival Park runs SEN sessions on Wednesdays in term time from 4pm to 5pm, with reduced capacity and one carer bouncing free. None of the 10 Stoke venues is marked SEN-friendly in our listings, so these sessions are worth booking ahead — ask any venue what it offers and when.",
+        ],
+      },
+      {
+        heading: 'Older children: trampolines, inflatables and ninja courses',
+        paragraphs: [
+          "There is no trampoline park among the 10 soft play venues we list in Stoke-on-Trent, and most of the soft play frames top out at age 10 or 12 — Castaway Play is aimed at birth to 10, the Wacky Warehouse at 6 months to 10 years (and under 4ft 9in), and Just Kidding at 0 to 12. For older children, head to Festival Park in Hanley: Ninja Warrior UK Stoke on Sun Street is for ages 4 and over, with a Warped Wall, obstacles and an inflatable, at £13.50 for a 60-minute session or £18.50 for two hours booked online.",
+          "Next door, Inflato at Festival Park is an inflatable park for ages 2 to 12, at £13.50 for one hour or £19.99 for two hours (under-4s £9.50 and £14.99), with toddler sessions for under-4s. [Lymelight Boulevard](/soft-play/stoke/lymelight-boulevard-stoke) in Newcastle-under-Lyme suits a mixed-age group too: alongside Go Wild soft play it has Laser Quest (ages 7 and over, from £5 off-peak per person), bowling, escape rooms and a cinema. [Jumbo Fun & Play](/soft-play/stoke/jumbo-fun-play-stoke) has go-karts at £1 a ride alongside its large play frame.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which soft play in Stoke-on-Trent is best for toddlers?',
+        answer:
+          "Cheeky Monkeys has a dedicated under-twos area alongside two play frames, and Jumbo Fun & Play has a separate baby and toddler area. New Florence Wacky Warehouse has a tots area and a term-time Tots Club for under-5s, and Apple Tree Town is a role-play town built for toddlers and young children, with a baby area. Just Kidding has separate baby, toddler and junior zones, and Adventure Mini Village has a baby barge area in the middle of its role-play village.",
+      },
+      {
+        question: 'How much does soft play cost in Stoke-on-Trent?',
+        answer:
+          "The cheapest we found is Go Wild soft play at Lymelight Boulevard, from £1 for under-12-months. Cheeky Monkeys is £5.50 per child for unlimited play with adults free, Jumbo Fun & Play is £5.50 for 11 months to 3 years and £8.50 for 4 and over, and New Florence Wacky Warehouse is £6 per child with adults free. Just Kidding is £9.50 off-peak and £12 at peak for 18 months to 12 years, and Castaway Play in Congleton is the dearest at £14.95 at peak for 4–10 year olds. Prices as published on the venues' own websites on 2 December 2026.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Stoke-on-Trent?',
+        answer:
+          "Just Kidding runs SEN sessions every Wednesday morning (9:15am–11:30am) and every other Thursday afternoon (3pm–5pm) in off-peak times, with relaxed rules and a free sensory room. Apple Tree Town runs SEND sessions about once a month with fewer visitors and quieter surroundings. The Play Barn at Round Meadows Farm, just outside Stoke, holds regular SEN sessions with exclusive access to the whole venue, and Inflato at Festival Park runs SEN sessions on Wednesdays in term time (4pm–5pm) with one carer free.",
+      },
+      {
+        question: 'Where can I have a kids party in Stoke-on-Trent?',
+        answer:
+          "Butterflies Wonderland has its own party rooms and is the highest-rated venue we list. Cheeky Monkeys charges £9.95 per child (minimum 10) for a 1 hour 45 minute party with food and a host, and New Florence Wacky Warehouse charges £12 per child. Just Kidding's Gold party starts from £190 for 10 children, Adventure Mini Village parties start from £18.50 per child including food, and Castaway Play's Gold package is £270 for 10 children. The Play Barn at Round Meadows Farm charges £15 per child on weekdays and £17.50 at weekends.",
+      },
+      {
+        question: 'Is there a trampoline park in Stoke-on-Trent?',
+        answer:
+          "Not one we list among the soft play venues. For bouncing, Ninja Warrior UK Stoke on Sun Street in Hanley is an obstacle and inflatable course for ages 4 and over (£13.50 for 60 minutes, £18.50 for two hours booked online), and Inflato at Festival Park is an inflatable park for ages 2 to 12 (£13.50 for one hour). Lymelight Boulevard in Newcastle-under-Lyme has Laser Quest for ages 7 and over, bowling, escape rooms and a cinema alongside its Go Wild soft play.",
+      },
+    ],
+  },
+  sunderland: {
+    // Hand-written from each venue's own website and our venue pages, checked 2 December 2026.
+    // Prices and hours below are only those found on a venue's own site (or our venue page where
+    // it cites the venue's site). Kosmic Kingdom (Hartlepool) and Jumbo Jim (South Shields) were
+    // moved out of this hub on 2 Dec 2026 and are not named as Sunderland venues. The live page
+    // counts 4 soft play centres in Sunderland and 7 more in nearby towns: the three other
+    // venues filed under Sunderland (Super Tramp, Down At The Farm, Washington Leisure Centre)
+    // are a trampoline park, a play farm and a leisure centre, so they sit outside that count
+    // and are covered in their own sections below instead.
+    // Title kept: Sunderland is a benchmark hub in the 12 Nov title comparison.
+    contentUpdated: '2026-12-02',
+    verifiedOn: '2 December 2026',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [
+      { slug: 'newcastle', label: 'Newcastle' },
+      { slug: 'durham', label: 'Durham' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Sunderland: where it is',
+        paragraphs: [
+          "Sunderland itself has four soft play venues. The highest-rated is [The Play Café Sunderland](/soft-play/sunderland/the-play-caf) (4.6 from 141 reviews) on Station Road in Fulwell (SR6), a minute's walk from Seaburn Metro, followed by [Tumbles](/soft-play/sunderland/tumbles-sunderland) (4.3 from 220 reviews) on Hylton Road in Millfield (SR4), directly opposite Millfield Metro station, and [Fuzzy Ed's Fun House Ryhope](/soft-play/sunderland/fuzzy-ed-s-fun-house-ryhope-sunderland) (4.1 from 120 reviews) on Ryhope Road (SR2), inside the Ryhope Harvester. [Lynch Soft Play Ltd](/soft-play/sunderland/lynch-soft-play-ltd) is on High Street West in the city centre (SR1); we hold no hours, prices or facilities for it, so check with the venue before going.",
+          "The other soft play on this page sits in the towns around the city. Washington has [The Fun Jungle](/soft-play/sunderland/the-fun-jungle-sunderland), [Millie's Magical Garden Soft Play](/soft-play/sunderland/millie-s-magical-garden-soft-play-sunderland) and [Rainbow Family Hub](/soft-play/sunderland/rainbow-family-hub); Seaham has [Fun Shack](/soft-play/sunderland/fun-shack-sunderland), [Rainbows Sensory Space ltd](/soft-play/sunderland/rainbows-sensory-space-ltd-sunderland) and [Playdates Baby and Toddler Lounge](/soft-play/sunderland/playdates-baby-and-toddler-lounge-sunderland); and Houghton-le-Spring has [Silly billys](/soft-play/sunderland/silly-billys-sunderland). [Super Tramp Sunderland Trampoline Park](/soft-play/sunderland/super-tramp-sunderland-trampoline-park-sunderland) (SR5) and [Washington Leisure Centre](/soft-play/sunderland/washington-leisure-centre) are also listed under Sunderland but, as a trampoline park and a leisure centre, they sit outside the 4 + 7 count. For Tyneside, see [soft play in Newcastle](/soft-play/newcastle), and for the county town see [soft play in Durham](/soft-play/durham).",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "The Play Café is built around the youngest children: its own booking page describes the play area as suitable from birth to pre-schoolers and beyond, and it runs bookable stay & play sessions, classes and sensory sessions. [Tumbles](/soft-play/sunderland/tumbles-sunderland) caters for babies and children aged 0–8. In Washington, [The Fun Jungle](/soft-play/sunderland/the-fun-jungle-sunderland) has separate play zones for babies, toddlers and juniors within its 0–12 age range, and [Millie's Magical Garden Soft Play](/soft-play/sunderland/millie-s-magical-garden-soft-play-sunderland) has a baby area and a toddler area with its own slide, plus a term-time Toddler Time on weekday mornings (9:30am–3pm, £4).",
+          "In Seaham, [Playdates Baby and Toddler Lounge](/soft-play/sunderland/playdates-baby-and-toddler-lounge-sunderland) is an early-years activity centre for ages 0–6, with 90-minute sessions that mix a structured activity with free play and a sensory room, and [Fun Shack](/soft-play/sunderland/fun-shack-sunderland) has a Toddler Village for ages 0–3 plus a term-time Toddler Time (£7.50 for ages 1–4, including juice and biscuits, 10am–4pm, last admission 2pm). [Silly billys](/soft-play/sunderland/silly-billys-sunderland) in Houghton-le-Spring is aimed mainly at under-6s, with a toddler soft play area, a fenced baby zone and role-play houses. [Washington Leisure Centre](/soft-play/sunderland/washington-leisure-centre)'s Play World is a two-tier structure for ages 0–8.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "Most of the bigger venues here do parties. [Tumbles](/soft-play/sunderland/tumbles-sunderland) offers a private function room with 90 minutes of play and 30 minutes of party food from £11.95 per child (minimum 10 children), with themed packages from £15.95. [The Fun Jungle](/soft-play/sunderland/the-fun-jungle-sunderland) has three party packages starting with a Budget Party at £15 per child (minimum 10, 90 minutes of play plus 30 minutes in the party room), and offers exclusive hire of the whole centre. [Fun Shack](/soft-play/sunderland/fun-shack-sunderland) charges £15 per person on term-time weekdays and £17 at weekends and in school holidays, including 90 minutes of play, 30 minutes in a themed party room and a party host.",
+          "[Millie's Magical Garden Soft Play](/soft-play/sunderland/millie-s-magical-garden-soft-play-sunderland) runs parties from £95 for 10 children (£5 per extra child, maximum 30), with 90 minutes of play and 45 minutes in one of two party rooms. [Playdates Baby and Toddler Lounge](/soft-play/sunderland/playdates-baby-and-toddler-lounge-sunderland) offers a £275 party package for two hours of exclusive use for up to 20 children, including party food. [The Play Café Sunderland](/soft-play/sunderland/the-play-caf) and [Fuzzy Ed's Fun House Ryhope](/soft-play/sunderland/fuzzy-ed-s-fun-house-ryhope-sunderland) both offer private hire for birthdays; Fuzzy Ed's requires a minimum of 12 children (16 for a private party). [Super Tramp Sunderland Trampoline Park](/soft-play/sunderland/super-tramp-sunderland-trampoline-park-sunderland) runs Bounce & Play parties for ages 3–11 from £20 per person (minimum 5). Packages change, so confirm prices with the venue before booking.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly and sensory play',
+        paragraphs: [
+          "[Rainbow Family Hub](/soft-play/sunderland/rainbow-family-hub) in Washington runs sessions for children with special educational needs and disabilities. In Seaham, [Rainbows Sensory Space ltd](/soft-play/sunderland/rainbows-sensory-space-ltd-sunderland) is a multi-sensory centre designed for children, young people and adults with special needs or disabilities, their families, carers, schools and groups: sessions are pre-booked only (no drop-ins), one hour of exclusive private hire is £45, and the centre has disabled access, ceiling track hoists, a height-adjustable changing bed and disabled toilets and parking. It also runs coffee mornings, baby sessions and SEND socials.",
+          "[Super Tramp Sunderland Trampoline Park](/soft-play/sunderland/super-tramp-sunderland-trampoline-park-sunderland) runs weekly SEND and Support sessions with reduced capacity and adjusted sound and lighting at £10.99 per bouncer, including one free parent or carer. [Fuzzy Ed's Fun House Ryhope](/soft-play/sunderland/fuzzy-ed-s-fun-house-ryhope-sunderland) has also hosted exclusive-hire SEND soft play sessions. Session times for all of these change, so ask the venue what is running and when.",
+        ],
+      },
+      {
+        heading: 'Older children, trampolines and days out',
+        paragraphs: [
+          "[Fun Shack](/soft-play/sunderland/fun-shack-sunderland) in Seaham is the big day out here: it describes itself as County Durham's largest indoor play centre, for ages 0–14, with a three-storey play frame, a cannonball arena, trampolines, go-karts, a volcano slide, a rubber-ring slide and a bowling alley, alongside its toddler areas. [The Fun Jungle](/soft-play/sunderland/the-fun-jungle-sunderland) goes up to age 12, with electric ride-on bikes as well as its frames.",
+          "[Super Tramp Sunderland Trampoline Park](/soft-play/sunderland/super-tramp-sunderland-trampoline-park-sunderland) at Sunrise Enterprise Park is, according to its own site, the only trampoline park in Sunderland, with trampolining and its own soft play sessions (walking age to 11) alongside a café. For a longer day, [Down At The Farm](/soft-play/sunderland/down-at-the-farm-sunderland) near Houghton-le-Spring is an outdoor play farm with animals, a tractor ride, barrel rides, bouncy pillows and adventure play areas — but it is seasonal, open weekends and school holidays from spring to the end of October, and the 2026 season has finished, so check its site for 2027 dates before planning a visit.",
+        ],
+      },
+      {
+        heading: 'Prices and opening times',
+        paragraphs: [
+          "Prices we verified on the venues' own sites on 2 December 2026: [Tumbles](/soft-play/sunderland/tumbles-sunderland) charges £3 for under-1s, £6 for ages 1–3, £7 for ages 4 and over, and £2 for adults; [Millie's Magical Garden Soft Play](/soft-play/sunderland/millie-s-magical-garden-soft-play-sunderland) charges £5 for ages 1–3 and £6 for ages 4–10, with under-1s and adults free (cash only, 90-minute sessions, no pre-booking); [Fuzzy Ed's Fun House Ryhope](/soft-play/sunderland/fuzzy-ed-s-fun-house-ryhope-sunderland) is from £4.95 per child for ages 0–12; and [Super Tramp Sunderland Trampoline Park](/soft-play/sunderland/super-tramp-sunderland-trampoline-park-sunderland) soft play is £7.50 per child for a two-hour session plus £2 per accompanying adult. [Fun Shack](/soft-play/sunderland/fun-shack-sunderland) is £8–£12 per child on term-time weekdays and £9.50–£15 at weekends and in school holidays, with adults £2, and admission covers a 90-minute stay.",
+          "Hours differ more than in most hubs, so check before you go. [The Play Café Sunderland](/soft-play/sunderland/the-play-caf) is open Monday to Friday 9am–4pm and Saturday 9am–1:30pm, closed Sundays; [The Fun Jungle](/soft-play/sunderland/the-fun-jungle-sunderland) is open daily 9:30am–7pm; [Millie's Magical Garden Soft Play](/soft-play/sunderland/millie-s-magical-garden-soft-play-sunderland) opens 9:30am daily (6pm Monday to Thursday, 5:45pm Friday, 4:45pm at weekends); [Fun Shack](/soft-play/sunderland/fun-shack-sunderland) is closed on Tuesdays in term time and otherwise open 10am–6:30pm; and [Super Tramp Sunderland Trampoline Park](/soft-play/sunderland/super-tramp-sunderland-trampoline-park-sunderland) is open 9am–7pm Monday to Thursday, 9am–8pm Friday and Saturday, and 10am–8pm on Sunday. [The Fun Jungle](/soft-play/sunderland/the-fun-jungle-sunderland) does not publish general admission prices on its own site, and neither [The Play Café Sunderland](/soft-play/sunderland/the-play-caf) nor [Silly billys](/soft-play/sunderland/silly-billys-sunderland) publishes a general admission price clearly — book or ask first.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which soft play in Sunderland is best for toddlers?',
+        answer:
+          "The Play Café Sunderland in Fulwell is aimed at babies, toddlers and pre-schoolers, and Tumbles in Millfield caters for ages 0–8. In Washington, The Fun Jungle has separate baby and toddler zones and Millie's Magical Garden has its own baby and toddler areas plus a £4 term-time Toddler Time. In Seaham, Fun Shack has a Toddler Village for ages 0–3 and a term-time Toddler Time, and Playdates Baby and Toddler Lounge is an early-years centre for ages 0–6. Silly Billys in Houghton-le-Spring is aimed mainly at under-6s.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Sunderland?',
+        answer:
+          "Yes. Rainbow Family Hub in Washington runs sessions for children with special educational needs and disabilities, and Rainbows Sensory Space in Seaham is a multi-sensory centre for children, young people and adults with special needs, with pre-booked one-hour exclusive hire at £45. Super Tramp Sunderland runs weekly SEND and Support sessions at £10.99 including one free carer, and Fuzzy Ed's Fun House Ryhope has hosted exclusive-hire SEND sessions. Ask each venue for current session times.",
+      },
+      {
+        question: 'Where can I have a soft play party in Sunderland?',
+        answer:
+          "Tumbles has party packages from £11.95 per child (minimum 10), The Fun Jungle from £15 per child (minimum 10), Fun Shack at £15 per person on weekdays and £17 at weekends and in holidays, and Millie's Magical Garden from £95 for 10 children. Playdates in Seaham offers two hours of exclusive use for up to 20 children at £275, and Super Tramp runs Bounce & Play parties for ages 3–11 from £20 per person. The Play Café and Fuzzy Ed's also offer private hire for birthdays.",
+      },
+      {
+        question: 'Are there trampoline parks in Sunderland?',
+        answer:
+          "Super Tramp Sunderland Trampoline Park at Sunrise Enterprise Park is the only trampoline park in Sunderland, according to its own site, and it also runs soft play sessions for walking age to 11 at £7.50 per child for two hours. Fun Shack in Seaham has trampolines inside its soft play centre for ages 4 and over, alongside go-karts, bowling and slides.",
+      },
+      {
+        question: 'How much does soft play cost in Sunderland?',
+        answer:
+          "Prices verified on the venues' own sites on 2 December 2026: Tumbles £3–£7 per child (adults £2), Millie's Magical Garden £5–£6 per child (under-1s and adults free), Fuzzy Ed's from £4.95 per child, Fun Shack £8–£15 per child depending on age and day (adults £2), and Super Tramp soft play £7.50 per child for two hours plus £2 per adult. The Fun Jungle does not publish general admission prices on its own site, and Down At The Farm is a separate seasonal day out (about £10–£12 per person in 2026, closed for winter). Check each venue's site before you go, as prices change.",
       },
     ],
   },
