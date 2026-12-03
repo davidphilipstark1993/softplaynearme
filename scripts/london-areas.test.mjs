@@ -31,6 +31,55 @@ test('area pages: only areas with 4+ main-list venues, nearby-town venues exclud
   assert.equal(counts['south-london'], 23)
 })
 
+test('area guides: one verified guide per area, sections and FAQs within limits', { skip }, async () => {
+  const { getLondonAreaGuide } = await import('../lib/londonAreaGuides.ts')
+  const { MAX_FAQS } = await import('../lib/hubGuides.ts')
+  for (const area of ['south-london', 'east-london', 'north-london', 'west-london']) {
+    const g = getLondonAreaGuide(area)
+    assert.ok(g, `${area}: has a guide`)
+    assert.equal(g.kind, 'verified', `${area}: kind`)
+    assert.equal(g.verifiedOn, '3 December 2026', `${area}: verifiedOn`)
+    assert.equal(g.contentUpdated, '2026-12-03', `${area}: contentUpdated`)
+    assert.ok(g.sections.length >= 7, `${area}: sections`)
+    for (const s of g.sections) {
+      assert.ok(s.heading.length > 0, `${area}: section heading`)
+      assert.ok(s.paragraphs.length > 0 && s.paragraphs.every((p) => p.length > 40), `${area}: thin section ${s.heading}`)
+    }
+    assert.ok(g.faqs.length >= 6 && g.faqs.length <= MAX_FAQS, `${area}: ${g.faqs.length} FAQs`)
+    assert.equal(new Set(g.faqs.map((f) => f.question.toLowerCase())).size, g.faqs.length, `${area}: duplicate question`)
+    for (const f of g.faqs) assert.ok(f.answer.length > 40, `${area}: thin answer to ${f.question}`)
+    assert.ok(!JSON.stringify(g).includes('[VERIFY'), `${area}: no unresolved [VERIFY] markers in the guide text`)
+  }
+  assert.equal(getLondonAreaGuide('central-london'), undefined, 'no guide for a non-existent area')
+})
+
+test('area guides: every link goes to a live venue, hub, area page or blog post (no redirects)', { skip }, async () => {
+  const { getLondonAreaGuide } = await import('../lib/londonAreaGuides.ts')
+  const { blogPosts } = await import('../lib/blogPosts.ts')
+  const read = (f) => JSON.parse(fs.readFileSync(new URL(`../${f}`, import.meta.url), 'utf8'))
+  const venues = new Set(read('data/generated/venues.json').map((v) => `/soft-play/${v.townSlug}/${v.slug}`))
+  const hubs = new Set(read('data/generated/towns.json').map((t) => `/soft-play/${t.slug}`))
+  const redirects = new Set(read('data/redirects.json').map((r) => r.source))
+  const posts = new Set(blogPosts.map((p) => `/blog/${p.slug}`))
+  const { getLondonAreaSlug, LONDON_AREAS } = await import('../lib/londonAreas.ts')
+  const { MIN_AREA_VENUES, londonAreaPath } = await import('../lib/londonAreaContent.ts')
+  const loc = read('data/postcode-localities.json')
+  const counts = {}
+  for (const v of read('data/generated/venues.json')) {
+    if (v.townSlug !== 'london' || (v.venueType && !['indoor', 'pub'].includes(v.venueType)) || loc.hubs.london.nearby.includes(loc.venueOverrides[String(v.id)])) continue
+    const a = getLondonAreaSlug(v.postcode); if (a) counts[a] = (counts[a] ?? 0) + 1
+  }
+  for (const a of LONDON_AREAS) if ((counts[a.slug] ?? 0) >= MIN_AREA_VENUES) hubs.add(londonAreaPath(a.slug))
+  for (const area of ['south-london', 'east-london', 'north-london', 'west-london']) {
+    const g = getLondonAreaGuide(area)
+    const text = [...g.sections.flatMap((s) => s.paragraphs), ...g.faqs.map((f) => f.answer)].join(' ')
+    for (const [, href] of text.matchAll(/\]\((\/[^)]+)\)/g)) {
+      assert.ok(!redirects.has(href), `${area}: ${href} is redirected`)
+      assert.ok(venues.has(href) || hubs.has(href) || posts.has(href), `${area}: ${href} is not a live page`)
+    }
+  }
+})
+
 test('area FAQ and summary come from the area venues and stay within limits', { skip }, async () => {
   const { buildAreaContent } = await import('../lib/londonAreaContent.ts')
   const vs = [
