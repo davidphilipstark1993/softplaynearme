@@ -10,6 +10,7 @@ import { isVenueIndexable, staticVenueFacts, VENUE_FACT_COLUMNS, VENUE_FACT_COUN
 // (see app/soft-play/[city]/page.tsx), so it is deliberately not listed here —
 // the same rule as the noindex /open-now filter pages below.
 import { getHubGuide } from '@/lib/hubGuides'
+import { getLondonAreaGuide } from '@/lib/londonAreaGuides'
 import { getLondonAreaHubs, londonAreaPath } from '@/lib/londonAreaHubs'
 import { HUB_SLUGS, hubPath } from '@/lib/categoryHubs'
 import { COUNTIES, MIN_COUNTY_VENUES, countyFor, countyPath } from '@/lib/counties'
@@ -162,12 +163,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   // ── London area sub-hubs (lib/londonAreaHubs.ts) ───────────────────────
-  const londonAreaEntries: MetadataRoute.Sitemap = (await getLondonAreaHubs()).map((a) => ({
-    url: `${baseUrl}${londonAreaPath(a.slug)}`,
-    lastModified: cityLastMod.get('london'),
-    changeFrequency: 'weekly',
-    priority: 0.8,
-  }))
+  // A rewritten area guide (lib/londonAreaGuides.ts contentUpdated) is a change too.
+  const londonAreaEntries: MetadataRoute.Sitemap = (await getLondonAreaHubs()).map((a) => {
+    const guideUpdated = getLondonAreaGuide(a.slug)?.contentUpdated
+    return {
+      url: `${baseUrl}${londonAreaPath(a.slug)}`,
+      lastModified: later(cityLastMod.get('london'), guideUpdated ? new Date(`${guideUpdated}T00:00:00Z`) : undefined),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    }
+  })
 
   // ── Hubs, their pages, and filter pages ─────────────────────────────────
   const counts = await getVenueCounts()

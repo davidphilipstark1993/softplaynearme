@@ -6,6 +6,8 @@ import { Footer } from '@/components/layout/Footer'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { VenueCard } from '@/components/venue/VenueCard'
+import { HubGuide } from '@/components/location/HubGuide'
+import { getLondonAreaGuide } from '@/lib/londonAreaGuides'
 import { buildBreadcrumbSchema, buildFAQSchema, buildItemListSchema } from '@/lib/schema'
 import { LONDON_AREAS } from '@/lib/londonAreas'
 import { getLondonAreaGroups, getLondonAreaHubs, buildAreaContent, londonAreaPath, MIN_AREA_VENUES } from '@/lib/londonAreaHubs'
@@ -43,12 +45,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { meta, venues } = data
   const title = `Soft Play in ${meta.name}: ${venues.length} Indoor Play Centres (${new Date().getFullYear()})`
   const { summary } = buildAreaContent(meta.name, venues)
+  // An area with a hand-written guide (lib/londonAreaGuides.ts) describes itself
+  // in its first section; strip the `[label](/path)` links for the meta tag.
+  const guide = getLondonAreaGuide(area)
+  const descriptionSource = guide ? guide.sections[0].paragraphs[0].replace(/\[([^\]]+)\]\(\/[^)]*\)/g, '$1') : summary
+  const summaryText = descriptionSource.length > 155 ? `${descriptionSource.slice(0, 152).replace(/\s+\S*$/, '')}…` : descriptionSource
   const url = `${BASE}${londonAreaPath(area)}`
   return {
     title: { absolute: title },
-    description: summary.length > 155 ? `${summary.slice(0, 152).replace(/\s+\S*$/, '')}…` : summary,
+    description: summaryText,
     alternates: { canonical: url },
-    openGraph: { title, description: summary, url, type: 'website', siteName: 'Soft Play Near Me' },
+    openGraph: { title, description: descriptionSource, url, type: 'website', siteName: 'Soft Play Near Me' },
   }
 }
 
@@ -57,7 +64,11 @@ export default async function LondonAreaPage({ params }: PageProps) {
   const data = await load(city, area)
   if (!data) notFound()
   const { meta, venues } = data
-  const { summary, faqs } = buildAreaContent(meta.name, venues)
+  // An area with a hand-written guide (lib/londonAreaGuides.ts) renders it with
+  // the guide's own FAQs; anything else falls back to the generated content.
+  const guide = getLondonAreaGuide(area)
+  const { summary, faqs: generatedFaqs } = buildAreaContent(meta.name, venues)
+  const faqs = guide ? guide.faqs : generatedFaqs
   const others = (await getLondonAreaHubs()).filter((a) => a.slug !== area)
   const url = `${BASE}${londonAreaPath(area)}`
 
@@ -89,6 +100,8 @@ export default async function LondonAreaPage({ params }: PageProps) {
               <VenueCard key={v.slug} venue={{ ...v, citySlug: 'london', price_from: v.price_from, price_to: v.price_to }} />
             ))}
           </div>
+
+          {guide ? <HubGuide guide={guide} cityName={meta.name} /> : null}
 
           <section aria-labelledby="area-faq-heading" className="mt-12">
             <h2 id="area-faq-heading" className="text-xl font-semibold mb-6">Frequently Asked Questions</h2>
