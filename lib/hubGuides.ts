@@ -58,7 +58,12 @@ export interface HubGuide {
   nearTowns?: { name: string; lat: number; lng: number }[]
 }
 
-export const MAX_FAQS = 7
+/**
+ * Max FAQs on a hub page. 9 fits the largest guides: 7 of the guide's own questions
+ * plus the 2 generic questions it keeps ("How many…", "best rated"). Was 7, which
+ * silently dropped the guide's last 1–2 questions on 19 hubs (Dec 2026).
+ */
+export const MAX_FAQS = 9
 
 /** Prices quoted below were read from each venue's own website on this date. */
 export const PRICES_ON = '27 October 2026'
@@ -2712,13 +2717,18 @@ export function buildGuideTitle(name: string, total: number, year: number): stri
 
 /**
  * A guide hub's FAQ: the generic data questions it keeps (keepGenericFaqs), then its own.
- * Without keepGenericFaqs, the generic list fills the room the guide's FAQs leave. Capped at MAX_FAQS.
+ * The guide's own questions always render in full; the kept generics fill whatever room
+ * is left up to MAX_FAQS. Without keepGenericFaqs, the generic list fills the room the
+ * guide's FAQs leave, as before. Previously the kept generics were not capped to the
+ * room left, so with 2 generics + 7 own questions the last 2 own questions were cut
+ * off by the final slice and never appeared on the page.
  */
 export function composeGuideFaqs(guide: HubGuide, generic: Faq[]): Faq[] {
   const hasParty = guide.faqs.some((f) => /part(y|ies)/i.test(f.question))
+  const room = Math.max(0, MAX_FAQS - guide.faqs.length)
   const kept = guide.keepGenericFaqs
-    ? generic.filter((f) => guide.keepGenericFaqs!.some((re) => re.test(f.question)))
-    : generic.filter((f) => !(hasParty && /birthday party/i.test(f.question))).slice(0, Math.max(0, MAX_FAQS - guide.faqs.length))
+    ? generic.filter((f) => guide.keepGenericFaqs!.some((re) => re.test(f.question))).slice(0, room)
+    : generic.filter((f) => !(hasParty && /birthday party/i.test(f.question))).slice(0, room)
   return [...kept, ...guide.faqs].slice(0, MAX_FAQS)
 }
 
