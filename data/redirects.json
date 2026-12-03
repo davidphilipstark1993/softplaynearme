@@ -56,7 +56,7 @@
   },
   {
     "source": "/soft-play/blackpool/wacky-world-inflatable-park-blackpool",
-    "destination": "/soft-play/bolton/wacky-world-inflatable-park",
+    "destination": "/soft-play/preston/wacky-world-inflatable-park",
     "permanent": true
   },
   {
@@ -2081,7 +2081,7 @@
   },
   {
     "source": "/soft-play/bolton/wacky-world-inflatable-park-bolton",
-    "destination": "/soft-play/bolton/wacky-world-inflatable-park",
+    "destination": "/soft-play/preston/wacky-world-inflatable-park",
     "permanent": true
   },
   {
@@ -4271,7 +4271,7 @@
   },
   {
     "source": "/soft-play/bolton/wacky-world-inflatable-park-blackpool",
-    "destination": "/soft-play/bolton/wacky-world-inflatable-park",
+    "destination": "/soft-play/preston/wacky-world-inflatable-park",
     "permanent": true
   },
   {
@@ -9097,6 +9097,11 @@
   {
     "source": "/soft-play/london/area/north-west-london",
     "destination": "/soft-play/london/area/north-london",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/bolton/wacky-world-inflatable-park",
+    "destination": "/soft-play/preston/wacky-world-inflatable-park",
     "permanent": true
   }
 ]

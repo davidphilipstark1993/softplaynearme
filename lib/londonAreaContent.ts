@@ -2,7 +2,7 @@
  * Pure helpers for the London area sub-hubs (no data access, so node tests can import them).
  * See lib/londonAreaHubs.ts.
  */
-export const MIN_AREA_VENUES = 4 // West London has exactly 4 venues, so the floor is 4
+export const MIN_AREA_VENUES = 4 // West London had exactly 4 venues when this was set (6 since 3 Dec 2026)
 
 export interface AreaVenueLike {
   name: string

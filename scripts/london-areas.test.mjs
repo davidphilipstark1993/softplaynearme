@@ -25,7 +25,7 @@ test('area pages: only areas with 4+ main-list venues, nearby-town venues exclud
   for (const v of main) { const a = getLondonAreaSlug(v.postcode); if (a) counts[a] = (counts[a] ?? 0) + 1 }
   const pages = Object.entries(counts).filter(([, n]) => n >= MIN_AREA_VENUES).map(([a]) => a)
   assert.deepEqual(pages.sort(), ['east-london', 'north-london', 'south-london', 'west-london'], 'four area pages, no central / north-west / south-east / south-west')
-  assert.equal(counts['west-london'], 4, 'West London has exactly 4 venues — the MIN_AREA_VENUES floor')
+  assert.equal(counts['west-london'], 6, 'West London: 4 venues plus Finnegan\'s World and Jungle Monkeyz (added 3 Dec 2026)')
   assert.equal(counts['north-london'], 17)
   assert.equal(counts['east-london'], 14)
   assert.equal(counts['south-london'], 23)
