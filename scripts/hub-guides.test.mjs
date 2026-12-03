@@ -136,7 +136,7 @@ test('guide hubs: every link in a guide goes to a live venue, hub or blog post (
   for (const a of LONDON_AREAS) if ((counts[a.slug] ?? 0) >= MIN_AREA_VENUES) hubs.add(londonAreaPath(a.slug))
   // Portsmouth is not listed: its guide links Cubano Beach Club Waterlooville, which is live on
   // the site (Neon) but missing from data/generated/venues.json until the next data:rebuild.
-  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend']) {
+  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend', 'carlisle', 'beverley', 'bournemouth', 'plymouth']) {
     const g = getHubGuide(city)
     const text = [...g.sections.flatMap((s) => s.paragraphs), ...g.faqs.map((f) => f.answer)].join(' ')
     for (const [, href] of text.matchAll(/\]\((\/[^)]+)\)/g)) {
