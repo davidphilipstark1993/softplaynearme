@@ -152,6 +152,7 @@ export default async function DashboardPage({ params, searchParams }: DashboardP
             plan={venue.plan || 'free'}
             planStatus={venue.plan_status || 'inactive'}
             stripeCustomerId={venue.stripe_customer_id || null}
+            trialEndsAt={venue.trial_ends_at || null}
           />
         )}
 

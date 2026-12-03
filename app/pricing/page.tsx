@@ -155,7 +155,8 @@ export default function PricingPage() {
                 Save ~17%
               </span>
             </p>
-            <p className="text-xs text-slate-500 mb-4">Monthly is a rolling contract — cancel any time, no fixed term. Annual is billed once a year.</p>
+            <p className="text-sm font-semibold text-green-700 mb-1">First month free on the monthly plan</p>
+            <p className="text-xs text-slate-500 mb-4">Nothing to pay for 30 days, then £24.99 a month. Cancel before the free month ends and you pay nothing. One free month per venue. Monthly is a rolling contract with no fixed term; annual is billed once a year.</p>
             <Link
               href="/premium"
               className="block text-center bg-purple-600 hover:bg-purple-700 text-white text-sm font-semibold px-4 py-2.5 rounded-lg transition-colors"

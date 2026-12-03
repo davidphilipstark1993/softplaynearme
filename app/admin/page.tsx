@@ -2,10 +2,12 @@
 
 import { useEffect, useState, useCallback } from 'react'
 import Link from 'next/link'
-import { Mail, Users, Building2, FileCheck2, BarChart3, Megaphone, Search } from 'lucide-react'
+import { Mail, Users, Building2, FileCheck2, BarChart3, Megaphone, Search, CreditCard, MessageSquare } from 'lucide-react'
 import { AdminUnavailable } from '@/components/admin/AdminUnavailable'
 
 const SECTIONS = [
+  { href: '/admin/enquiries', label: 'Enquiries', desc: "Parents' messages to venues, to forward on", icon: MessageSquare },
+  { href: '/admin/subscribers', label: 'Subscribers', desc: 'Premium sign-ups, free months, payments and the visits each venue gets', icon: CreditCard },
   { href: '/admin/newsletter', label: 'Newsletter', desc: "This week's issue, approvals, send history", icon: Mail },
   { href: '/admin/newsletter/subscribers', label: 'Newsletter Subscribers', desc: 'Subscriber list, stats, SendGrid sync', icon: Users },
   { href: '/admin/venues', label: 'Venues & Plans', desc: 'Manage listings, plans, featured placement', icon: Building2 },

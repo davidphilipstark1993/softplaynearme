@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { getPool } from '@/lib/pool'
-import { isStripeConfigured, createPremiumCheckoutSession } from '@/lib/stripe'
+import { isStripeConfigured, createPremiumCheckoutSession, getStripe } from '@/lib/stripe'
+import { TRIAL_DAYS, checkTrialEligibility } from '@/lib/premiumTrial'
 
 /**
  * Self-serve "Upgrade to Premium" from an already-claimed venue's
@@ -47,7 +48,7 @@ export async function POST(
     }
 
     const venueResult = await client.query(
-      `SELECT id, claimed_by_owner, plan, plan_status FROM venues WHERE city_slug = $1 AND slug = $2 LIMIT 1`,
+      `SELECT id, name, postcode, claimed_by_owner, plan, plan_status FROM venues WHERE city_slug = $1 AND slug = $2 LIMIT 1`,
       [claim.city_slug, claim.venue_slug]
     )
     const venue = venueResult.rows[0]
@@ -57,9 +58,21 @@ export async function POST(
         { status: 403 }
       )
     }
-    if (venue.plan === 'premium' && venue.plan_status === 'active') {
+    if ((venue.plan === 'premium' || venue.plan === 'bespoke') && ['active', 'trialing', 'past_due'].includes(venue.plan_status)) {
       return NextResponse.json({ error: 'This venue is already on Premium.' }, { status: 400 })
     }
+
+    // First month free, monthly plan only, once per venue (lib/premiumTrial.ts). A venue that
+    // cancelled and comes back here resubscribes at the normal price.
+    const trial =
+      interval === 'month'
+        ? await checkTrialEligibility(client, getStripe(), {
+            email: claim.email,
+            venueId: venue.id,
+            venueName: venue.name,
+            postcode: venue.postcode,
+          })
+        : { eligible: false, reason: 'annual plan' }
 
     const session = await createPremiumCheckoutSession({
       email: claim.email,
@@ -67,13 +80,19 @@ export async function POST(
       claimId: claim.id,
       accessToken: claim.access_token,
       interval,
+      trialDays: trial.eligible ? TRIAL_DAYS : 0,
     })
+
+    await client.query(
+      `UPDATE venue_claims SET trial_offered = $1, trial_refused_reason = $2 WHERE id = $3`,
+      [trial.eligible, trial.eligible ? null : trial.reason, claim.id]
+    )
 
     if (!session.url) {
       throw new Error('Stripe did not return a Checkout URL')
     }
 
-    return NextResponse.json({ url: session.url })
+    return NextResponse.json({ url: session.url, freeMonth: trial.eligible })
   } catch (err) {
     console.error('[dashboard/checkout] API error:', err)
     return NextResponse.json(

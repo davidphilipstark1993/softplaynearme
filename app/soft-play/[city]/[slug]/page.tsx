@@ -37,6 +37,7 @@ import { VenueMap } from '@/components/venue/VenueMap'
 import { FacilitiesGrid, FacilitiesBadges } from '@/components/venue/FacilitiesGrid'
 import { SpecialSessions } from '@/components/venue/SpecialSessions'
 import { CTAButtons } from '@/components/venue/CTAButtons'
+import { VisitBeacon } from '@/components/venue/VisitBeacon'
 import { EnquiryForm } from '@/components/venue/EnquiryForm'
 import { ReportIssueLink } from '@/components/venue/ReportIssueLink'
 import { AdSlot } from '@/components/ads/AdSlot'
@@ -899,6 +900,7 @@ export default async function VenuePage({ params }: PageProps) {
                 )}
               </div>
               <div className="flex-shrink-0">
+                {typeof venue.id === 'number' && <VisitBeacon venueId={venue.id} />}
                 <CTAButtons
                   venueId={typeof venue.id === 'number' ? venue.id : undefined}
                   name={venue.name}

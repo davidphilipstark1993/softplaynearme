@@ -11,11 +11,12 @@ export const metadata: Metadata = {
 }
 
 interface PremiumSuccessPageProps {
-  searchParams: Promise<{ token?: string; session_id?: string; interval?: string }>
+  searchParams: Promise<{ token?: string; session_id?: string; interval?: string; trial?: string }>
 }
 
 export default async function PremiumSuccessPage({ searchParams }: PremiumSuccessPageProps) {
-  const { token, session_id, interval } = await searchParams
+  const { token, session_id, interval, trial } = await searchParams
+  const freeMonth = trial === '1'
   const dashboardUrl = token ? `/dashboard/${token}` : '/dashboard'
   const billingInterval = interval === 'year' ? 'year' : 'month'
 
@@ -24,7 +25,7 @@ export default async function PremiumSuccessPage({ searchParams }: PremiumSucces
       <Header />
       <PurchaseTracking
         sessionId={session_id}
-        value={billingInterval === 'year' ? 249 : 24.99}
+        value={freeMonth ? 0 : billingInterval === 'year' ? 249 : 24.99}
         interval={billingInterval}
       />
 
@@ -34,8 +35,9 @@ export default async function PremiumSuccessPage({ searchParams }: PremiumSucces
         </div>
         <h1 className="text-3xl font-bold text-slate-900 mb-3">Direct Debit set up 🎉</h1>
         <p className="text-slate-600 text-lg mb-6">
-          Thanks — Stripe has your Direct Debit mandate. We&apos;re finalising your Premium subscription now;
-          this usually takes a minute or two.
+          Thanks — Stripe has your Direct Debit mandate.{' '}
+          {freeMonth && <>Your first month is free: nothing is taken for 30 days, and we&apos;ll email you 3 days before the first payment. </>}
+          We&apos;re finalising your Premium subscription now; this usually takes a minute or two.
         </p>
         <p className="text-sm text-slate-500 flex items-center justify-center gap-1.5 mb-10">
           <Mail className="w-3.5 h-3.5" />

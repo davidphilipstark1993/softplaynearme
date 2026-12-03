@@ -12,6 +12,8 @@ interface PlanCardProps {
   plan: Plan
   planStatus: PlanStatus
   stripeCustomerId?: string | null
+  /** Set while the venue is in its free month. */
+  trialEndsAt?: string | null
 }
 
 const PLAN_STYLES: Record<Plan, string> = {
@@ -24,12 +26,17 @@ function gtag(...args: unknown[]) {
   ;(window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.(...args)
 }
 
-export function PlanCard({ token, venueId, plan, planStatus, stripeCustomerId }: PlanCardProps) {
+export function PlanCard({ token, venueId, plan, planStatus, stripeCustomerId, trialEndsAt }: PlanCardProps) {
   const [interval, setIntervalValue] = useState<'month' | 'year'>('month')
   const [checkingOut, setCheckingOut] = useState(false)
   const [requestingBespoke, setRequestingBespoke] = useState(false)
   const [openingPortal, setOpeningPortal] = useState(false)
   const isActive = (plan === 'premium' || plan === 'bespoke') && (planStatus === 'active' || planStatus === 'trialing')
+  // A cancelled or lapsed plan can be restarted from here, like a free one.
+  const canUpgrade = plan === 'free' || planStatus === 'cancelled' || planStatus === 'inactive'
+  const trialEnd = planStatus === 'trialing' && trialEndsAt
+    ? new Date(trialEndsAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
+    : null
 
   async function startPremiumCheckout() {
     setCheckingOut(true)
@@ -102,11 +109,12 @@ export function PlanCard({ token, venueId, plan, planStatus, stripeCustomerId }:
         </span>
       </div>
 
-      {plan === 'free' ? (
+      {canUpgrade ? (
         <>
           <p className="text-sm text-slate-500 mt-1 mb-4">
-            You&apos;re on the Free plan — free forever. Upgrade for featured placement,
-            extra photos, and lead notifications straight to your inbox.
+            {plan === 'free'
+              ? "You're on the Free plan — free forever. Upgrade for featured placement, extra photos, and lead notifications straight to your inbox."
+              : `Your ${PLAN_LABELS[plan]} plan has ended and your listing is on the free plan. You can restart Premium any time.`}
           </p>
 
           <div className="inline-flex items-center rounded-lg border border-slate-200 p-0.5 mb-3 text-sm">
@@ -146,15 +154,24 @@ export function PlanCard({ token, venueId, plan, planStatus, stripeCustomerId }:
               Compare plans
             </Link>
           </div>
+          {interval === 'month' && (
+            <p className="text-xs text-slate-500 mt-3">
+              First month free if your venue hasn&apos;t had one before — Stripe shows it on the next page. Cancel during the free month and you pay nothing.
+            </p>
+          )}
         </>
       ) : (
         <>
           <p className="text-sm text-slate-500 mt-1 mb-3">
-            {isActive
+            {trialEnd
+              ? `You're on your free month of ${PLAN_LABELS[plan]}. It ends on ${trialEnd}, then it's £24.99 a month by Direct Debit. Cancel before then and you won't pay anything.`
+              : isActive
               ? `You're on ${PLAN_LABELS[plan]} — thanks for supporting the directory. Questions about your plan? Reply to any of our emails.`
+              : planStatus === 'past_due'
+              ? `Your last Direct Debit payment didn't go through, so ${PLAN_LABELS[plan]} features are paused until it does. Check your bank details in billing.`
               : `Your ${PLAN_LABELS[plan]} plan is ${planStatus}. Contact us if this doesn't look right.`}
           </p>
-          {isActive && plan === 'premium' && stripeCustomerId && (
+          {(isActive || planStatus === 'past_due') && plan === 'premium' && stripeCustomerId && (
             <button
               onClick={openBillingPortal}
               disabled={openingPortal}
