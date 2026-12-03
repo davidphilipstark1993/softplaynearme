@@ -68,7 +68,7 @@
   {
     "name": "Barnsley",
     "slug": "barnsley",
-    "venueCount": 16,
+    "venueCount": 15,
     "avgRating": "4.4"
   },
   {
@@ -146,7 +146,7 @@
   {
     "name": "Bolton",
     "slug": "bolton",
-    "venueCount": 13,
+    "venueCount": 12,
     "avgRating": "4.3"
   },
   {
@@ -158,7 +158,7 @@
   {
     "name": "Bradford",
     "slug": "bradford",
-    "venueCount": 14,
+    "venueCount": 15,
     "avgRating": "4.4"
   },
   {
@@ -237,13 +237,13 @@
     "name": "Castleford",
     "slug": "castleford",
     "venueCount": 4,
-    "avgRating": "4.2"
+    "avgRating": "4.3"
   },
   {
     "name": "Cheltenham",
     "slug": "cheltenham",
     "venueCount": 2,
-    "avgRating": "4.2"
+    "avgRating": "4.3"
   },
   {
     "name": "Chester",
@@ -302,7 +302,7 @@
   {
     "name": "Coventry",
     "slug": "coventry",
-    "venueCount": 4,
+    "venueCount": 5,
     "avgRating": "4.7"
   },
   {
@@ -584,7 +584,7 @@
   {
     "name": "Huddersfield",
     "slug": "huddersfield",
-    "venueCount": 16,
+    "venueCount": 15,
     "avgRating": "4.4"
   },
   {
@@ -638,8 +638,8 @@
   {
     "name": "Leicester",
     "slug": "leicester",
-    "venueCount": 24,
-    "avgRating": "4.3"
+    "venueCount": 21,
+    "avgRating": "4.4"
   },
   {
     "name": "Lewes",
@@ -650,7 +650,7 @@
   {
     "name": "Lincoln",
     "slug": "lincoln",
-    "venueCount": 12,
+    "venueCount": 10,
     "avgRating": "4.4"
   },
   {
@@ -680,7 +680,7 @@
   {
     "name": "London",
     "slug": "london",
-    "venueCount": 60,
+    "venueCount": 62,
     "avgRating": "4.4"
   },
   {
@@ -770,7 +770,7 @@
   {
     "name": "Norwich",
     "slug": "norwich",
-    "venueCount": 25,
+    "venueCount": 24,
     "avgRating": "4.4"
   },
   {
@@ -1065,7 +1065,7 @@
     "name": "Tamworth",
     "slug": "tamworth",
     "venueCount": 4,
-    "avgRating": "3.9"
+    "avgRating": "3.8"
   },
   {
     "name": "Taunton",
