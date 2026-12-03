@@ -67,8 +67,8 @@ export const HOURS_ON = '16 November 2026'
 
 const GUIDES: Record<string, HubGuide> = {
   worthing: {
-    contentUpdated: '2026-11-16',
-    keepGenericFaqs: [/^How many soft play/, /^How much does soft play cost/],
+    contentUpdated: '2026-12-03',
+    keepGenericFaqs: [/^How many soft play/],
     nearbyHubs: [
       { slug: 'brighton', label: 'Brighton & Hove' },
       { slug: 'bognor-regis', label: 'Bognor Regis' },
@@ -79,6 +79,12 @@ const GUIDES: Record<string, HubGuide> = {
         paragraphs: [
           "Worthing's soft play is independent and community-run rather than big chains, and it is spread along the coast rather than in the town centre. In Worthing itself we list [Hope Hive](/soft-play/worthing/hope-hive) on St Dunstan's Road and [The Lighthouse](/soft-play/worthing/the-lighthouse-soft-play-and-cafe) on South Farm Road; [Space Station](/soft-play/worthing/space-station-soft-play-ltd) is a few minutes east in Lancing, and [The Little Play Village](/soft-play/worthing/the-little-play-village), a ticketed role-play village, is in Goring-by-Sea.",
           "The two biggest venues are just outside the town and are listed under nearby towns below: [Out of Bounds](/soft-play/worthing/out-of-bounds) in Angmering and [Harbour Park](/soft-play/worthing/harbour-park-indoor-soft-play) in Littlehampton. [Flying Fortress](/soft-play/bognor-regis/flying-fortress) at Ford, further west, is listed under [soft play in Bognor Regis](/soft-play/bognor-regis).",
+        ],
+      },
+      {
+        heading: 'Prices: the cheapest soft play in Worthing',
+        paragraphs: [
+          `The cheapest is [The Lighthouse](/soft-play/worthing/the-lighthouse-soft-play-and-cafe) in Worthing itself: £1 for 0–9 months, £2 for 9 months to 2 years and £5 for 3–10 years. [Space Station](/soft-play/worthing/space-station-soft-play-ltd) in Lancing charges by age — £3.95 for 0–6 months (free with a paying sibling), £4.95 for 7–11 months, £7.95 for 1–3 years and £8.95 for 4–12 years, with adults £1.50 — for sessions of 1 hour 45 minutes. [Harbour Park](/soft-play/worthing/harbour-park-indoor-soft-play) in Littlehampton charges £2 for its baby soft play (0–18 months), £5 for Toddler Town (19 months–4 years) and £6.75 for its Under the Sea soft play (5–9 years). Out of Bounds in Angmering does not publish a standalone soft play price; its Indoor Day Ticket is £30 per person (ages 4+) and includes soft play entry. We could not find published prices for Hope Hive or The Little Play Village, so check with them directly. Prices as published by each venue on 3 December 2026; check before you travel.`,
         ],
       },
       {
@@ -120,9 +126,14 @@ const GUIDES: Record<string, HubGuide> = {
           "For babies, Harbour Park in Littlehampton has a separate baby soft play for 0–18 months, and The Lighthouse in Worthing lists entry prices from birth. Space Station in Lancing is for ages 0–12 and runs timed sessions, and Out of Bounds in Angmering runs a pre-school Climb 'n' Soft Play session.",
       },
       {
+        question: 'How much does soft play cost in Worthing?',
+        answer:
+          "The Lighthouse in Worthing is cheapest: £1 for 0–9 months, £2 for 9 months to 2 years and £5 for 3–10 years. Space Station in Lancing charges £3.95–£8.95 by age (adults £1.50), and Harbour Park in Littlehampton £2 for babies, £5 for toddlers and £6.75 for 5–9 year olds. Out of Bounds does not publish a standalone soft play price. Prices as published by each venue on 3 December 2026.",
+      },
+      {
         question: 'Is any soft play near Worthing open late?',
         answer:
-          `Out of Bounds in Angmering is the latest we list: until 8pm on Fridays and Saturdays (6pm other days, closed Mondays). Harbour Park in Littlehampton is open until 7pm on Mondays and 6pm the rest of the week. In Worthing and Lancing, Space Station closes at 5:15pm (3:15pm Monday to Wednesday), The Lighthouse at 5pm at the latest, and Hope Hive closes by 1:30pm. Hours as listed on ${HOURS_ON}; they change in school holidays, so check before you go.`,
+          `Out of Bounds in Angmering is the latest we list: until 8pm on Fridays and Saturdays (6pm other days, closed on Mondays in term time). Harbour Park in Littlehampton is open until 7pm on Mondays and 6pm the rest of the week. In Worthing and Lancing, Space Station closes at 5:15pm (3:15pm Monday to Wednesday), The Lighthouse at 5pm at the latest, and Hope Hive closes by 1:30pm. Hours as listed on ${HOURS_ON}; they change in school holidays, so check before you go.`,
       },
       {
         question: 'Is there SEN-friendly soft play in Worthing?',
@@ -143,7 +154,7 @@ const GUIDES: Record<string, HubGuide> = {
   },
 
   brighton: {
-    contentUpdated: '2026-11-16',
+    contentUpdated: '2026-12-03',
     areaName: 'Brighton & Hove',
     keepGenericFaqs: [/^How many soft play/],
     nearTowns: [{ name: 'Peacehaven', lat: 50.7934, lng: -0.0045 }],
@@ -162,7 +173,7 @@ const GUIDES: Record<string, HubGuide> = {
       {
         heading: 'Prices: the cheapest soft play in Brighton',
         paragraphs: [
-          `The community sessions are the cheapest: Hangleton Community Centre lists soft play from 9:30am to 2pm, Monday to Friday, at £2 per family; Old Boat Corner lists Tuesday and Wednesday mornings (9:30am–12pm) at £3.50; and King Alfred Leisure Centre lists Tuesday (9am–12:30pm) and Friday sessions from £5.25 for one child. Of the centres, Palace Play charges £6.50 under 0.9m and £9 over 0.9m for all day (nobody over 1.5m), and Funplex charges £7.45 in term time and £9.95 at peak times (weekends, inset days and school holidays), plus £2.25 per adult. Prices as published by each venue on ${PRICES_ON}; check before you travel.`,
+          `The community sessions are the cheapest: Hangleton Community Centre lists soft play from 9:30am to 2pm, Monday to Friday, at £2 per family; Old Boat Corner lists Tuesday and Wednesday mornings (9:30am–12pm) at £3.50; and King Alfred Leisure Centre lists Tuesday (9am–12:30pm) and Friday sessions from £5.25 for one child. Of the centres, Palace Play charges £6.50 under 0.9m and £9 over 0.9m for all day (nobody over 1.5m), and Funplex charges £7.45 in term time and £9.95 at peak times (weekends, inset days and school holidays), plus £2.25 per adult. [Level Up](/soft-play/brighton/level-up-soft-play) at Withdean charges £1.20 for under-1s, £5.70 for 1–2 year olds and £6.70 for 3–12 year olds, with adults free. Other prices as published by each venue on ${PRICES_ON}; Level Up checked 3 December 2026; check before you travel.`,
         ],
       },
       {
@@ -201,7 +212,7 @@ const GUIDES: Record<string, HubGuide> = {
       {
         question: "What's the cheapest soft play in Brighton?",
         answer:
-          `The weekly community sessions: Hangleton Community Centre in Hove at £2 per family (Monday to Friday, 9:30am–2pm), Old Boat Corner in Hollingbury at £3.50 (Tuesday and Wednesday mornings) and King Alfred Leisure Centre from £5.25 for one child. Of the soft play centres, Palace Play starts at £6.50 for under-0.9m children and Funplex at £7.45 in term time. Prices as published on ${PRICES_ON}.`,
+          `The weekly community sessions: Hangleton Community Centre in Hove at £2 per family (Monday to Friday, 9:30am–2pm), Old Boat Corner in Hollingbury at £3.50 (Tuesday and Wednesday mornings) and King Alfred Leisure Centre from £5.25 for one child. Of the soft play centres, Level Up at Withdean charges from £1.20 for under-1s, Palace Play starts at £6.50 for under-0.9m children and Funplex at £7.45 in term time. Prices as published on ${PRICES_ON}; Level Up checked 3 December 2026.`,
       },
       {
         question: 'Which soft play in Brighton is best for toddlers?',
