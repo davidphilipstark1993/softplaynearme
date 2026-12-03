@@ -33,7 +33,7 @@ export default function TermsPage() {
         <h1 className="text-3xl font-bold mb-8">Terms of Use</h1>
 
         <div className="prose prose-slate max-w-none space-y-6 text-slate-600">
-          <p className="text-sm text-slate-500">Last updated: 3 December 2026</p>
+          <p className="text-sm text-slate-500">Last updated: 4 December 2026</p>
 
           <h2 className={H2}>About these terms</h2>
           <p>
@@ -82,6 +82,7 @@ export default function TermsPage() {
             <li><strong>One free month per venue:</strong> each venue can have one free month, once. You won&apos;t be offered it if the venue, its premises, your email address or your bank account has already had a free month or a Premium subscription with us, including after cancelling and signing up again. If we find this only after sign-up, for example because the bank account was used for a free month for the same premises, the free month ends straight away and the monthly plan starts at the normal price. We tell you by email if that happens, and you can cancel at any time.</li>
             <li><strong>Annual plan:</strong> billed once a year in advance and renews each year until you cancel.</li>
             <li><strong>Cancelling:</strong> cancel any time from your owner dashboard, or by emailing {EMAIL}. Cancellation stops the next payment; Premium stays on until the end of the period you have already paid for. We don&apos;t refund part-used months or years, except where the law requires it or as set out below.</li>
+            <li><strong>30-day money-back guarantee:</strong> if you&apos;re not happy with Premium, email {EMAIL} within 30 days of your first payment and we&apos;ll refund that payment in full, no questions asked. On the monthly plan your first payment is the one taken when your free month ends; on the annual plan it is your first annual payment. We cancel the subscription when we refund it, and your listing goes back to the free plan. The guarantee covers the first payment of each venue&apos;s first Premium subscription only, not later payments or a later subscription after cancelling.</li>
             <li><strong>Failed payments:</strong> if a Direct Debit fails, Premium features are paused until the payment goes through. If it can&apos;t be collected, the subscription ends.</li>
             <li><strong>If we end it:</strong> we may end Premium if your listing breaks these terms. If we stop offering Premium, or end yours for any other reason, we will refund the unused part of any period you have paid for.</li>
             <li>When Premium ends, your listing goes back to the free plan. It is not removed.</li>
@@ -89,7 +90,7 @@ export default function TermsPage() {
 
           <h2 className={H2}>6. Bespoke plans</h2>
           <p>
-            Bespoke plans are agreed individually. The price, what is included, the term and how to cancel are set out in the written quote you accept, and that quote takes priority over these terms where they differ.
+            Bespoke plans are agreed individually. The price, what is included, the term and how to cancel are set out in the written quote you accept, and that quote takes priority over these terms where they differ. Unless the quote says otherwise, the 30-day money-back guarantee in section 5 also applies to the first payment of a Bespoke plan.
           </p>
 
           <h2 className={H2}>7. Our content</h2>
