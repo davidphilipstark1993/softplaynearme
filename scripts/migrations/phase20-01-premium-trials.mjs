@@ -1,5 +1,6 @@
 // Phase 20-01: schema for "first month free" Premium trials, the once-per-venue checks
-// (lib/premiumTrial.ts), and real visitor tracking for the /admin/subscribers report.
+// (lib/premiumTrial.ts), real visitor tracking for the /admin/subscribers report, and the
+// forwarded flag for /admin/enquiries.
 // Additive only (new table, new nullable columns); safe to run before the code deploys.
 //
 //   node scripts/migrations/phase20-01-premium-trials.mjs            # dry run: prints the SQL
@@ -8,6 +9,7 @@
 //       ALTER TABLE venue_claims DROP COLUMN trial_offered, DROP COLUMN trial_refused_reason,
 //         DROP COLUMN subscription_status, DROP COLUMN trial_ends_at;
 //       ALTER TABLE venue_page_events DROP COLUMN source;
+//       ALTER TABLE venue_enquiries DROP COLUMN forwarded_at;
 import { getPool, EXECUTE } from './_lib.mjs'
 
 export const SQL = [
@@ -42,6 +44,8 @@ export const SQL = [
   // visits from components/venue/VisitBeacon.tsx, with where the visitor came from.
   `ALTER TABLE venue_page_events ADD COLUMN IF NOT EXISTS source VARCHAR(20)`,
   `CREATE INDEX IF NOT EXISTS idx_venue_page_events_type_venue_date ON venue_page_events(event_type, venue_id, created_at)`,
+  // /admin/enquiries: when the admin passed a parent's message on to the venue.
+  `ALTER TABLE venue_enquiries ADD COLUMN IF NOT EXISTS forwarded_at TIMESTAMPTZ`,
 ]
 
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split('/').pop())) {
