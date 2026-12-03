@@ -138,9 +138,10 @@ export const sussexPosts: BlogPost[] = [
 
 <h2>Near Brighton</h2>
 <ul>
+  <li>${v(HUB_B, 'level-up-soft-play', 'Level Up')} (Withdean) has a sensory toddler zone for ages 0–3, and ${v(HUB_B, 'funplex', 'Funplex')} has a two-level toddler area.</li>
   <li>${v(HUB_B, 'the-doves-play-barn', 'The Doves Play Barn')} (Furner's Green, near Uckfield) describes a toddler-safe area alongside hidden spaces, rope bridges and slides, with a café.</li>
 </ul>
-<p>We couldn't read toddler details for the soft play centres inside Brighton and Hove, so we don't make claims about them; see ${link(HUB_B, 'soft play in Brighton')} and check with the venue.</p>
+<p>See ${link(HUB_B, 'soft play in Brighton')} for the full list of centres and sessions.</p>
 
 <p>More: ${link(HUB_W, 'soft play in Worthing')} · ${link('/blog/best-soft-play-in-worthing', 'Worthing soft play guide')} · ${link(HUB_B, 'soft play in Brighton')}.</p>
 
