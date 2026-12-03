@@ -44,6 +44,8 @@ const ROWS: { label: string; free: boolean | string; premium: boolean | string; 
   { label: 'Homepage & sponsored ad slots', free: false, premium: false, bespoke: true },
   { label: 'Monthly performance report', free: false, premium: false, bespoke: true },
   { label: 'Dedicated support', free: false, premium: false, bespoke: true },
+  { label: 'First month free', free: false, premium: true, bespoke: true },
+  { label: '30-day money-back guarantee', free: false, premium: true, bespoke: true },
 ]
 
 function Cell({ value }: { value: boolean | string }) {
@@ -73,6 +75,54 @@ export default function PricingPage() {
 
       <main id="main-content" className="max-w-5xl mx-auto px-4 py-10 sm:py-14">
 
+        {/* Founding Featured Venue offer */}
+        <section className="bg-white rounded-2xl border-2 border-amber-300 p-6 sm:p-8 mb-12">
+          <div className="flex items-center gap-2 mb-2">
+            <Sparkles className="w-5 h-5 text-amber-600" />
+            <h2 className="font-bold text-xl text-slate-900">Founding Featured Venue</h2>
+          </div>
+          <p className="text-slate-700 mb-5">
+            Be one of the first 3 featured venues in your city. Founding venues get
+            Premium at £24.99/mo, locked forever — and your first month is free.
+          </p>
+          <ul className="grid gap-2.5 sm:grid-cols-2 text-sm text-slate-700 mb-5">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0" />
+              Only 3 featured spots per city
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0" />
+              First month free
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0" />
+              30-day money-back guarantee, no questions asked
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0" />
+              Price locked at £24.99/mo forever
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0" />
+              Done-for-you setup — we write your listing and add your photos
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0" />
+              Live within 48 hours of saying yes
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="w-5 h-5 text-green-600 shrink-0" />
+              Cancel anytime, no fixed term
+            </li>
+          </ul>
+          <Link
+            href="/premium"
+            className="inline-block bg-amber-600 hover:bg-amber-700 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition-colors"
+          >
+            Claim a founding spot
+          </Link>
+        </section>
+
         {/* Plan cards */}
         <div className="grid gap-6 sm:grid-cols-3 mb-12">
           <div className="bg-white rounded-2xl border border-slate-200 p-6">
@@ -90,6 +140,9 @@ export default function PricingPage() {
           <div className="bg-white rounded-2xl border-2 border-purple-300 p-6 relative shadow-md">
             <span className="absolute -top-3 left-6 bg-purple-600 text-white text-xs font-semibold px-3 py-1 rounded-full">
               Most popular
+            </span>
+            <span className="absolute -top-3 right-6 bg-amber-500 text-white text-xs font-semibold px-3 py-1 rounded-full">
+              Founding offer
             </span>
             <div className="flex items-center gap-2 mb-1">
               <Sparkles className="w-4 h-4 text-purple-600" />

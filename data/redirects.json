@@ -6081,7 +6081,7 @@
   },
   {
     "source": "/soft-play/halifax/the-magical-forest-playgym-halifax",
-    "destination": "/soft-play/huddersfield/the-magical-forest-playgym",
+    "destination": "/soft-play/huddersfield/happy-adventures-play-village",
     "permanent": true
   },
   {
@@ -9102,6 +9102,16 @@
   {
     "source": "/soft-play/bolton/wacky-world-inflatable-park",
     "destination": "/soft-play/preston/wacky-world-inflatable-park",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/leicester/what-a-goal-leicester",
+    "destination": "/soft-play/leicester/rascal-ranch-leicester",
+    "permanent": true
+  },
+  {
+    "source": "/soft-play/huddersfield/the-magical-forest-playgym",
+    "destination": "/soft-play/huddersfield/happy-adventures-play-village",
     "permanent": true
   }
 ]
