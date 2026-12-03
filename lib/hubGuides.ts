@@ -1128,11 +1128,35 @@ const GUIDES: Record<string, HubGuide> = {
     ],
   },
   norwich: {
-    // From our listings (Google Places names, types and postcodes; council areas and wards from
-    // postcodes.io), checked 25 November 2026. No prices are held, so none are quoted.
-    // Title kept: Norwich has a "near me" override from the 12 Nov title comparison.
-    kind: 'listings',
-    contentUpdated: '2026-11-25',
+    // Prices, hours, ages, toddler/SEN/party details read from each venue's own
+    // website on 3 December 2026 (see verification notes). No published general
+    // admission price could be found for Hyper Centre, Little Stars Norfolk or
+    // Townies, and Planet Zoom's prices are dynamic via its booking system, so
+    // none is quoted for them. Explorers' £16 party price comes from a listings
+    // site, not its own website, and is flagged [VERIFY]. Tots Town's own pages
+    // disagree on the child price (£8.95 on its times & prices page, £7.95 on one
+    // booking page); £8.95 is quoted. Gravity's own site now lists Open Jump at
+    // £15 and SEN at £8, higher than older prices still shown on third-party
+    // sites. Hyper Centre's own site shows 9am–5pm while third-party listings
+    // say Monday closed and 9am–3pm on weekdays; no hours are quoted for it.
+    // Bishy Barnabees is a soft play hire business for weddings and events, not
+    // a drop-in centre, so it is not named as a venue. Adventure Island Play
+    // Park's domain now serves gambling spam, so it is not named or linked.
+    // Funfort Kids Play Area is listed at the same Salhouse Road address as The
+    // Racecourse pub's soft play and is not named as a separate venue [VERIFY].
+    // Stompers, JR's Bowling & American Diner and Rossis Leisure are the same
+    // North Walsham site (JR's Stomp Dine Strike), named once as Stompers.
+    // Namco Funscape, MB's Amusements, Richardson's Family Entertainment
+    // Centres, Strikes Bowl and the Haven Caister holiday park are arcades,
+    // bowling or holiday parks with no soft play of their own and are not named
+    // as venues, and the leisure centres (Dereham, Wymondham, Long Stratton,
+    // Burgh Hall, Marina) are not named as soft play venues either. Dinomite is
+    // the indoor soft play inside ROARR! dinosaur park, named as a day out only.
+    // The Wonder Wood is in Watton (IP25), not Norwich. Pettitts is seasonal:
+    // its 2026 season ended 1 November 2026. Title kept: Norwich has a "near
+    // me" override from the 12 Nov title comparison.
+    verifiedOn: '3 December 2026',
+    contentUpdated: '2026-12-03',
     keepGeneratedTitle: true,
     keepGenericFaqs: [/^How many soft play/, /best rated/],
     nearbyHubs: [
@@ -1143,48 +1167,83 @@ const GUIDES: Record<string, HubGuide> = {
       {
         heading: 'Soft play in Norwich: where it is',
         paragraphs: [
-          "In Norwich itself, [Explorers Soft Play](/soft-play/norwich/explorers-soft-play) is at the YMCA on Aylsham Road (NR3) and [Ragged Rascals](/soft-play/norwich/ragged-rascals) at Harford Community Centre (NR4). [Gravity Active](/soft-play/norwich/gravity-active-norwich) is at Riverside (NR1) and [High Altitude Trampoline Park](/soft-play/norwich/high-altitude-trampoline-park) is on Whiffler Road (NR3). Just outside the city are [Hyper Centre Soft Play](/soft-play/norwich/hyper-centre-soft-play) at Horsford (NR10), [The Playbarn](/soft-play/norwich/the-playbarn) near Poringland (NR14), [Tots Town](/soft-play/norwich/tots-town-childrens-roleplay-centre), a role-play centre in Hethersett (NR9), and [Jump For Joy](/soft-play/norwich/jump-for-joy-norwich) to the north-east (NR13).",
-          "This page also covers the rest of Norfolk and the Suffolk border. Wymondham has [Jolly Junction](/soft-play/norwich/jolly-junction-soft-play-centre) and [Little Stars Norfolk](/soft-play/norwich/little-stars-norfolk), Dereham has [Planet Zoom](/soft-play/norwich/planet-zoom), North Walsham has [Stompers](/soft-play/norwich/stompers), and near Fakenham, [Hootz House](/soft-play/norwich/hootz-house) is at [Pensthorpe](/soft-play/norwich/pensthorpe). On the coast, [Neon Adventure Park](/soft-play/norwich/neon-adventure-park-softplay) and [Jump Warehouse](/soft-play/norwich/jump-warehouse-great-yamouth-norwich) are in Great Yarmouth. Over the border in Suffolk, Lowestoft has [Dinky Town](/soft-play/norwich/dinky-town) at Oulton Broad and [Adventure Island Play Park](/soft-play/norwich/adventure-island-play-park) at Carlton Colville, and Bungay has [Bugs Play Cafe](/soft-play/norwich/bugs-play-cafe).",
+          "In Norwich itself, [Explorers Soft Play](/soft-play/norwich/explorers-soft-play) is at the YMCA on Aylsham Road (NR3) and [Ragged Rascals](/soft-play/norwich/ragged-rascals) is at Harford Community Centre (NR4). [Gravity Active](/soft-play/norwich/gravity-active-norwich) is at Riverside (NR1) and [High Altitude Trampoline Park](/soft-play/norwich/high-altitude-trampoline-park) is on Whiffler Road (NR3). The highest-rated venues we list are [Little Stars Norfolk](/soft-play/norwich/little-stars-norfolk) at 5.0 from 23 reviews, [Bugs Play Cafe](/soft-play/norwich/bugs-play-cafe) at 4.8 from 119 and [Pensthorpe](/soft-play/norwich/pensthorpe) at 4.7 from 1,799. The most-reviewed are [Pettitts Animal Adventure Park](/soft-play/norwich/pettitts-animal-adventure-park-norwich) (4.5 from 2,326 reviews), Pensthorpe and Gravity Active (4.3 from 1,502).",
+          "Just outside the city are [Hyper Centre Soft Play](/soft-play/norwich/hyper-centre-soft-play) at Horsford (NR10), [The Playbarn](/soft-play/norwich/the-playbarn) near Poringland (NR14), [Tots Town](/soft-play/norwich/tots-town-childrens-roleplay-centre), a role-play centre in Hethersett (NR9), and [Jump For Joy](/soft-play/norwich/jump-for-joy-norwich) at Rackheath (NR13). Wymondham has [Jolly Junction](/soft-play/norwich/jolly-junction-soft-play-centre) and Little Stars Norfolk, Dereham has [Planet Zoom](/soft-play/norwich/planet-zoom) at Strikes Bowl, North Walsham has [Stompers](/soft-play/norwich/stompers), and near Fakenham, [Hootz House](/soft-play/norwich/hootz-house) is the indoor play barn at Pensthorpe. In Watton, [The Wonder Wood](/soft-play/norwich/the-wonder-wood) is on Norwich Road.",
+          "On the coast, Great Yarmouth has [Neon Adventure Park](/soft-play/norwich/neon-adventure-park-softplay) and [Jump Warehouse](/soft-play/norwich/jump-warehouse-great-yamouth-norwich), and Hemsby has [Townies Indoor Play](/soft-play/norwich/townies-indoor-play). Over the border in Suffolk, Lowestoft has [Dinky Town](/soft-play/norwich/dinky-town) at Oulton Broad, and Bungay has Bugs Play Cafe. For Ipswich, see [soft play in Ipswich](/soft-play/ipswich); for Cambridge, see [soft play in Cambridge](/soft-play/cambridge).",
         ],
       },
       {
-        heading: 'Toddlers and role play',
+        heading: 'Prices: what a session costs',
         paragraphs: [
-          "Tots Town in Hethersett is a children's role-play centre and is listed with a toddler area, which suits younger children who prefer pretend play to a big frame. Gravity Active at Riverside is also listed with a toddler area. Bugs Play Cafe in Bungay is a play café.",
+          "The cheapest play we found is at [Ragged Rascals](/soft-play/norwich/ragged-rascals): £2 per child (£1 for community card holders) for its Monday and Friday morning stay-and-play sessions. [Jump For Joy](/soft-play/norwich/jump-for-joy-norwich) is £6.50 for children aged 2–10, £3.95 for ages 6–23 months, with under-6-months free and adults £2. [Stompers](/soft-play/norwich/stompers) in North Walsham is £6.50 for ages 2–12 and £4.50 for ages 6–23 months off-peak (Monday–Friday in term time), rising to £7.50 and £5.50 at peak, with adults £1.75 off-peak and £1.95 at peak, and under-6-months free. [Explorers Soft Play](/soft-play/norwich/explorers-soft-play) is £6.75 for over-4s, £5.75 for under-4s and £3 for under-1s, with play capped at 90 minutes at peak times.",
+          "[Jolly Junction](/soft-play/norwich/jolly-junction-soft-play-centre) in Wymondham is £7.75 for children over 1 year and £1.50 for under-1s, with adults free, and its weekday Teatime Playtime deal is £8.79 including a kids meal after 3pm. [The Playbarn](/soft-play/norwich/the-playbarn) is £10 for under-7s and £6 for crawlers, with adults free. [Neon Adventure Park](/soft-play/norwich/neon-adventure-park-softplay) in Great Yarmouth is £8.95 for ages 2–12 and £4.95 for under-2s off-peak (£9.95 and £5.95 at peak), with adults £1 off-peak and £2 at peak, under-6-months free and a £1.50 booking fee, for two-hour sessions.",
+          "The role-play centres charge per session: [Tots Town](/soft-play/norwich/tots-town-childrens-roleplay-centre) is £8.95 per child for a 60-minute session, with adults £3.50 and pre-walkers free with a sibling, and [Dinky Town](/soft-play/norwich/dinky-town) in Lowestoft is £8 per child including two free adults, with non-walkers £1. [Bugs Play Cafe](/soft-play/norwich/bugs-play-cafe) in Bungay is £10 for ages 2 and over, £8.25 for ages 13–23 months and £4.25 for ages 6–12 months, including one adult, with under-6-months free and no time limit. [The Wonder Wood](/soft-play/norwich/the-wonder-wood) in Watton is £7.75 for ages 2 and over and £5.25 for ages 6 months to 2 years, with adults free and under-6-months free. The trampoline parks charge more: [Gravity Active](/soft-play/norwich/gravity-active-norwich) Open Jump is £15 for one hour and [High Altitude Trampoline Park](/soft-play/norwich/high-altitude-trampoline-park) is £10.95 per person per hour on its afternoon deal (normally £12.95), while [Jump Warehouse](/soft-play/norwich/jump-warehouse-great-yamouth-norwich) sessions start from £10. We could not find published general admission prices for Hyper Centre, Little Stars Norfolk or Townies, and Planet Zoom's prices are set by its booking system, so check with them directly. Prices as published on each venue's own website on 3 December 2026, except where noted.",
         ],
       },
       {
-        heading: 'Trampolines and older children',
+        heading: 'Babies and toddlers',
         paragraphs: [
-          "High Altitude Trampoline Park on Whiffler Road is listed for parties, and Gravity Active at Riverside is an activity centre. On the coast, Jump Warehouse is in Great Yarmouth. For a full day out, [Pettitts Animal Adventure Park](/soft-play/norwich/pettitts-animal-adventure-park-norwich) is east of the city (NR13) and [Namco Funscape](/soft-play/norwich/namco-funscape-norwich) is in Bowthorpe (NR5).",
+          "Norwich is well served for under-5s. [Little Stars Norfolk](/soft-play/norwich/little-stars-norfolk) in Wymondham is for children from birth to age 5, with 90-minute sessions, a baby room and sensory play, open Monday to Friday 9:30am–4:30pm. [Tots Town](/soft-play/norwich/tots-town-childrens-roleplay-centre) in Hethersett is a role-play centre for walking-age children up to around 7, with fixed 60-minute sessions that must be booked in advance. [Dinky Town](/soft-play/norwich/dinky-town) in Lowestoft is a role-play town with jungle soft play for ages 1 to around 6 or 7, with a cosy play space for non-walkers.",
+          "[Bugs Play Cafe](/soft-play/norwich/bugs-play-cafe) in Bungay is designed for babies, toddlers and children up to age 7, with indoor and outdoor play and no time limit. [The Playbarn](/soft-play/norwich/the-playbarn) near Poringland is for children aged 7 and under. [Jump For Joy](/soft-play/norwich/jump-for-joy-norwich) in Rackheath takes ages 6 months to 10 years, with a dedicated under-4s play area, and runs a Baby Club for under-2s on Thursday afternoons, 12:30–2pm. [Gravity Active](/soft-play/norwich/gravity-active-norwich) runs Parent and Toddler sessions for ages 18 months to under 5 at £5 per person, and [Jump Warehouse](/soft-play/norwich/jump-warehouse-great-yamouth-norwich) in Great Yarmouth runs Parent and Toddler sessions for under-5s, with one parent jumping free per under-5. [Stompers](/soft-play/norwich/stompers) has a separate zone for the littlest children, [Neon Adventure Park](/soft-play/norwich/neon-adventure-park-softplay) has designated toddler areas, and [Hootz House](/soft-play/norwich/hootz-house) at Pensthorpe has an Owlet Zone for under-3s.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "The cheapest per-child parties are at [Jolly Junction](/soft-play/norwich/jolly-junction-soft-play-centre) in Wymondham, from £13.75 per child at weekends (£15.75 with hot food) and from £9.95 for after-school parties, with private hire at £100 for up to 70 children. [Dinky Town](/soft-play/norwich/dinky-town) toddler parties are £15 per child for 90 minutes of play and food, and exclusive hire is £275 for up to 15 children. [Stompers](/soft-play/norwich/stompers) parties start at £16.50 per child, with the Ultimate Stomp, Strike and Dine party at £17.90. [Neon Adventure Park](/soft-play/norwich/neon-adventure-park-softplay) parties are £16.95 per child for a minimum of 10 children, including 90 minutes of play, a party room and a hot food buffet.",
+          "[Explorers Soft Play](/soft-play/norwich/explorers-soft-play) runs two-hour parties including food, drink and party bags, on Mondays to Fridays at 2pm and Saturdays and Sundays at 10am and 2pm; a listings site quotes £16 per child. [High Altitude Trampoline Park](/soft-play/norwich/high-altitude-trampoline-park) Classic parties start from £17.95 per person on term-time weekdays (£21 at weekends and holidays), with toddler parties at £13.99 per toddler and exclusive hire from £23.50 per person. [Gravity Active](/soft-play/norwich/gravity-active-norwich) parties start from £18.95 per person, with its Ultimate Jump Party at £28.95. [Jump Warehouse](/soft-play/norwich/jump-warehouse-great-yamouth-norwich) parties start from £12.95 per person. [Bugs Play Cafe](/soft-play/norwich/bugs-play-cafe) offers two hours of private hire for £260 for 10–15 children, with extra children at £7.50 each. [The Wonder Wood](/soft-play/norwich/the-wonder-wood) parties start from £14 per child, with exclusive hire at £250 for 16 children. [Pensthorpe](/soft-play/norwich/pensthorpe) runs Little Owl parties in Hootz House at £22.95 per child aged 3–15 and £12.95 for under-3s, for a minimum of 10 children. [Tots Town](/soft-play/norwich/tots-town-childrens-roleplay-centre) offers exclusive hire from £145, [Planet Zoom](/soft-play/norwich/planet-zoom) in Dereham offers four party packages including exclusive hire of its soft play, and [Ragged Rascals](/soft-play/norwich/ragged-rascals) offers party hire — ask each of them for current prices.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly and quieter sessions',
+        paragraphs: [
+          "None of the venues we list under Norwich is marked SEN-friendly in our listings, but several run dedicated sessions. [Gravity Active](/soft-play/norwich/gravity-active-norwich) runs SEN sessions at £8 per session, with the whole park made exclusively available at a lower intensity, slower pace and less noise. [Jump Warehouse](/soft-play/norwich/jump-warehouse-great-yamouth-norwich) in Great Yarmouth runs SEN sessions every Thursday at 2pm and Saturday at 4pm. [Pensthorpe](/soft-play/norwich/pensthorpe) runs Messy Mornings in Hootz House every Monday to Friday in term time, 10am–12 noon, for ages 6 months to 5 years, included in the day ticket price. [Stompers](/soft-play/norwich/stompers) outdoor STOMP OUT area includes sensory play and equipment for children with additional needs.",
+          "Smaller, calmer venues suit children who find big frames overwhelming: [Little Stars Norfolk](/soft-play/norwich/little-stars-norfolk) describes itself as a calm, friendly space for birth to age 5, [Tots Town](/soft-play/norwich/tots-town-childrens-roleplay-centre) runs fixed 60-minute sessions that are normally booked in advance, and [Bugs Play Cafe](/soft-play/norwich/bugs-play-cafe) monitors numbers so the space stays comfortable. Session times change, so ask each venue what is running and when.",
+        ],
+      },
+      {
+        heading: 'Older children: trampolines and days out',
+        paragraphs: [
+          "Most of Norwich's soft play frames top out at around age 10 to 12 — Explorers and Jolly Junction both have a height limit of about 147–148cm, and Stompers the same. For older children, [Gravity Active](/soft-play/norwich/gravity-active-norwich) at Riverside is the city-centre trampoline park: Open Jump is £15 for one hour, with climbing on Gravity Rocks, a Climb & Jump combo and an After School Deal of two hours for £12.50 on Mondays to Wednesdays, 4–6pm. [High Altitude Trampoline Park](/soft-play/norwich/high-altitude-trampoline-park) on Whiffler Road has trampolines, inflatables and airbags, plus a mini soft play area, with a £9.95 deal on Thursday mornings and Friday lunchtimes that includes three hours of bounce and lunch. [Jump Warehouse](/soft-play/norwich/jump-warehouse-great-yamouth-norwich) in Great Yarmouth combines trampolines with a soft play frame and an Imagination Village, with sessions from £10, bookable online only.",
+          "For a longer day, [Hootz House](/soft-play/norwich/hootz-house) at [Pensthorpe](/soft-play/norwich/pensthorpe) near Fakenham is included in park admission, with pre-bookable play slots at 10am, 11:30am, 1pm, 2:15pm and 3:30pm — but prices vary by season, so check before travelling. [Pettitts Animal Adventure Park](/soft-play/norwich/pettitts-animal-adventure-park-norwich) east of the city is a full day out with animals, rides and play areas; it is seasonal, its 2026 season ended on 1 November 2026, and online tickets were £20.45 per adult and £19.45 per child aged 2–15. [Dinomite Indoor Adventure Play](/soft-play/norwich/dinomite-indoor-adventure-play) is the indoor soft play inside ROARR! dinosaur park, included in park admission for under-12s.",
         ],
       },
     ],
     faqs: [
       {
-        question: 'Is there soft play in Norwich city?',
+        question: 'What is the cheapest soft play near Norwich?',
         answer:
-          "Yes. Explorers Soft Play is at the YMCA on Aylsham Road and Ragged Rascals at Harford Community Centre. Gravity Active at Riverside and High Altitude Trampoline Park on Whiffler Road are activity and trampoline venues in the city.",
+          "The cheapest play we found is Ragged Rascals at Harford Community Centre: £2 per child (£1 for community card holders) for its Monday and Friday morning stay-and-play sessions, 10–11:30am. For a standard soft play frame, Stompers in North Walsham is £6.50 per child off-peak and Jump For Joy in Rackheath is £6.50 for ages 2–10, while Explorers Soft Play at the YMCA is £6.75 for over-4s. Prices as published on the venues' own websites on 3 December 2026.",
       },
       {
-        question: 'Is there soft play just outside Norwich?',
+        question: 'Which soft play near Norwich is best for toddlers?',
         answer:
-          "Hyper Centre Soft Play is at Horsford, The Playbarn near Poringland, Tots Town in Hethersett and Jump For Joy north-east of the city. Wymondham has Jolly Junction and Little Stars Norfolk.",
+          "Little Stars Norfolk in Wymondham is for children from birth to age 5, with a baby room and sensory play. Tots Town in Hethersett is a role-play centre for walking-age children up to around 7, and Dinky Town in Lowestoft is a role-play town with jungle soft play for ages 1 to around 6 or 7, with a space for non-walkers. Bugs Play Cafe in Bungay is designed for babies, toddlers and children up to age 7, The Playbarn near Poringland is for under-7s, and Jump For Joy in Rackheath has a dedicated under-4s area and a Baby Club for under-2s on Thursday afternoons.",
       },
       {
-        question: 'Is there role-play soft play near Norwich?',
+        question: 'Is there SEN-friendly soft play near Norwich?',
         answer:
-          "Tots Town in Hethersett is a children's role-play centre and is listed with a toddler area. It suits younger children who prefer pretend play to a big climbing frame.",
+          "None of the venues we list is marked SEN-friendly, but several run dedicated sessions. Gravity Active at Riverside runs SEN sessions at £8 per session, with the whole park exclusively available at a lower intensity and less noise. Jump Warehouse in Great Yarmouth runs SEN sessions every Thursday at 2pm and Saturday at 4pm. Pensthorpe runs Messy Mornings in Hootz House every Monday to Friday in term time, 10am–12 noon, for ages 6 months to 5 years. Ask each venue for current times.",
       },
       {
-        question: 'Where is soft play near Great Yarmouth and Lowestoft?',
+        question: 'Where can I have a soft play party near Norwich?',
         answer:
-          "Great Yarmouth has Neon Adventure Park and Jump Warehouse. In Lowestoft, Dinky Town is at Oulton Broad and Adventure Island Play Park at Carlton Colville. Bugs Play Cafe is in Bungay.",
+          "Jolly Junction in Wymondham is cheapest, from £13.75 per child at weekends and from £9.95 for after-school parties, with private hire at £100 for up to 70 children. Dinky Town toddler parties are £15 per child, Stompers parties start at £16.50, Neon Adventure Park parties are £16.95 per child, and High Altitude Classic parties start from £17.95 per person on term-time weekdays. Gravity Active parties start from £18.95 per person and Jump Warehouse parties from £12.95 per person. Bugs Play Cafe offers two hours of private hire for £260 for 10–15 children. Prices as published on 3 December 2026.",
       },
       {
-        question: 'Where are the trampoline parks near Norwich?',
+        question: 'Is there a trampoline park in Norwich?',
         answer:
-          "High Altitude Trampoline Park is on Whiffler Road in Norwich and is listed for parties. On the coast, Jump Warehouse is in Great Yarmouth.",
+          "Yes, two. Gravity Active at Riverside Entertainment Centre has Open Jump at £15 for one hour, plus climbing, and is open until 8pm every day. High Altitude Trampoline Park on Whiffler Road has trampolines, inflatables and airbags, with a £9.95 deal on Thursday mornings and Friday lunchtimes that includes three hours of bounce and lunch, and £10.95 per person per hour on its afternoon deal. On the coast, Jump Warehouse in Great Yarmouth combines trampolines with soft play, with sessions from £10.",
+      },
+      {
+        question: 'Which soft play near Norwich opens latest?',
+        answer:
+          "Gravity Active at Riverside stays open latest, until 8pm every day. Jolly Junction in Wymondham and Neon Adventure Park in Great Yarmouth are both open until 5:30pm, and Stompers in North Walsham is open until 6pm. Most of the under-5s play cafés close by 2:30pm or 3pm, so check hours before you go.",
+      },
+      {
+        question: 'Is there soft play on the Norfolk coast?',
+        answer:
+          "Yes. Great Yarmouth has Neon Adventure Park Softplay, open 9:30am–5:30pm daily with two-hour sessions, and Jump Warehouse, a trampoline park with a soft play frame and an Imagination Village, bookable online only. Hemsby has Townies Indoor Play, a role-play and soft play centre for children up to age 7. North Walsham has Stompers, with indoor and outdoor play, and Lowestoft has Dinky Town at Oulton Broad.",
       },
     ],
   },
@@ -1483,6 +1542,356 @@ const GUIDES: Record<string, HubGuide> = {
         question: 'Is there role-play soft play near Huddersfield?',
         answer:
           "Yes. Town Playcafé in Longwood is a soft play and role-play town for ages 0–6, and Playgroots in Lockwood is an imagination-led play village for ages 0–6 with a café. The Little Town of Play in Batley is a miniature town with 11 role-play areas — a pet clinic, supermarket, hospital, café, school room, garage, builder's yard and theatre — in 80-minute sessions for £8.25 off-peak and £9.25 at peak, with one adult free. Happy Adventures Play Village in Marsh is also a role-play village, open weekdays 9:30am–3pm.",
+      },
+    ],
+  },
+  halifax: {
+    // Prices, hours, ages, toddler/SEN/party details read from each venue's own
+    // website on 3 December 2026 (see verification notes). Prices found for 11 of
+    // the 13 venues. No general admission price could be found for The Spinning
+    // Top (prices sit behind its booking widget) or for Tumbles (its new site
+    // publishes no general play price), so none is quoted for them. Airtime's
+    // general Open Jump price is also behind its booking widget; only the
+    // session offers on its homepage are quoted. Sunny Gym has no own website:
+    // its prices are from its Facebook posts, and its hours conflict across
+    // sources. Little Humans has no own website either: its price and sessions
+    // are from its Happity listing. Playtopia is in Mytholmroyd, not Halifax
+    // itself, and was closed 30 November–4 December 2026 for maintenance.
+    // Babyccinos is in Brighouse (HD6), Little Grandma's in Elland (HX5),
+    // Little Humans and Little Monkeys in Sowerby Bridge (HX6), and Tumbles in
+    // Cleckheaton (BD19) — none of those is in Halifax itself, and they are
+    // named as nearby-town venues below, not Halifax venues. Charlie Fastrax's
+    // hours conflict between its own site and our listing, and Tumbles' hours
+    // conflict between its new site and Google — both are flagged [VERIFY].
+    // Title kept: Halifax has a "near me" title override from the 12 Nov title comparison.
+    verifiedOn: '3 December 2026',
+    contentUpdated: '2026-12-03',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [
+      { slug: 'huddersfield', label: 'Huddersfield' },
+      { slug: 'bradford', label: 'Bradford' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Halifax: where it is',
+        paragraphs: [
+          "Halifax itself has seven soft play venues. In the town centre, [Play Palace](/soft-play/halifax/play-palace-halifax) is on W Parade and [Sunny Gym Soft Play Centre](/soft-play/halifax/sunny-gym-soft-play-centre-halifax) is on Dispensary Walk. Just outside the centre, [Charlie Fastrax](/soft-play/halifax/charlie-fastrax-halifax) is on Bradford Old Road, [PB's Play Village](/soft-play/halifax/pb-s-play-village-halifax) is at White Rose Mill on Holdsworth Road, and [The Play Mill Café](/soft-play/halifax/the-play-mill-caf-halifax) is on the first floor of the 1850 Mill on Shaw Lane. Further out, [Airtime Halifax](/soft-play/halifax/airtime) is at Calderdale Business Park in Ovenden and [The Spinning Top](/soft-play/halifax/the-spinning-top-halifax) is at the Old Mill on Wainstalls Road.",
+          "The other venues on this page are in the towns around Halifax. Brighouse has [Babyccinos Jungle Cafe](/soft-play/halifax/babyccinos-jungle-cafe-halifax) at Prince of Wales Mill on Birds Royd Lane, Elland has [Little Grandma's Play Gym Ltd](/soft-play/halifax/little-grandma-s-play-gym-ltd-halifax) on Quebec Street, and Sowerby Bridge has [Little Monkeys Play Centre](/soft-play/halifax/little-monkeys-play-centre-halifax) and [Little Humans Play Company](/soft-play/halifax/little-humans-play-company-halifax) at Clifton Warehouse. Mytholmroyd has [Playtopia Play Centre](/soft-play/halifax/playtopia-play-centre) on Moderna Way, and Cleckheaton has [Tumbles Play Gym](/soft-play/halifax/tumbles-play-gym-halifax) at Woodroyd Mills.",
+          "The highest-rated venues we list are [Little Grandma's Play Gym Ltd](/soft-play/halifax/little-grandma-s-play-gym-ltd-halifax) at 4.7 from 102 reviews and [Little Monkeys Play Centre](/soft-play/halifax/little-monkeys-play-centre-halifax) at 4.7 from 96 — though both are outside Halifax itself, in Elland and Sowerby Bridge. In Halifax itself the best-rated are [PB's Play Village](/soft-play/halifax/pb-s-play-village-halifax) at 4.6 from 204 reviews and [Sunny Gym Soft Play Centre](/soft-play/halifax/sunny-gym-soft-play-centre-halifax) at 4.6 from 106, followed by [The Play Mill Café](/soft-play/halifax/the-play-mill-caf-halifax) at 4.5 from 150. The most-reviewed are [Airtime Halifax](/soft-play/halifax/airtime) (4.3 from 469 reviews), [Playtopia Play Centre](/soft-play/halifax/playtopia-play-centre) (4.6 from 387) and [Play Palace](/soft-play/halifax/play-palace-halifax) (4.2 from 224). The lowest-rated is [Charlie Fastrax](/soft-play/halifax/charlie-fastrax-halifax) at 3.9 from 104. [Little Humans Play Company](/soft-play/halifax/little-humans-play-company-halifax) at 5.0 and [The Spinning Top](/soft-play/halifax/the-spinning-top-halifax) at 4.9 have only 15 and 17 reviews, so neither is ranked. For Huddersfield, see [soft play in Huddersfield](/soft-play/huddersfield), and for Bradford, see [soft play in Bradford](/soft-play/bradford).",
+        ],
+      },
+      {
+        heading: 'Prices: what a session costs',
+        paragraphs: [
+          "The cheapest play is at the under-7s venues. [Little Grandma's Play Gym Ltd](/soft-play/halifax/little-grandma-s-play-gym-ltd-halifax) in Elland charges £1 for under-1s, £2 for ages 1–2 and £4 for ages 2 and over, with adults free. [Sunny Gym Soft Play Centre](/soft-play/halifax/sunny-gym-soft-play-centre-halifax) charges £2, £3 or £5 depending on age, with adults free, and a play-and-lunch deal at £6.95 per child. [The Play Mill Café](/soft-play/halifax/the-play-mill-caf-halifax) charges £1.50 for under-1s, £3.50 for ages 1–2 and £5 for ages 3 and over, with an unlimited monthly pass at £15 and a Friday Play & Eat deal at £7.",
+          "In the middle of the range, [PB's Play Village](/soft-play/halifax/pb-s-play-village-halifax) charges £2 for ages 0–6 months, £3.50 for 7–11 months and £6 for ages 1–6, for two hours of play. [Play Palace](/soft-play/halifax/play-palace-halifax) charges £6 per child aged 1–11 and £3 for babies aged 3–11 months, with under-3-months free and one free adult per paying child (extra adults £2), and a term-time meal deal at £7.50. [Little Monkeys Play Centre](/soft-play/halifax/little-monkeys-play-centre-halifax) in Sowerby Bridge charges £3.50 for under-1s and £5 for ages 1–5, walk-ins only. [Babyccinos Jungle Cafe](/soft-play/halifax/babyccinos-jungle-cafe-halifax) in Brighouse charges £2.50 for under-1s and £6.50 for ages 1–6, with one free adult per paying child and extra adults £2, for 105-minute sessions booked online. [Little Humans Play Company](/soft-play/halifax/little-humans-play-company-halifax) in Sowerby Bridge charges £6 per session, with siblings at £4.50. [Charlie Fastrax](/soft-play/halifax/charlie-fastrax-halifax) charges £6 per child for two hours of play, £4.50 for ages 1–3 and free for under-1s, with an after-school special at £10 per child including a kids meal, drink and ice cream.",
+          "At the dearer end, [Playtopia Play Centre](/soft-play/halifax/playtopia-play-centre) in Mytholmroyd charges £5.50 off-peak and £7.95 at peak for children aged 1–12 when booked online (£6.50 and £8.50 as a walk-in), with adults £1 — book online in advance, as walk-ins are not guaranteed. [Airtime Halifax](/soft-play/halifax/airtime) does not publish a general Open Jump price on its site: its after-school one-hour session is £5.75 (£7.95 with pizza and chips) in term time, a family ticket for four people for one hour is £36 booked online (£38 as a walk-in), and Wednesdays are 2-for-1 on Open Jump sessions. We could not find a published general admission price for [The Spinning Top](/soft-play/halifax/the-spinning-top-halifax) or for [Tumbles Play Gym](/soft-play/halifax/tumbles-play-gym-halifax), so check with them directly. Prices as published on each venue's own website on 3 December 2026, except Sunny Gym and Little Humans (see notes).",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "Halifax is well served for under-5s, and most of its venues are built for them rather than for older children. [PB's Play Village](/soft-play/halifax/pb-s-play-village-halifax) is for ages 0–6, with over 13 role-play areas, a soft play climbing frame, a sensory room and a dedicated under-2s area. [Sunny Gym Soft Play Centre](/soft-play/halifax/sunny-gym-soft-play-centre-halifax) is for ages 0–6, with soft play, role play and a baby area. [The Play Mill Café](/soft-play/halifax/the-play-mill-caf-halifax) has a baby room for under-2s, a sensory room and a sensory garden alongside its climbing frames, trampoline and ride-ons. [The Spinning Top](/soft-play/halifax/the-spinning-top-halifax) is a Montessori-style play space for babies and toddlers up to age 6, with a quieter room for when children need calm.",
+          "In the nearby towns, [Little Monkeys Play Centre](/soft-play/halifax/little-monkeys-play-centre-halifax) in Sowerby Bridge is exclusively for ages 0–5, with a large soft play frame, slide and ball pool and what it describes as the largest baby and toddler area in the district, with sensory toys, fibre optics and an illuminated sensory floor. [Little Humans Play Company](/soft-play/halifax/little-humans-play-company-halifax), also in Sowerby Bridge, is a cosy play space for birth to 5 years with a dedicated baby play space, a reading area and an outdoor area, in 90-minute sessions that must be booked in advance. [Babyccinos Jungle Cafe](/soft-play/halifax/babyccinos-jungle-cafe-halifax) in Brighouse is for ages 6 and under, with soft play, sensory zones, role-play areas and a specialist calmer area for younger visitors. [Little Grandma's Play Gym Ltd](/soft-play/halifax/little-grandma-s-play-gym-ltd-halifax) in Elland is for under-7s, with role play in a mini car, supermarket, vets and library, plus a designated sensory area. [Playtopia Play Centre](/soft-play/halifax/playtopia-play-centre) in Mytholmroyd has an under-2s soft play and sensory area and a two-storey toddler frame for ages 2–5, and [Play Palace](/soft-play/halifax/play-palace-halifax) has a sensory play area and play zones split by age group for ages 0–11.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "The cheapest per-child parties are in the town centre and Elland. [Play Palace](/soft-play/halifax/play-palace-halifax) charges £12 per child for a standard party and £15 for a deluxe party (minimum 10 children), with 90 minutes of play, 30 minutes in a private party room, food and a host, or £400 for private hire of the whole centre for up to 30 children. [Charlie Fastrax](/soft-play/halifax/charlie-fastrax-halifax) charges £14 per child for its pizza party, with one hour of play, 45 minutes for lunch, unlimited juice and a free return pass for the birthday child. [Little Grandma's Play Gym Ltd](/soft-play/halifax/little-grandma-s-play-gym-ltd-halifax) in Elland charges £11.50 per child (minimum 10) for 1 hour 45 minutes, with a £50 deposit.",
+          "For private hire, [Tumbles Play Gym](/soft-play/halifax/tumbles-play-gym-halifax) in Cleckheaton charges £165 for 13 children (extra children £12 each) for a 1 hour 45 minute private party, with a bear-building party at £20 per child. [Babyccinos Jungle Cafe](/soft-play/halifax/babyccinos-jungle-cafe-halifax) in Brighouse charges £350 for up to 25 children for a 1 hour 45 minute private party on Saturdays and Sundays. [The Spinning Top](/soft-play/halifax/the-spinning-top-halifax) charges £150 for two hours of exclusive hire, £150 for a themed party and £200 with staff provided, with children's lunch boxes at £4 each. [Sunny Gym Soft Play Centre](/soft-play/halifax/sunny-gym-soft-play-centre-halifax) advertises parties at £13 per child. [PB's Play Village](/soft-play/halifax/pb-s-play-village-halifax), [The Play Mill Café](/soft-play/halifax/the-play-mill-caf-halifax), [Little Monkeys Play Centre](/soft-play/halifax/little-monkeys-play-centre-halifax) and [Airtime Halifax](/soft-play/halifax/airtime) also take party bookings — Airtime's include 60 minutes in the park, a party host and 45 minutes in its party area — but none publishes a party price, so ask each venue directly.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly soft play',
+        paragraphs: [
+          "[The Play Mill Café](/soft-play/halifax/the-play-mill-caf-halifax) is the clearest SEN option in Halifax itself: it has a sensory room, runs SEN sessions, and hosts a monthly Calderdale National Autistic Society meet on the second Friday of each month. [Little Monkeys Play Centre](/soft-play/halifax/little-monkeys-play-centre-halifax) in Sowerby Bridge is listed as SEN-friendly in our data and has sensory toys, fibre optics and an illuminated sensory floor, but its own website does not publish SEN session times, so ask the venue what it runs and when. [Play Palace](/soft-play/halifax/play-palace-halifax) has a sensory play area, and [Playtopia Play Centre](/soft-play/halifax/playtopia-play-centre) in Mytholmroyd has an under-2s sensory area.",
+          "Smaller, calmer venues suit children who find big frames overwhelming: [The Spinning Top](/soft-play/halifax/the-spinning-top-halifax) has a quieter room with books and colouring alongside its main play space, and [Little Humans Play Company](/soft-play/halifax/little-humans-play-company-halifax) in Sowerby Bridge is a small, cosy space for birth to 5 years with bookable 90-minute sessions and no drop-ins. No venue on this page advertises a regular weekly SEN session, so check times with each venue before travelling.",
+        ],
+      },
+      {
+        heading: 'Trampoline parks and older children',
+        paragraphs: [
+          "Most of Halifax's soft play tops out at age 5 or 6 — PB's Play Village, Sunny Gym, Little Monkeys, Little Humans, Babyccinos and The Spinning Top are all aimed at under-6s, and Little Grandma's at under-7s. For older children, [Airtime Halifax](/soft-play/halifax/airtime) is the trampoline park: angled trampoline beds, an airbag, foam pits, battle beams, basketball, cardio walls and Valo Jump, plus a new four-floor Activity Zone and a Play Time soft play for up to 5s. [Playtopia Play Centre](/soft-play/halifax/playtopia-play-centre) in Mytholmroyd goes up to age 12, with a three-storey frame for ages 5–12 including a sports arena and a ride-on track. [Play Palace](/soft-play/halifax/play-palace-halifax) takes ages 0–11, with a sports zone, a mini football pitch and an indoor basketball court, and [Charlie Fastrax](/soft-play/halifax/charlie-fastrax-halifax) is for ages 3–12, with a multi-storey frame, ball pools and three slides — and over-5s can also try family snowtubing at the Halifax Ski Slope on the same site. [Tumbles Play Gym](/soft-play/halifax/tumbles-play-gym-halifax) in Cleckheaton is for birth to age 8, with trampoline pods alongside its soft play and role-play pods.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Halifax?',
+        answer:
+          "The cheapest published prices are at [Little Grandma's Play Gym Ltd](/soft-play/halifax/little-grandma-s-play-gym-ltd-halifax) in Elland: £1 for under-1s, £2 for ages 1–2 and £4 for ages 2 and over, with adults free. In Halifax itself, [Sunny Gym Soft Play Centre](/soft-play/halifax/sunny-gym-soft-play-centre-halifax) charges £2, £3 or £5 depending on age with adults free, and [The Play Mill Café](/soft-play/halifax/the-play-mill-caf-halifax) charges from £1.50 for under-1s. Prices as published on 3 December 2026.",
+      },
+      {
+        question: 'Which soft play in Halifax is best for toddlers?',
+        answer:
+          "[PB's Play Village](/soft-play/halifax/pb-s-play-village-halifax) is for ages 0–6 with 13 role-play areas and an under-2s area, [Sunny Gym Soft Play Centre](/soft-play/halifax/sunny-gym-soft-play-centre-halifax) is for ages 0–6 with a baby area, and [The Spinning Top](/soft-play/halifax/the-spinning-top-halifax) is a calm Montessori-style space for babies and toddlers up to age 6. In Sowerby Bridge, [Little Monkeys Play Centre](/soft-play/halifax/little-monkeys-play-centre-halifax) is exclusively for ages 0–5 with a large baby and toddler area, and [Little Humans Play Company](/soft-play/halifax/little-humans-play-company-halifax) is a cosy space for birth to 5 years. [Babyccinos Jungle Cafe](/soft-play/halifax/babyccinos-jungle-cafe-halifax) in Brighouse is for ages 6 and under.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Halifax?',
+        answer:
+          "[The Play Mill Café](/soft-play/halifax/the-play-mill-caf-halifax) has a sensory room, runs SEN sessions and hosts a monthly Calderdale National Autistic Society meet on the second Friday of each month. [Little Monkeys Play Centre](/soft-play/halifax/little-monkeys-play-centre-halifax) in Sowerby Bridge is listed as SEN-friendly and has sensory toys and an illuminated sensory floor, but does not publish SEN session times — ask the venue. [The Spinning Top](/soft-play/halifax/the-spinning-top-halifax) has a quieter room, and [Play Palace](/soft-play/halifax/play-palace-halifax) has a sensory play area. No venue on this page advertises a regular weekly SEN session.",
+      },
+      {
+        question: 'Where can I have a soft play party in Halifax?',
+        answer:
+          "[Play Palace](/soft-play/halifax/play-palace-halifax) charges £12 per child for a standard party and £15 deluxe, or £400 for private hire of the whole centre. [Charlie Fastrax](/soft-play/halifax/charlie-fastrax-halifax) charges £14 per child for its pizza party, and [Little Grandma's Play Gym Ltd](/soft-play/halifax/little-grandma-s-play-gym-ltd-halifax) in Elland charges £11.50 per child (minimum 10). [Tumbles Play Gym](/soft-play/halifax/tumbles-play-gym-halifax) in Cleckheaton charges £165 for 13 children for a private party, and [Babyccinos Jungle Cafe](/soft-play/halifax/babyccinos-jungle-cafe-halifax) in Brighouse charges £350 for up to 25 children. [The Spinning Top](/soft-play/halifax/the-spinning-top-halifax) charges £150 for two hours of exclusive hire.",
+      },
+      {
+        question: 'Which soft play near Halifax opens latest?',
+        answer:
+          "[Playtopia Play Centre](/soft-play/halifax/playtopia-play-centre) in Mytholmroyd stays open latest, until 6:30pm on Saturdays and Sundays (9:30am–6pm Monday to Friday). [Airtime Halifax](/soft-play/halifax/airtime) runs Bounce to the Beat on Friday nights from 6–8pm. [Charlie Fastrax](/soft-play/halifax/charlie-fastrax-halifax) is open until 7pm on Fridays and Saturdays, and [Play Palace](/soft-play/halifax/play-palace-halifax) until 6pm. Most of the under-5s play cafés close by 2:30pm or 3:30pm, so check hours before you go.",
+      },
+      {
+        question: 'Is there a trampoline park in Halifax?',
+        answer:
+          "Yes. [Airtime Halifax](/soft-play/halifax/airtime) in Ovenden is the trampoline park, with angled trampoline beds, an airbag, foam pits, battle beams and Valo Jump, plus a four-floor Activity Zone and a soft play area for up to 5s. Its after-school one-hour session is £5.75 (£7.95 with pizza and chips) in term time, and a family ticket for four people for one hour is £36 booked online. [Playtopia Play Centre](/soft-play/halifax/playtopia-play-centre) in Mytholmroyd has a ride-on track and sports arena rather than trampolines, and [The Play Mill Café](/soft-play/halifax/the-play-mill-caf-halifax) has a trampoline inside its play café.",
+      },
+      {
+        question: 'Is there soft play in Halifax town centre?',
+        answer:
+          "Yes. [Play Palace](/soft-play/halifax/play-palace-halifax) is on W Parade in the town centre, for ages 0–11, and [Sunny Gym Soft Play Centre](/soft-play/halifax/sunny-gym-soft-play-centre-halifax) is on Dispensary Walk, for ages 0–6. The other Halifax venues are just outside the centre: [Charlie Fastrax](/soft-play/halifax/charlie-fastrax-halifax) on Bradford Old Road, [PB's Play Village](/soft-play/halifax/pb-s-play-village-halifax) on Holdsworth Road and [The Play Mill Café](/soft-play/halifax/the-play-mill-caf-halifax) on Shaw Lane, with [Airtime Halifax](/soft-play/halifax/airtime) in Ovenden and [The Spinning Top](/soft-play/halifax/the-spinning-top-halifax) at Wainstalls.",
+      },
+    ],
+  },
+  lincoln: {
+    // Prices, hours, ages, toddler/SEN/party details read from each venue's own
+    // website on 3 December 2026 (see verification notes). Prices found for 14
+    // of the 21 rows: Playzone, Fun Farm Lincoln, Fun Farm Grantham, Crazee
+    // Bongos, Robin Hood, My Playful World, Little Lincoln, Children's Links,
+    // Anni-Kids, Tattershall Farm Park, AirHop, Playworld Gainsborough parties,
+    // Beehive parties and Lincoln Zoo parties. No general admission price could
+    // be found for Bounce Central (open-jump price sits behind its booking
+    // widget; its Toddler Time £12.95 is from a social post and flagged
+    // [VERIFY]), Whisby Playbarn, ONE NK or Yarborough Leisure Centre, so none
+    // is quoted for them. Kids Hub Nettleham's £3.50 is from third-party
+    // listings, not its own site. Playworld Gainsborough admission (£5.75-£8.50)
+    // and Tattershall party prices are third-party too. Crazee Bongos is in
+    // Sleaford (NG34), Fun Farm Grantham in Grantham (NG31), My Playful World
+    // in Tuxford (NG22), Robin Hood in Newark (NG24), Playworld in Gainsborough
+    // (DN21), The Beehive in New Ollerton (NG22), Tattershall Farm Park in
+    // Tattershall (LN4) and Lincoln Zoo at Newball near Langworth (LN3) — none
+    // of those is in Lincoln itself and each is named in its real town below.
+    // The Hykeham Manor is a JD Wetherspoon pub with no soft play found and The
+    // Soft Play People is a hire/entertainment business, so neither is named as
+    // a venue. ONE NK and Yarborough Leisure Centre are leisure centres whose
+    // parties are pool- or hall-based; no drop-in soft play was verified for
+    // either, so neither is described as a soft play centre. Anni-Kids' own
+    // opening-hours page says Saturdays and Sundays 9am-5pm only, but also
+    // lists after-school play 3-5pm in term time, and third-party listings say
+    // weekdays 9am-3pm — check before travelling. Robin Hood's exclusive-hire
+    // price is £320-£390 on its own site but £360 on its booking site.
+    // Title kept: Lincoln is a benchmark hub in the 12 Nov title comparison.
+    verifiedOn: '3 December 2026',
+    contentUpdated: '2026-12-03',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [
+      { slug: 'scunthorpe', label: 'Scunthorpe' },
+      { slug: 'skegness', label: 'Skegness' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Lincoln: where it is',
+        paragraphs: [
+          "Lincoln itself has two big soft play frames. [Playzone](/soft-play/lincoln/playzone-lincoln) on Cross Street is the city-centre option, with four giant slides and a dedicated under-4s area for ages 0–14, and [Fun Farm Lincoln Family Entertainment Centre](/soft-play/lincoln/fun-farm-lincoln-family-entertainment-centre-lincoln) on Stephenson Road in North Hykeham has a four-storey maze, laser tag and bowling, with an age limit of 12. [Anni-Kids Lincoln](/soft-play/lincoln/anni-kids) on Crofton Cl in the Allenby estate is open at weekends, 9am–5pm, with a sensory room and laser tag parties. [Little Lincoln](/soft-play/lincoln/little) at the Carlton Centre is a role-play café for ages 0–7, with nine miniature Lincoln businesses, and [Children's Links Toy Library and Soft Play](/soft-play/lincoln/children-s-links-toy-library-and-soft-play-lincoln) at Witham Park House on Waterside South is a charity-run toy library and soft play area for ages 0–5.",
+          "North of the city, [Kids Hub Nettleham](/soft-play/lincoln/kids-hub-nettleham-lincoln) at the Community Hub on East Street in Nettleham is for ages 4 and under only, open weekday mornings until 1pm. South of the city, [Whisby Garden Centre Playbarn](/soft-play/lincoln/whisby-garden-centre-playbarn-lincoln) on Whisby Road combines an indoor Play Barn with an animal park, lakes and a garden centre. The two trampoline parks are both on the northern edge of the city: [Bounce Central Lincoln](/soft-play/lincoln/bounce-central) at the Carlton Centre on Outer Circle Road, with a Jurassic Jungle soft play area, and [Jump Inc by AirHop Adventure & Trampoline Park Lincoln](/soft-play/lincoln/jump-inc-by-airhop-adventure-trampoline-park) on Dixon Close, Sunningdale Trading Estate. The highest-rated venues we list are [My Playful World](/soft-play/lincoln/my-playful-world-lincoln) at 4.9 from 73 reviews, [Robin Hood Entertainment & Soft Play](/soft-play/lincoln/robin-hood-entertainment-soft-play-lincoln) at 4.8 from 384 and [The Beehive](/soft-play/lincoln/the-beehive-lincoln) at 4.8 from 106, followed by [Tattershall Farm Park](/soft-play/lincoln/tattershall-farm-park-lincoln) at 4.7 from 1,869; the most-reviewed are [Lincoln Zoo](/soft-play/lincoln/lincoln-zoo-a-wild-family-day-out-in-lincolnshire-lincoln) (4.6 from 2,473), Tattershall Farm Park, Jump Inc (4.4 from 1,033) and Fun Farm Lincoln (4.3 from 888).",
+          "The rest of this page covers the towns around Lincoln, and they are not Lincoln venues. In Sleaford there is [Crazee Bongos](/soft-play/lincoln/crazee-bongos-lincoln) on East Road (NG34), a three-level frame with an under-4s area; in Grantham, [Fun Farm Grantham](/soft-play/lincoln/fun-farm-grantham-lincoln) on Dysart Road (NG31), next to Grantham Bowl; in Newark, [Robin Hood Entertainment & Soft Play](/soft-play/lincoln/robin-hood-entertainment-soft-play-lincoln) at Malt Park (NG24); in Gainsborough, [Playworld Gainsborough](/soft-play/lincoln/playworld-gainsborough-lincoln) on Lusher Way (DN21); in Tuxford, [My Playful World](/soft-play/lincoln/my-playful-world-lincoln) on Ollerton Road (NG22), a role-play town for ages 0–7; and in New Ollerton, [The Beehive](/soft-play/lincoln/the-beehive-lincoln) on Darwin Drive (NG22). East of the city, [Tattershall Farm Park](/soft-play/lincoln/tattershall-farm-park-lincoln) at Tattershall (LN4) has a two-storey soft play barn with a separate under-5s area, and [Lincoln Zoo](/soft-play/lincoln/lincoln-zoo-a-wild-family-day-out-in-lincolnshire-lincoln) at Newball near Langworth (LN3 5DQ) is a wildlife park with an outdoor play area and indoor sand play. For Scunthorpe, see [soft play in Scunthorpe](/soft-play/scunthorpe); for Skegness, see [soft play in Skegness](/soft-play/skegness).",
+        ],
+      },
+      {
+        heading: 'Prices: what a session costs',
+        paragraphs: [
+          "The cheapest play is at the community end: [Kids Hub Nettleham](/soft-play/lincoln/kids-hub-nettleham-lincoln) is £3.50 for ages 4 and under, with under-6-months and parents free, and [Children's Links Toy Library and Soft Play](/soft-play/lincoln/children-s-links-toy-library-and-soft-play-lincoln) is £7.50 for non-members over 12 months (£3.50 under 12 months), or £4.50 for members with under-1s free — family membership is £32 a year. [Little Lincoln](/soft-play/lincoln/little) is £8 per child aged 1 and over and £3.50 for 6–12-month-olds (under-6-months free with a paying sibling) for a 90-minute session, with one adult included. [My Playful World](/soft-play/lincoln/my-playful-world-lincoln) in Tuxford is £7 per child over 12 months with a squash, or £10 with a picnic platter or hot children's meal, for 90 minutes; infants under 12 months are £3.50 or free with a paying child, and adults are £2 or free with a paying child.",
+          "[Anni-Kids Lincoln](/soft-play/lincoln/anni-kids) is £6.90 off-peak and £8.50 at peak times (Saturdays, Sundays and half term), with under-1s £1.50 (0–6 months free), adults £1.50 and after-school play £5.50 (3–5pm in term time). [Crazee Bongos](/soft-play/lincoln/crazee-bongos-lincoln) in Sleaford is £6.25 for under-4s and £7.15 for ages 4 and over on term-time weekdays, £6.95 and £7.95 at weekends and in school holidays, with adults £2 and under-1s free — those are online prices, and walk-ins pay about 10% more. [Fun Farm Grantham](/soft-play/lincoln/fun-farm-grantham-lincoln) is a flat £7.49 for ages 6 months to 12 years, with under-6-months free and adults and non-playing 13–18-year-olds £2.49.",
+          "In Lincoln itself, [Playzone](/soft-play/lincoln/playzone-lincoln) is £5.50 for ages 0–3 and £8.50 for ages 4–14 off-peak (term-time weekdays), and £6.50 and £10.50 at peak times (weekends, school holidays and bank holidays), with adults £1.75 and under-1s free with a paying sibling; peak sessions last two hours. [Fun Farm Lincoln Family Entertainment Centre](/soft-play/lincoln/fun-farm-lincoln-family-entertainment-centre-lincoln) is £9.75 per child on term-time weekdays (£8.75 booked online) and £11.25 at weekends and in school holidays (£10.50 online), with a Toddler Time rate of £8.45 (£7.45 online) for under-5s on term-time weekday mornings, adults £2.50 (£2 online), 6–11-month-olds £3.25 (£2.75 online) and 0–5-month-olds free. [Robin Hood Entertainment & Soft Play](/soft-play/lincoln/robin-hood-entertainment-soft-play-lincoln) in Newark is £9 for one child over 1, £8.50 per child for two or more, £5 for under-1s and £2 per adult, with a children's meal deal at £4.50.",
+          "At the dearer end, [Jump Inc by AirHop Adventure & Trampoline Park Lincoln](/soft-play/lincoln/jump-inc-by-airhop-adventure-trampoline-park) charges £13.95 for a 60-minute Open Jump, £17.95 for 90 minutes and £21.45 for two hours (ages 4 and over), with Toddler Takeover for ages 1–6 from £7.95. [Bounce Central Lincoln](/soft-play/lincoln/bounce-central) does not publish an open-jump price on its own website — check before booking — and its Toddler Time for ages 4 and under, including a toddler meal, is listed at £12.95. [Tattershall Farm Park](/soft-play/lincoln/tattershall-farm-park-lincoln) is £7.95 per person on term-time weekdays and £10.95 at weekends and in school holidays when booked in advance, with walk-ins paying £2 more per person and under-2s free — that covers the whole farm, including the soft play barn. [Lincoln Zoo](/soft-play/lincoln/lincoln-zoo-a-wild-family-day-out-in-lincolnshire-lincoln) admission is £17.50 for adults and £15 for children booked online, with under-2s free. We could not find a published general admission price for [Whisby Garden Centre Playbarn](/soft-play/lincoln/whisby-garden-centre-playbarn-lincoln), [The Beehive](/soft-play/lincoln/the-beehive-lincoln) or [Playworld Gainsborough](/soft-play/lincoln/playworld-gainsborough-lincoln) — Playworld's booking site lists children aged 1 and over from £5.75 to £8.50, babies aged 3–12 months £2 and adults £1 on weekdays (£1.50 at weekends), so confirm before travelling. Prices as published on each venue's own website on 3 December 2026, except where noted.",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "Lincoln is well served for under-5s. [Kids Hub Nettleham](/soft-play/lincoln/kids-hub-nettleham-lincoln) takes ages 4 and under only, in one- or two-hour morning slots, and runs Tough Tray sensory play sessions. [Children's Links Toy Library and Soft Play](/soft-play/lincoln/children-s-links-toy-library-and-soft-play-lincoln) is for ages 0–5, with a ball pool, role play, dressing up and sensory exploration, plus a hoist and adjustable changing table. [Little Lincoln](/soft-play/lincoln/little) is a role-play town for ages 0–7 with a baby area, and [My Playful World](/soft-play/lincoln/my-playful-world-lincoln) in Tuxford is a role-play town for ages 0–7 with a baby area for pre-walkers.",
+          "[Playzone](/soft-play/lincoln/playzone-lincoln) has a dedicated under-4s soft play area, and its off-peak weekday sessions are aimed mainly at pre-school children. [Fun Farm Lincoln Family Entertainment Centre](/soft-play/lincoln/fun-farm-lincoln-family-entertainment-centre-lincoln) runs Toddler Time for under-5s on term-time weekday mornings (10am–2pm). [Bounce Central Lincoln](/soft-play/lincoln/bounce-central) runs Toddler Time for ages 4 and under on term-time weekdays (10am–4pm), with trampolines, Jurassic Jungle soft play and a sensory room, and under-12-months go free. [Jump Inc by AirHop Adventure & Trampoline Park Lincoln](/soft-play/lincoln/jump-inc-by-airhop-adventure-trampoline-park) runs Toddler Takeover for ages 1–6, with ride-ons, sensory toys and bubble time. [Crazee Bongos](/soft-play/lincoln/crazee-bongos-lincoln) in Sleaford and [Playworld Gainsborough](/soft-play/lincoln/playworld-gainsborough-lincoln) both have separate under-4s areas, [Fun Farm Grantham](/soft-play/lincoln/fun-farm-grantham-lincoln) has a baby area for under-18-months, and [Tattershall Farm Park](/soft-play/lincoln/tattershall-farm-park-lincoln) has a separate under-5s area in its soft play barn plus a toddler play room.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "The cheapest per-child parties are at [Playworld Gainsborough](/soft-play/lincoln/playworld-gainsborough-lincoln): a Party Box party from £10 per child, a Pizza Party from £12 and a Mixed Buffet Party from £14, with private hire from £200. [Playzone](/soft-play/lincoln/playzone-lincoln) charges £13.50 per child for a hot food party and £14.50 for a cold buffet party (minimum 8 children), with 90 minutes of play, 30 minutes for food, a host and a free return ticket for the birthday child. [Fun Farm Lincoln Family Entertainment Centre](/soft-play/lincoln/fun-farm-lincoln-family-entertainment-centre-lincoln) charges £12.95 per child for its Deluxe Party and £15.95 for its Super Deluxe Party (minimum 10), with exclusive hire from £330 for 20 people with food. [Crazee Bongos](/soft-play/lincoln/crazee-bongos-lincoln) in Sleaford charges £12.95 per child (minimum 8), and its after-school private parties are £14.95 per child for 20–40 children.",
+          "For bigger or themed parties, [Robin Hood Entertainment & Soft Play](/soft-play/lincoln/robin-hood-entertainment-soft-play-lincoln) in Newark charges £175 for up to 10 children for its Disco Room or Castle Room parties (£195 at weekends, extra children £10–£12), with exclusive hire from £320 for up to 20 children. [Bounce Central Lincoln](/soft-play/lincoln/bounce-central) parties start at £14.95 per person off-peak, with one hour of jumping and 40 minutes in a party room or on the mezzanine. [Jump Inc by AirHop Adventure & Trampoline Park Lincoln](/soft-play/lincoln/jump-inc-by-airhop-adventure-trampoline-park) parties start at £13.95 per person for its Essential party, £14.45 for Toddler Takeover, £22.95 for Premium 90 and £26.95 for Ultimate. [Little Lincoln](/soft-play/lincoln/little) charges £16 per child for a session party (up to 8 children), £285 for exclusive hire for up to 15 children and £335 for its premium party. [The Beehive](/soft-play/lincoln/the-beehive-lincoln) in New Ollerton charges £150 for 10 children for its Bumble Bee party (early-bird price; £175 standard), £350 for 20 children for exclusive hire, and up to £540 for its three-hour Ultimate Bee. [Children's Links Toy Library and Soft Play](/soft-play/lincoln/children-s-links-toy-library-and-soft-play-lincoln) offers exclusive party hire on Sunday afternoons for £105 for members and £115 for non-members. [Yarborough Leisure Centre](/soft-play/lincoln/yarborough-leisure-centre-lincoln) runs a bouncy castle party with soft play for £180 (maximum 20 children, weekends only), and [ONE NK](/soft-play/lincoln/one-nk-lincoln) in North Hykeham runs pool parties instead. [Anni-Kids Lincoln](/soft-play/lincoln/anni-kids), [Kids Hub Nettleham](/soft-play/lincoln/kids-hub-nettleham-lincoln) and [Fun Farm Grantham](/soft-play/lincoln/fun-farm-grantham-lincoln) also take party bookings; ask each venue for current prices.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly soft play',
+        paragraphs: [
+          "[Playzone](/soft-play/lincoln/playzone-lincoln) runs a dedicated SEND session every Tuesday morning in term time, 10–11:30am, for adults with special educational needs and disabilities: £6.50 per service user, with carers free. [Bounce Central Lincoln](/soft-play/lincoln/bounce-central) runs SEN sessions every Sunday morning, 9–10am, for children and adults with additional needs and their siblings only, with carers free. [Jump Inc by AirHop Adventure & Trampoline Park Lincoln](/soft-play/lincoln/jump-inc-by-airhop-adventure-trampoline-park) runs SEN sessions with softer lighting and reduced noise, from £9.45 per person. [Anni-Kids Lincoln](/soft-play/lincoln/anni-kids) advertises SEN sessions and has a sensory room at £3.50 for 30 minutes.",
+          "[Robin Hood Entertainment & Soft Play](/soft-play/lincoln/robin-hood-entertainment-soft-play-lincoln) in Newark includes its sensory room in general admission for babies, non-walkers and children with SEN, and lists separate sensory sessions at £3.50. [The Beehive](/soft-play/lincoln/the-beehive-lincoln) in New Ollerton runs sensory and soft play sessions with a sensory room included. [Children's Links Toy Library and Soft Play](/soft-play/lincoln/children-s-links-toy-library-and-soft-play-lincoln) is built around inclusive play for ages 0–5, with a hoist, an adjustable changing table and a range of SEN toys chosen with guidance from SEN teachers. Smaller, calmer venues such as [Kids Hub Nettleham](/soft-play/lincoln/kids-hub-nettleham-lincoln) (ages 4 and under only, morning sessions) and [Little Lincoln](/soft-play/lincoln/little) (90-minute sessions, one adult included) suit children who find big frames overwhelming. Session times change, so ask each venue what is running and when.",
+        ],
+      },
+      {
+        heading: 'Trampoline parks and older children',
+        paragraphs: [
+          "Lincoln has two trampoline parks. [Bounce Central Lincoln](/soft-play/lincoln/bounce-central) at the Carlton Centre has a 40-bed trampoline arena and Jurassic Jungle soft play, open 9:30am–7pm Sunday to Thursday and until 10pm on Fridays for its Twilight Night (7–9:45pm). [Jump Inc by AirHop Adventure & Trampoline Park Lincoln](/soft-play/lincoln/jump-inc-by-airhop-adventure-trampoline-park) on Dixon Close is for ages 4 and over, with Open Jump at £13.95 for 60 minutes, £17.95 for 90 minutes and £21.45 for two hours, plus Toddler Takeover for ages 1–6, SEN sessions and After Dark sessions on Friday and Saturday evenings; it is open until 8pm on Fridays and Saturdays in term time.",
+          "Most of the soft play frames top out at age 12 to 14 — [Playzone](/soft-play/lincoln/playzone-lincoln) goes up to 14 and [Fun Farm Lincoln Family Entertainment Centre](/soft-play/lincoln/fun-farm-lincoln-family-entertainment-centre-lincoln) to 12, while [Fun Farm Grantham](/soft-play/lincoln/fun-farm-grantham-lincoln) goes up to 12. [Playzone](/soft-play/lincoln/playzone-lincoln) also runs an adult and student night every Tuesday, 6:30–8:30pm, at £9.75 per person (ages 16 and over only). For a full day out, [Tattershall Farm Park](/soft-play/lincoln/tattershall-farm-park-lincoln) combines its soft play barn with farm animals, a 25-metre zip wire, jumping pillows and sand play, open daily 10am–4pm in winter (10am–5pm in summer), and [Lincoln Zoo](/soft-play/lincoln/lincoln-zoo-a-wild-family-day-out-in-lincolnshire-lincoln) at Newball near Langworth pairs its animals with an outdoor play area and indoor sand play, with parties at £14.95 per child.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Lincoln?',
+        answer:
+          "The cheapest session we found is [Kids Hub Nettleham](/soft-play/lincoln/kids-hub-nettleham-lincoln) at £3.50 for ages 4 and under, with under-6-months and parents free. [Children's Links Toy Library and Soft Play](/soft-play/lincoln/children-s-links-toy-library-and-soft-play-lincoln) is £4.50 for members over 12 months (£7.50 for non-members). [Playzone](/soft-play/lincoln/playzone-lincoln) is £5.50 for ages 0–3 off-peak on term-time weekdays, and [Anni-Kids Lincoln](/soft-play/lincoln/anni-kids) is £5.50 for after-school play (3–5pm in term time). Prices as published on the venues' own websites on 3 December 2026, except Kids Hub, whose price is from third-party listings.",
+      },
+      {
+        question: 'Which soft play in Lincoln is best for toddlers?',
+        answer:
+          "[Kids Hub Nettleham](/soft-play/lincoln/kids-hub-nettleham-lincoln) takes ages 4 and under only, and [Children's Links Toy Library and Soft Play](/soft-play/lincoln/children-s-links-toy-library-and-soft-play-lincoln) is built for ages 0–5 with a ball pool and sensory play. [Little Lincoln](/soft-play/lincoln/little) is a role-play town for ages 0–7, and [My Playful World](/soft-play/lincoln/my-playful-world-lincoln) in Tuxford is a role-play town for ages 0–7 with a baby area for pre-walkers. [Playzone](/soft-play/lincoln/playzone-lincoln) has a dedicated under-4s area, [Fun Farm Lincoln Family Entertainment Centre](/soft-play/lincoln/fun-farm-lincoln-family-entertainment-centre-lincoln) runs Toddler Time for under-5s on term-time weekday mornings, and [Bounce Central Lincoln](/soft-play/lincoln/bounce-central) runs Toddler Time for ages 4 and under with a toddler meal included.",
+      },
+      {
+        question: 'Which soft play near Lincoln opens latest?',
+        answer:
+          "[Bounce Central Lincoln](/soft-play/lincoln/bounce-central) stays open latest: until 10pm on Fridays for its Twilight Night (7–9:45pm), and until 7pm on other days. [Jump Inc by AirHop Adventure & Trampoline Park Lincoln](/soft-play/lincoln/jump-inc-by-airhop-adventure-trampoline-park) is open until 8pm on Fridays and Saturdays. [Playzone](/soft-play/lincoln/playzone-lincoln) is open until 6pm Monday to Saturday (5pm on Sundays), with an adult and student night on Tuesdays until 8:30pm. Most of the under-5s venues close by 1pm or 2:30pm, so check hours before you go.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Lincoln?',
+        answer:
+          "Yes. [Playzone](/soft-play/lincoln/playzone-lincoln) runs a dedicated SEND session every Tuesday morning in term time (10–11:30am, £6.50 per service user, carers free), and [Bounce Central Lincoln](/soft-play/lincoln/bounce-central) runs SEN sessions every Sunday morning (9–10am, carers free). [Jump Inc by AirHop Adventure & Trampoline Park Lincoln](/soft-play/lincoln/jump-inc-by-airhop-adventure-trampoline-park) runs SEN sessions with softer lighting and reduced noise from £9.45. [Anni-Kids Lincoln](/soft-play/lincoln/anni-kids) advertises SEN sessions and has a sensory room, [Robin Hood Entertainment & Soft Play](/soft-play/lincoln/robin-hood-entertainment-soft-play-lincoln) in Newark includes its sensory room in general admission for babies, non-walkers and children with SEN, and [Children's Links Toy Library and Soft Play](/soft-play/lincoln/children-s-links-toy-library-and-soft-play-lincoln) has a hoist, an adjustable changing table and SEN toys.",
+      },
+      {
+        question: 'Where can I have a soft play party in Lincoln?',
+        answer:
+          "The cheapest per-child parties are [Playworld Gainsborough](/soft-play/lincoln/playworld-gainsborough-lincoln) from £10 per child and [Playzone](/soft-play/lincoln/playzone-lincoln) at £13.50 (hot food) or £14.50 (buffet) per child, minimum 8. [Fun Farm Lincoln Family Entertainment Centre](/soft-play/lincoln/fun-farm-lincoln-family-entertainment-centre-lincoln) charges £12.95 per child for its Deluxe Party and £15.95 for Super Deluxe, [Crazee Bongos](/soft-play/lincoln/crazee-bongos-lincoln) in Sleaford £12.95 per child, and [Robin Hood Entertainment & Soft Play](/soft-play/lincoln/robin-hood-entertainment-soft-play-lincoln) in Newark £175 for up to 10 children. [Little Lincoln](/soft-play/lincoln/little) charges £16 per child for a session party or £285 for exclusive hire, and [Bounce Central Lincoln](/soft-play/lincoln/bounce-central) parties start at £14.95 per person. Prices as published on 3 December 2026.",
+      },
+      {
+        question: 'Are there trampoline parks in Lincoln?',
+        answer:
+          "Yes, two. [Bounce Central Lincoln](/soft-play/lincoln/bounce-central) at the Carlton Centre has a trampoline arena and Jurassic Jungle soft play, with Toddler Time for ages 4 and under and a Friday Twilight Night until 10pm. [Jump Inc by AirHop Adventure & Trampoline Park Lincoln](/soft-play/lincoln/jump-inc-by-airhop-adventure-trampoline-park) on Dixon Close is for ages 4 and over: Open Jump is £13.95 for 60 minutes, £17.95 for 90 minutes and £21.45 for two hours, with Toddler Takeover for ages 1–6 and SEN sessions. Bounce Central does not publish an open-jump price on its own website, so check before booking.",
+      },
+      {
+        question: 'Is there soft play in Lincoln city centre?',
+        answer:
+          "The nearest soft play frame to the centre is [Playzone](/soft-play/lincoln/playzone-lincoln) on Cross Street, open 10am–6pm Monday to Saturday and 10am–5pm on Sundays, for ages 0–14. [Little Lincoln](/soft-play/lincoln/little) at the Carlton Centre is a role-play café for ages 0–7, with three 90-minute sessions a day (9:30–11am, 11:30am–1pm and 1:15–2:45pm). [Children's Links Toy Library and Soft Play](/soft-play/lincoln/children-s-links-toy-library-and-soft-play-lincoln) on Waterside South is open Monday, Tuesday, Thursday and Friday, 10am–2:30pm. The trampoline parks and [Fun Farm Lincoln Family Entertainment Centre](/soft-play/lincoln/fun-farm-lincoln-family-entertainment-centre-lincoln) are on the edge of the city, in North Hykeham and the Carlton Centre area.",
+      },
+    ],
+  },
+  bolton: {
+    // Prices, hours, ages, toddler/SEN/party details read from each venue's own
+    // website on 3 December 2026 (see verification notes). Prices were found for
+    // all five Bolton-proper (BL-postcode) venues: Amazonia, Bee Hive Wacky
+    // Warehouse, Fun Valley, Party and Play Funhouse and Playtopia.
+    // Live page (checked 3 Dec 2026) lists 13 venues; data/generated/venues.json
+    // has 17 rows with townSlug 'bolton'. The four missing from the live page are
+    // Gulliver's World (WA5, Warrington), Oasis Family Leisure Centres (PR1,
+    // Preston), Velocity Trampoline Park (WN3, Wigan) and Wacky World Inflatable
+    // Park (PR1, Preston) — presumably moved/retired in the 2 Dec Neon moves.
+    // Only 5 of the 13 live venues are Bolton proper (BL postcodes); the rest are
+    // in Warrington (Fun2b, Giggles Play Mill, Gravity Active), Preston (Mini's),
+    // Haslingden/Rossendale (Monkey Playland), Golborne/Wigan (Treetops), St Helens
+    // (Willowbees) and Chorley (reBel Social), and are named as such below, not as
+    // Bolton venues. No 'warrington', 'st-helens' or 'leigh' hub exists in
+    // towns.json, so no hub links are given for those towns.
+    // Price conflicts flagged [VERIFY]: Amazonia's booking site charges £4 (1-3)
+    // and £6 (4+) but amazonia.co.uk still shows £3.50/£5.50; Bee Hive's venue page
+    // shows 10am-7pm daily while the Wacky Warehouse FAQ says 9am-7pm, 9am-8pm
+    // Fri/Sat, and its Tots Club page says £4.00 against £4.50 on the venue page;
+    // Monkey Playland's party page says parties from £129.99 but its homepage says
+    // from £119.99 for 10 children. Gravity Active Warrington is listed as
+    // permanently closed by Funzaroo and as closed in a Google-derived listing, so
+    // no price is quoted for it. Velocity Wigan is also listed as permanently
+    // closed by Funzaroo although its own site still lists the park — no closure
+    // asserted here. Jump Xtreme & That Fun Place Bolton (Trinity Retail Park,
+    // BL2 1HY, rated 4.3 from 1,007 reviews) is a real Bolton trampoline park and
+    // soft play centre that is NOT in our directory at all. Playtopia Bolton is
+    // closed 14-16 Dec for maintenance, per a notice on playtopiauk.com.
+    // Title kept: Bolton is a benchmark hub in the 12 Nov title comparison.
+    verifiedOn: '3 December 2026',
+    contentUpdated: '2026-12-03',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [{ slug: 'manchester', label: 'Manchester' }],
+    sections: [
+      {
+        heading: 'Soft play in Bolton: where it is',
+        paragraphs: [
+          "Bolton itself has five soft play centres. In the town centre, [Amazonia Bolton](/soft-play/bolton/amazonia-bolton-bolton-preston) is in the Vaults at Market Place Shopping Centre on Knowsley Street (BL1 2AL), with a main frame for ages 4 to 14, a smaller frame for under-3s and an 18-hole adventure golf course next door. North of the centre on Blackburn Road, [Fun Valley bolton](/soft-play/bolton/fun-valley-bolton-bolton-preston) (BL1 8DT) is a big frame for ages 0 to 13 with a toddler play frame, a cafe and free parking. In Breightmet, [Playtopia Play Centre](/soft-play/bolton/playtopia-play-centre) (BL2 6QY) is on Millfield Road at Boundary Industrial Estate, and in Lostock, [Bee Hive Wacky Warehouse](/soft-play/bolton/bee-hive-wacky-warehouse-bolton-preston) (BL6 4BA) is at the Bee Hive pub on Chorley New Road. In Westhoughton, [Party and Play Funhouse Bolton](/soft-play/bolton/party-and-play-funhouse-bolton-bolton-preston) (BL5 3XA) is on Barrs Fold Close at Wingates Industrial Estate, with indoor and outdoor play for babies, toddlers and children up to 12.",
+          "The highest-rated Bolton venue we list is [Fun Valley bolton](/soft-play/bolton/fun-valley-bolton-bolton-preston) at 4.4 from 768 reviews, followed by [Playtopia Play Centre](/soft-play/bolton/playtopia-play-centre) at 4.3 from 137, [Amazonia Bolton](/soft-play/bolton/amazonia-bolton-bolton-preston) at 4.2 from 442 and [Party and Play Funhouse Bolton](/soft-play/bolton/party-and-play-funhouse-bolton-bolton-preston) at 4.1 from 892. The highest-rated venue on this page overall is [reBel Social](/soft-play/bolton/rebel-social) at 4.8 from 184 reviews — but it is in Chorley (PR7), not Bolton, and its mini reBel soft play is for under-7s only.",
+          "The rest of this page covers the towns around Bolton, and they are not Bolton venues. Warrington has [Fun2b Indoor Play and Party Centre](/soft-play/bolton/fun2b-indoor-play-and-party-centre) and [Giggles Play Mill](/soft-play/bolton/giggles-play-mill) (both WA2), [Gravity Active Warrington](/soft-play/bolton/gravity-active-warrington) (WA1) and [Gulliver's World Theme Park](/soft-play/bolton/gulliver-s-world-theme-park) (WA5), which is a theme park rather than soft play. Preston has [Mini's Party and Play Centre](/soft-play/bolton/mini-s-party-and-play-centre) on Lodge Street (PR1) and the inflatable park [Wacky World Inflatable Park](/soft-play/bolton/wacky-world-inflatable-park) (PR1). Haslingden has [Monkey Playland](/soft-play/bolton/monkey-playland) (BB4), Golborne has [Treetops Play and Party Cafe](/soft-play/bolton/treetops-play-and-party-cafe) (WA3), and St Helens has [WILLOWBEES Adventure Play](/soft-play/bolton/willowbees-adventure-play) (WA12). For Manchester, see [soft play in Manchester](/soft-play/manchester).",
+        ],
+      },
+      {
+        heading: 'Prices: what soft play costs in Bolton',
+        paragraphs: [
+          "The cheapest Bolton session is at [Amazonia Bolton](/soft-play/bolton/amazonia-bolton-bolton-preston): £4 for ages 1 to 3 and £6 for ages 4 and over, with adults £1.20 and under-1s free — though its older site still shows £3.50 and £5.50, so confirm before you go. Its golf is £8 on its own, or £10 for a golf and play combo. [Bee Hive Wacky Warehouse](/soft-play/bolton/bee-hive-wacky-warehouse-bolton-preston) is £6 per child, with adults and under-12-months free, and a Tots Club at £4.50 per child, 9am to 3pm on term-time weekdays for under-5s. [Playtopia Play Centre](/soft-play/bolton/playtopia-play-centre) is £5.50 per child off-peak and £7.95 at peak when booked online (£6.50 and £8.50 as a walk-in), for ages 1 to 12, with adults £1 — booking online saves £1 a child.",
+          "[Fun Valley bolton](/soft-play/bolton/fun-valley-bolton-bolton-preston) is £7 for ages 12 months to under 4 and £8 for ages 4 to 13, with adults £1.50 and under-12-months £7, or free when accompanied by a paying sibling, for two-hour sessions. [Party and Play Funhouse Bolton](/soft-play/bolton/party-and-play-funhouse-bolton-bolton-preston) is the dearest of the five: £11.45 per child aged 1 to 12 off-peak and £13.45 at peak, with babies aged 4 to 11 months at £6.95, babies 0 to 3 months free, non-playing adults £3.25 off-peak and £4.49 at peak, and a family ticket (2 adults and 2 children) at £27 off-peak and £32 at peak; walk-ins pay a 50p surcharge. Sessions there last up to two hours.",
+          "Around Bolton, [Monkey Playland](/soft-play/bolton/monkey-playland) in Haslingden charges £5 for ages 6 months to 1 year, £6 for ages 1 to 2, £7.50 for ages 2 to 3 and £8.50 for ages 3 and over on Fridays, weekends and holidays, with under-6-months free, one adult free and extra adults £2, plus £5.50 for its Game Zone. [Mini's Party and Play Centre](/soft-play/bolton/mini-s-party-and-play-centre) in Preston is £6.75 for ages 12 months and over in term time (£7.75 at weekends and in half term), £3.50 for ages 6 to 11 months (£4.25 at weekends), under-5-months free and adults £1 at weekends. [Treetops Play and Party Cafe](/soft-play/bolton/treetops-play-and-party-cafe) in Golborne is £7 per child on term-time weekdays and £9.50 at weekends and in school holidays, with adults £1 and babies under 12 months £1 when accompanied by a paying child. We could not find published prices for Fun2b, Giggles Play Mill or Willowbees, so check with them directly. Prices as published on each venue's own website on 3 December 2026, except where noted.",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "[Playtopia Play Centre](/soft-play/bolton/playtopia-play-centre) is the one venue on this page listed with a toddler area: its own site describes a separate area for under-2s, plus a two-storey toddler frame for ages 2 to 5 and a sensory section. [Amazonia Bolton](/soft-play/bolton/amazonia-bolton-bolton-preston) has a smaller frame for under-3s alongside its main frame for ages 4 to 14, and [Fun Valley bolton](/soft-play/bolton/fun-valley-bolton-bolton-preston) has a toddler play frame as well as its main frame. [Party and Play Funhouse Bolton](/soft-play/bolton/party-and-play-funhouse-bolton-bolton-preston) has age-specific areas for babies and toddlers, and charges babies aged 4 to 11 months £6.95, with babies 0 to 3 months free.",
+          "The Wacky Warehouse Tots Club at [Bee Hive Wacky Warehouse](/soft-play/bolton/bee-hive-wacky-warehouse-bolton-preston) is for under-5s only on term-time weekday mornings, 9am to 3pm, at £4.50 per child. Around Bolton, [Monkey Playland](/soft-play/bolton/monkey-playland) in Haslingden has a toddler area and a baby play area, and [Mini's Party and Play Centre](/soft-play/bolton/mini-s-party-and-play-centre) in Preston has a separate toddler frame and a baby area, with under-5-months free. [reBel Social](/soft-play/bolton/rebel-social) in Chorley runs themed weekday sessions for little ones — Play-Doh on Mondays (£10 per child), Baby Beats nursery rhymes on Tuesdays at the standard soft play price, Crafty Club on Thursdays (£8) and Tiny Dancers on Fridays (£8) — all 11:30am to 1pm, for under-7s.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "The cheapest per-child party in Bolton itself is at [Bee Hive Wacky Warehouse](/soft-play/bolton/bee-hive-wacky-warehouse-bolton-preston): £12 per child, including play, food, a host and party bags. [Fun Valley bolton](/soft-play/bolton/fun-valley-bolton-bolton-preston) charges £15 per child for 105 minutes — 60 minutes of play and 45 minutes in a private food area, with invitations, hot food, unlimited squash and a host — and takes a £50 deposit. [Playtopia Play Centre](/soft-play/bolton/playtopia-play-centre) party packages start from £10 per child off-peak, with a Platinum private-hire package at £750 for up to 50 children and 50 adults. [Party and Play Funhouse Bolton](/soft-play/bolton/party-and-play-funhouse-bolton-bolton-preston) charges £25.20 per child for all three of its packages — Premium (12 to 20 children), Deluxe (20 to 30 children, from 4:30pm at weekends) and VIP exclusive hire (30 to 90 children) — including a private party room, host, picnic box, unlimited juice, party bag and invitations, plus a laser-tag party option for ages 6 and over. Amazonia offers exclusive hire of the whole venue after 6pm on Mondays, Tuesdays and Wednesdays and after 5:30pm on Sundays, but publishes no per-child party price.",
+          "Around Bolton, [Monkey Playland](/soft-play/bolton/monkey-playland) in Haslingden has parties from £129.99, with an all-inclusive package at £199.99 for 10 children and exclusive venue hire from £450. [Mini's Party and Play Centre](/soft-play/bolton/mini-s-party-and-play-centre) in Preston has parties from £11.75 per child, including play, a party host and hot food. [Treetops Play and Party Cafe](/soft-play/bolton/treetops-play-and-party-cafe) in Golborne charges £180 for up to 15 children for a weekday after-school party, £15.99 per child at weekends (minimum 12), and £425 for VIP exclusive hire for up to 20 children. Package contents and prices change, so confirm with the venue before booking.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly soft play',
+        paragraphs: [
+          "[Playtopia Play Centre](/soft-play/bolton/playtopia-play-centre) is the one venue on this page marked SEN-friendly in our listings, and its own site says it welcomes children with additional needs and asks families to call ahead so it can accommodate them — but we could not verify a regular dedicated SEN session time for Bolton, so ring ahead. [Monkey Playland](/soft-play/bolton/monkey-playland) in Haslingden has a sensory room for babies and children with disabilities, alongside its toddler and baby areas.",
+          "None of the other Bolton-proper venues advertises a dedicated SEN session on its own website. [Gravity Active Warrington](/soft-play/bolton/gravity-active-warrington) is listed as running SEN sessions, but third-party listings say the venue has permanently closed, so check whether it is still operating before travelling. Smaller and quieter options are [Bee Hive Wacky Warehouse](/soft-play/bolton/bee-hive-wacky-warehouse-bolton-preston) on a term-time weekday morning, when its Tots Club is under-5s only, and [Amazonia Bolton](/soft-play/bolton/amazonia-bolton-bolton-preston) on a weekday, when its soft play opens at 11am. Session times change, so ask each venue what is running and when.",
+        ],
+      },
+      {
+        heading: 'Trampoline parks and older children',
+        paragraphs: [
+          "Bolton's own trampoline park is not in our directory yet: Jump Xtreme & That Fun Place at Trinity Retail Park (BL2 1HY) combines trampolining for ages 4 and over with a three-level soft play area for under-10s, and is open Thursday to Monday 10am to 6pm in term time (closed Tuesdays and Wednesdays) and every day in school holidays. [Party and Play Funhouse Bolton](/soft-play/bolton/party-and-play-funhouse-bolton-bolton-preston) has laser tag for ages 6 and over as well as its soft play for up to-12s, and [Amazonia Bolton](/soft-play/bolton/amazonia-bolton-bolton-preston) has an 18-hole adventure golf course alongside its frame for ages 4 to 14 — the golf runs until 10pm on Thursdays, Fridays and Saturdays, later than any soft play in town.",
+          "Around Bolton, [Velocity Trampoline Park](/soft-play/bolton/velocity-trampoline-park) in Wigan has trampolining, clip 'n' climb and soft play, with general admission at £12 for ages 7 and over and a toddler-and-adult ticket at £16 — although one listings site says it has permanently closed, so check before travelling. [Gravity Active Warrington](/soft-play/bolton/gravity-active-warrington) is a trampoline park with a toddler zone and SEN sessions, but third-party listings say it has permanently closed. For a full day out, [Gulliver's World Theme Park](/soft-play/bolton/gulliver-s-world-theme-park) in Warrington is a theme park with rides and play areas rather than a soft play centre. For Manchester, see [soft play in Manchester](/soft-play/manchester).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Bolton?',
+        answer:
+          "The cheapest child ticket we verified is at [Amazonia Bolton](/soft-play/bolton/amazonia-bolton-bolton-preston): £4 for ages 1 to 3 and £6 for ages 4 and over, with adults £1.20 and under-1s free — though its older site still shows £3.50 and £5.50. [Bee Hive Wacky Warehouse](/soft-play/bolton/bee-hive-wacky-warehouse-bolton-preston) is £6 per child, with a term-time Tots Club at £4.50 for under-5s, and [Playtopia Play Centre](/soft-play/bolton/playtopia-play-centre) is £5.50 per child off-peak when booked online. Prices as published on the venues' own websites on 3 December 2026.",
+      },
+      {
+        question: 'Which soft play in Bolton is best for toddlers?',
+        answer:
+          "[Playtopia Play Centre](/soft-play/bolton/playtopia-play-centre) is the one venue on this page listed with a toddler area, with a separate area for under-2s and a toddler frame for ages 2 to 5. [Amazonia Bolton](/soft-play/bolton/amazonia-bolton-bolton-preston) has a smaller frame for under-3s, [Fun Valley bolton](/soft-play/bolton/fun-valley-bolton-bolton-preston) has a toddler play frame, and [Party and Play Funhouse Bolton](/soft-play/bolton/party-and-play-funhouse-bolton-bolton-preston) has age-specific areas for babies and toddlers. The Bee Hive's Tots Club is under-5s only on term-time weekday mornings.",
+      },
+      {
+        question: 'Where can I have a soft play party in Bolton?',
+        answer:
+          "The cheapest per-child party in Bolton is £12 at [Bee Hive Wacky Warehouse](/soft-play/bolton/bee-hive-wacky-warehouse-bolton-preston). [Fun Valley bolton](/soft-play/bolton/fun-valley-bolton-bolton-preston) is £15 per child for 105 minutes, [Playtopia Play Centre](/soft-play/bolton/playtopia-play-centre) parties start from £10 per child off-peak with private hire at £750, and [Party and Play Funhouse Bolton](/soft-play/bolton/party-and-play-funhouse-bolton-bolton-preston) is £25.20 per child for its Premium, Deluxe and VIP packages. Around Bolton, Mini's in Preston starts from £11.75 per child and Monkey Playland in Haslingden from £129.99.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Bolton?',
+        answer:
+          "[Playtopia Play Centre](/soft-play/bolton/playtopia-play-centre) is the one venue on this page marked SEN-friendly in our listings; its own site says it welcomes children with additional needs and asks families to call ahead, but we could not verify a regular SEN session time. [Monkey Playland](/soft-play/bolton/monkey-playland) in Haslingden has a sensory room for babies and children with disabilities. None of the other Bolton venues advertises a dedicated SEN session, so ask each venue what it runs and when.",
+      },
+      {
+        question: 'Is there a trampoline park in Bolton?',
+        answer:
+          "Yes — Jump Xtreme & That Fun Place at Trinity Retail Park (BL2 1HY) is Bolton's trampoline park, with trampolining for ages 4 and over and a soft play area for under-10s, open Thursday to Monday 10am to 6pm in term time and every day in school holidays. It is not yet listed in our directory, so we cannot link to it here. The nearest listed trampoline parks are Velocity in Wigan and Gravity Active in Warrington, but listings sites say both may have closed, so check before travelling.",
+      },
+      {
+        question: 'Which soft play in Bolton opens latest?',
+        answer:
+          "For soft play, the [Bee Hive Wacky Warehouse](/soft-play/bolton/bee-hive-wacky-warehouse-bolton-preston) stays open latest — until 8pm on Fridays and Saturdays, and 7pm other days, with last admission an hour before closing — though its own site gives conflicting hours, so check before you go. [Playtopia Play Centre](/soft-play/bolton/playtopia-play-centre) is open until 6:30pm at weekends, [Fun Valley bolton](/soft-play/bolton/fun-valley-bolton-bolton-preston) until 6pm Tuesday to Sunday, and [Amazonia Bolton](/soft-play/bolton/amazonia-bolton-bolton-preston) soft play closes at 6pm (5pm Sundays), although its adventure golf runs until 10pm from Thursday to Saturday.",
+      },
+      {
+        question: 'Is there soft play in Bolton town centre?',
+        answer:
+          "Yes. [Amazonia Bolton](/soft-play/bolton/amazonia-bolton-bolton-preston) is in the Vaults at Market Place Shopping Centre on Knowsley Street, with a frame for ages 4 to 14, a smaller frame for under-3s and adventure golf. It is open 11am to 6pm Monday to Friday, 10am to 6pm on Saturdays and 11am to 5pm on Sundays. The other Bolton venues are outside the centre: Fun Valley on Blackburn Road, Playtopia in Breightmet, the Bee Hive in Lostock and Party and Play Funhouse in Westhoughton.",
       },
     ],
   },
