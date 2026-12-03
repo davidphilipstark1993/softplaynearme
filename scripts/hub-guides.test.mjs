@@ -80,7 +80,7 @@ test('guide hubs: title "Soft Play in {Area}: N Indoor Play Centres (year)" with
   assert.equal(buildGuideTitle('Worthing', 1, 2026), 'Soft Play in Worthing: 1 Indoor Play Centre (2026)')
 })
 
-test('guide hubs: FAQ covers cheapest, toddlers, open late, SEN, parties and trampolines; max 7', { skip }, async () => {
+test('guide hubs: FAQ covers cheapest, toddlers, open late, SEN, parties and trampolines; max 9', { skip }, async () => {
   const { getHubGuide, composeGuideFaqs, MAX_FAQS } = await import('../lib/hubGuides.ts')
   const generic = [
     { question: 'How many soft play centres are there in X?', answer: 'n' },
@@ -99,6 +99,26 @@ test('guide hubs: FAQ covers cheapest, toddlers, open late, SEN, parties and tra
       assert.match(qs, topic, `${city} FAQ has no ${topic} question`)
     }
     for (const f of getHubGuide(city).faqs) assert.ok(f.answer.length > 40, `${city}: thin answer to ${f.question}`)
+  }
+})
+
+test('guide hubs: every guide FAQ renders — no custom question is cut off by the cap', { skip }, async () => {
+  const { getHubGuide, composeGuideFaqs, MAX_FAQS } = await import('../lib/hubGuides.ts')
+  const generic = [
+    { question: 'How many soft play centres are there in X?', answer: 'n' },
+    { question: 'Which soft play centres in X are the best rated?', answer: 'n' },
+    { question: 'Is there soft play for toddlers in X?', answer: 'n' },
+    { question: 'Can I book a birthday party at soft play in X?', answer: 'n' },
+    { question: 'Is there SEN-friendly soft play in X?', answer: 'n' },
+    { question: 'How much does soft play cost in X?', answer: 'n' },
+  ]
+  // Regression test for the Dec 2026 bug: kept generics came first and the cap cut off
+  // the guide's last 1–2 questions ("open latest", "town centre") on 19 hubs.
+  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend', 'carlisle', 'beverley', 'bournemouth', 'plymouth']) {
+    const g = getHubGuide(city)
+    const faqs = composeGuideFaqs(g, generic)
+    assert.ok(faqs.length <= MAX_FAQS, `${city}: ${faqs.length}`)
+    for (const f of g.faqs) assert.ok(faqs.includes(f), `${city}: custom FAQ never renders: ${f.question}`)
   }
 })
 
