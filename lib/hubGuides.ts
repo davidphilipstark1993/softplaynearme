@@ -1023,11 +1023,18 @@ const GUIDES: Record<string, HubGuide> = {
     ],
   },
   leicester: {
-    // From our listings (Google Places names, types and postcodes; council areas and wards from
-    // postcodes.io), checked 25 November 2026. No prices are held, so none are quoted.
-    // Title kept: Leicester is a benchmark hub in the 12 Nov title comparison.
-    kind: 'listings',
-    contentUpdated: '2026-11-25',
+    // Prices, hours, ages, toddler/SEN/party details read from each venue's own
+    // website on 3 December 2026 (see verification notes). No usable price is
+    // published on the venue's own website for Noah's Ark, Parklands Play World,
+    // Little Cobblers or Sunnyside Adventure, so none is quoted for them.
+    // Beanies Soft Play closed in May 2026 and Ninja Warrior UK Leicester has
+    // closed; neither is listed as open. Soft Play Creation Station is a soft
+    // play equipment manufacturer, What A Goal's soft play is Rascal Ranch, and
+    // Aylestone Leisure Centre has no soft play, so none of the three is
+    // described as soft play here. Title kept: Leicester is a benchmark hub in
+    // the 12 Nov title comparison.
+    verifiedOn: '3 December 2026',
+    contentUpdated: '2026-12-03',
     keepGeneratedTitle: true,
     keepGenericFaqs: [/^How many soft play/, /best rated/],
     nearbyHubs: [
@@ -1039,49 +1046,84 @@ const GUIDES: Record<string, HubGuide> = {
       {
         heading: 'Soft play in Leicester: where it is',
         paragraphs: [
-          "In the city, [Rascal Ranch](/soft-play/leicester/rascal-ranch-leicester) on Trevanth Road and [Northfields Playbarn](/soft-play/leicester/northfields-playbarn-leicester) on Gipsy Lane are both in the north-east (Troon ward, LE4 and LE5), and [Fun Valley](/soft-play/leicester/fun-valley) is on Evington Valley Road (LE5). [Party House](/soft-play/leicester/party-house-leicester) (LE4) and [Soft Play Parties](/soft-play/leicester/soft-play-parties-leicester) (LE3) are party venues. In the city centre, [Boost Trampoline Park](/soft-play/leicester/boost-trampoline-park) is on St George Street and [Ninja Warrior UK Adventure](/soft-play/leicester/ninja-warrior-uk-adventure) is at St Georges Retail Park.",
-          "Just outside the city boundary: Oadby has [Petite Street Play Village](/soft-play/leicester/petite-street-play-village-leicester) and [Parklands Play World](/soft-play/leicester/parklands-play-world-leicester), Wigston has [Two Steeples Wacky Warehouse](/soft-play/leicester/two-steeples-wacky-warehouse-leicester) and [Varney's Fun Factory](/soft-play/leicester/varney-s-fun-factory-kids-parties-leicestershire-leicester), and around Meridian (LE19) are [360 Play](/soft-play/leicester/360-play-leicester-family-entertainment-centre-and-party-venue-leicester) and [Bees Knees Wacky Warehouse](/soft-play/leicester/bees-knees-wacky-warehouse-leicester). [Enderby Leisure & Golf Centre](/soft-play/leicester/enderby-leisure-golf-centre-leicester) is in Enderby and [Tots Play](/soft-play/leicester/tots-play-baby-development-and-toddler-classes-blaby-whetstone-desford-leicester) in Whetstone.",
-          "Further out in Leicestershire: [Mini Mischiefs](/soft-play/leicester/mini-mischiefs) in Market Harborough; [Smallville Roleplay](/soft-play/leicester/smallville-roleplay-leicester) and [Little Cobblers Play Barn](/soft-play/leicester/little-cobblers-play-barn-leicester) east of the city in the Billesdon and Tilton area (LE7); [The Hub](/soft-play/leicester/the-hub-cafe-soft-play-leicester) in Syston, [Beanies](/soft-play/leicester/beanies-soft-play-leicester) in Anstey and [Noah's Ark](/soft-play/leicester/noah-s-ark-soft-play-centre) in Shepshed; [Jungle Bugs](/soft-play/leicester/jungle-bugs-soft-play-leicester) in Melton Mowbray; and [Sunnyside Adventure](/soft-play/leicester/sunnyside-adventure-leicester) and [Little Dragon's Den](/soft-play/leicester/little-dragon-s-den-soft-play-parties-leicester) around Coalville (LE67). For Loughborough, see [soft play in Loughborough](/soft-play/loughborough).",
+          "In the city, [Rascal Ranch](/soft-play/leicester/rascal-ranch-leicester) on Trevanth Road and [Fun Valley](/soft-play/leicester/fun-valley) on Evington Valley Road are the two big soft play frames closest to the centre, and [Boost Trampoline Park](/soft-play/leicester/boost-trampoline-park) is on St George Street in the city centre. [Northfields Playbarn](/soft-play/leicester/northfields-playbarn-leicester) on Gipsy Lane is an adventure playground for ages 6–15 rather than a soft play frame, and [Party House](/soft-play/leicester/party-house-leicester) on Devonshire Road is a party venue with a soft play area, not a drop-in centre.",
+          "South of the city, Oadby has [Petite Street Play Village](/soft-play/leicester/petite-street-play-village-leicester) at Stoughton Grange and [Parklands Play World](/soft-play/leicester/parklands-play-world-leicester) at Parklands Leisure Centre, and Wigston has [Two Steeples Wacky Warehouse](/soft-play/leicester/two-steeples-wacky-warehouse-leicester) on Bell Street and [Varney's Fun Factory](/soft-play/leicester/varney-s-fun-factory-kids-parties-leicestershire-leicester) in South Wigston, which is party-only. Around Meridian Leisure Park (LE19) are [360 Play](/soft-play/leicester/360-play-leicester-family-entertainment-centre-and-party-venue-leicester) and [Bees Knees Wacky Warehouse](/soft-play/leicester/bees-knees-wacky-warehouse-leicester), with [Enderby Leisure & Golf Centre](/soft-play/leicester/enderby-leisure-golf-centre-leicester) a short drive away in Enderby.",
+          "Further out in Leicestershire: [Mini Mischiefs](/soft-play/leicester/mini-mischiefs) in Market Harborough; [Jungle Bugs Soft Play](/soft-play/leicester/jungle-bugs-soft-play-leicester) in Melton Mowbray; [Noah's Ark Soft Play Centre](/soft-play/leicester/noah-s-ark-soft-play-centre) in Shepshed; [The Hub (Cafe & Soft Play)](/soft-play/leicester/the-hub-cafe-soft-play-leicester) in Syston; [Smallville Roleplay](/soft-play/leicester/smallville-roleplay-leicester) and [Little Cobblers Play Barn](/soft-play/leicester/little-cobblers-play-barn-leicester) east of the city around Billesdon; [Sunnyside Adventure](/soft-play/leicester/sunnyside-adventure-leicester) at Ibstock and [Little Dragon's Den Soft Play & Parties](/soft-play/leicester/little-dragon-s-den-soft-play-parties-leicester) in Coalville; [Hinckley Leisure Centre](/soft-play/leicester/hinckley-leisure-centre-leicester) in Hinckley; and [Windmill Adventure Play](/soft-play/leicester/windmill-adventure-play-leicester) at Windmill Farm Park near Kibworth Harcourt. For Loughborough, see [soft play in Loughborough](/soft-play/loughborough).",
+          "The highest-rated venues we list are [Tots Play Blaby, Whetstone & Desford](/soft-play/leicester/tots-play-baby-development-and-toddler-classes-blaby-whetstone-desford-leicester) at 5.0 from 65 reviews, [Petite Street Play Village](/soft-play/leicester/petite-street-play-village-leicester) at 4.9 from 125 and [Jungle Bugs Soft Play](/soft-play/leicester/jungle-bugs-soft-play-leicester) at 4.9 from 123. The most-reviewed are [Boost Trampoline Park](/soft-play/leicester/boost-trampoline-park) (4.2 from 1,419 reviews) and [Hinckley Leisure Centre](/soft-play/leicester/hinckley-leisure-centre-leicester) (4.3 from 1,106).",
+        ],
+      },
+      {
+        heading: 'Prices: what soft play costs around Leicester',
+        paragraphs: [
+          "The cheapest play is at the community end: [Little Dragon's Den Soft Play & Parties](/soft-play/leicester/little-dragon-s-den-soft-play-parties-leicester) in Coalville charges £3 per person (over 12 months) for its Monday morning stay-and-play sessions, and [Jungle Bugs Soft Play](/soft-play/leicester/jungle-bugs-soft-play-leicester) in Melton Mowbray is £5 for children aged 2 and over, with babies from £1. [Rascal Ranch](/soft-play/leicester/rascal-ranch-leicester) is £5 for babies aged 8–11 months, £5.50 for ages 1–3 and £6.50 for ages 4 and over, with adults £2.75, and its Wednesday deal is child entry plus a kids lunch for £10 after 3pm in term time. The Wacky Warehouses run a Tots Club for under-5s only on term-time mornings at £4.50 per child.",
+          "[Mini Mischiefs](/soft-play/leicester/mini-mischiefs) in Market Harborough is £6.95 per child with adults £1 and pre-walkers free, for ages 0–10. [Bees Knees Wacky Warehouse](/soft-play/leicester/bees-knees-wacky-warehouse-leicester) and [Two Steeples Wacky Warehouse](/soft-play/leicester/two-steeples-wacky-warehouse-leicester) are both £6 per child, with adults and babies under 12 months free. [Fun Valley](/soft-play/leicester/fun-valley) is £7.50 for under-4s and £8.50 for ages 4 and over, with adults £2 and under-1s free. [Enderby Leisure & Golf Centre](/soft-play/leicester/enderby-leisure-golf-centre-leicester) soft play is £7.50 for ages 3 and over including one adult free, and £4.25 for ages 1–2, with under-1s free. [Hinckley Leisure Centre](/soft-play/leicester/hinckley-leisure-centre-leicester) soft play is £6.30 for non-members (£5.30 for children on swim lessons).",
+          "The role-play villages charge per session: [Petite Street Play Village](/soft-play/leicester/petite-street-play-village-leicester) is £8 per child and £2 per adult for 90 minutes, with under-1s free alongside a paying sibling and £5 child tickets on Fiver Fridays, while [Smallville Roleplay](/soft-play/leicester/smallville-roleplay-leicester) is £7.50 per child, £2 per adult and £3 for non-walkers aged 4 months and over. [The Hub (Cafe & Soft Play)](/soft-play/leicester/the-hub-cafe-soft-play-leicester) in Syston is £6 for children aged 12 months and over and £3 for under-12-months in 90-minute sessions for ages 5 and under. At the top end, [360 Play](/soft-play/leicester/360-play-leicester-family-entertainment-centre-and-party-venue-leicester) is £12.95 off-peak (£13.95 peak) for ages 1–3 and £14.95 (£16.95 peak) for ages 4–12, with adults £6.95 (£7.95 peak) and a £1.99 booking fee. [Parklands Play World](/soft-play/leicester/parklands-play-world-leicester) and [Little Cobblers Play Barn](/soft-play/leicester/little-cobblers-play-barn-leicester) do not publish prices on their own websites, and neither do [Noah's Ark Soft Play Centre](/soft-play/leicester/noah-s-ark-soft-play-centre) or [Sunnyside Adventure](/soft-play/leicester/sunnyside-adventure-leicester) — prices are shown when you book. Prices change, so confirm with the venue before travelling.",
         ],
       },
       {
         heading: 'Babies and toddlers',
         paragraphs: [
-          "Tots Play in Whetstone runs baby development and toddler classes and is listed with both a baby and a toddler area. Mini Mischiefs in Market Harborough is listed with a toddler area, a café and party bookings. Smallville Roleplay is a role-play centre, which suits younger children who prefer pretend play to a big frame. The Hub in Syston, Beanies in Anstey, Noah's Ark in Shepshed and Sunnyside Adventure are all listed with a café.",
+          "[Petite Street Play Village](/soft-play/leicester/petite-street-play-village-leicester) and [Smallville Roleplay](/soft-play/leicester/smallville-roleplay-leicester) are role-play villages that suit toddlers and pre-schoolers, with 90-minute sessions and no big frame to compete with. [The Hub (Cafe & Soft Play)](/soft-play/leicester/the-hub-cafe-soft-play-leicester) in Syston takes ages 5 and under only and caps sessions at 25 children, and [Little Cobblers Play Barn](/soft-play/leicester/little-cobblers-play-barn-leicester) is for ages 6 months to 7 years. [Jungle Bugs Soft Play](/soft-play/leicester/jungle-bugs-soft-play-leicester) has separate baby and toddler zones alongside its two-storey frame for ages up to 8, and [Mini Mischiefs](/soft-play/leicester/mini-mischiefs) has dedicated baby and toddler areas for ages 0–10.",
+          "[Little Dragon's Den Soft Play & Parties](/soft-play/leicester/little-dragon-s-den-soft-play-parties-leicester) runs stay-and-play sessions for pre-schoolers on Monday mornings, and both Wacky Warehouses run a Tots Club for under-5s only on term-time mornings. [Tots Play Blaby, Whetstone & Desford](/soft-play/leicester/tots-play-baby-development-and-toddler-classes-blaby-whetstone-desford-leicester) is not a soft play centre — it runs baby development and toddler classes (baby massage, yoga, signing and sensory play) from birth to age 4, bookable in blocks.",
         ],
       },
       {
         heading: 'Birthday parties',
         paragraphs: [
-          "Venues listed for party bookings are Mini Mischiefs, 360 Play at Meridian Leisure Park, Varney's Fun Factory in Wigston, Little Dragon's Den near Coalville, and the party venues Party House and Soft Play Parties in the city. Packages and prices are set by each venue, so ask them for a current quote.",
+          "The cheapest per-child parties are at the Wacky Warehouses: [Bees Knees Wacky Warehouse](/soft-play/leicester/bees-knees-wacky-warehouse-leicester) and [Two Steeples Wacky Warehouse](/soft-play/leicester/two-steeples-wacky-warehouse-leicester) both charge £12 per child, including food, a host and party bags. [Mini Mischiefs](/soft-play/leicester/mini-mischiefs) parties start at £12.95 per child, and [Smallville Roleplay](/soft-play/leicester/smallville-roleplay-leicester) charges £15 per child for a mini party (up to 10 children) or £280 for exclusive hire for 15 children. [360 Play](/soft-play/leicester/360-play-leicester-family-entertainment-centre-and-party-venue-leicester) party bundles are £25 per child on Fridays, Saturdays and Sundays.",
+          "For exclusive hire, [Petite Street Play Village](/soft-play/leicester/petite-street-play-village-leicester) is £195, [The Hub (Cafe & Soft Play)](/soft-play/leicester/the-hub-cafe-soft-play-leicester) is £400–£475 for up to 15 children, [Little Cobblers Play Barn](/soft-play/leicester/little-cobblers-play-barn-leicester) is £385 for 15 children, and [Little Dragon's Den Soft Play & Parties](/soft-play/leicester/little-dragon-s-den-soft-play-parties-leicester) is £150 for a 3-hour party. [Varney's Fun Factory](/soft-play/leicester/varney-s-fun-factory-kids-parties-leicestershire-leicester) in South Wigston is party-only: its bouncy castle and slide party is from £249 for up to 25 children, with soft play as an optional extra. [Boost Trampoline Park](/soft-play/leicester/boost-trampoline-park) parties start at £22.95 per child, and [Windmill Adventure Play](/soft-play/leicester/windmill-adventure-play-leicester) parties start at £17.95 per child. [Fun Valley](/soft-play/leicester/fun-valley) and [Noah's Ark Soft Play Centre](/soft-play/leicester/noah-s-ark-soft-play-centre) also take party bookings; [Rascal Ranch](/soft-play/leicester/rascal-ranch-leicester) runs three party slots a day (10:30am, 1pm and 3:30pm) with prices on enquiry.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly soft play',
+        paragraphs: [
+          "[Noah's Ark Soft Play Centre](/soft-play/leicester/noah-s-ark-soft-play-centre) in Shepshed keeps Mondays as a dedicated SEN day — call the centre for details. [Mini Mischiefs](/soft-play/leicester/mini-mischiefs) runs a Special Needs morning on the first Sunday of every month, 8:30–9:30am, at £4.50 per child, with exclusive use of the frame for that hour. [Boost Trampoline Park](/soft-play/leicester/boost-trampoline-park) runs SEN sessions on Wednesday and Sunday afternoons (4–6pm).",
+          "Smaller, calmer venues suit children who find big frames overwhelming: [The Hub (Cafe & Soft Play)](/soft-play/leicester/the-hub-cafe-soft-play-leicester) caps sessions at 25 children and only takes ages 5 and under, [Little Dragon's Den Soft Play & Parties](/soft-play/leicester/little-dragon-s-den-soft-play-parties-leicester) is a small community-centre stay-and-play for pre-schoolers, and [Petite Street Play Village](/soft-play/leicester/petite-street-play-village-leicester) runs a monthly Story Club, a calm 90-minute story and play session for toddlers. What each venue offers varies, so ask the venue what it runs and when.",
+        ],
+      },
+      {
+        heading: 'Trampoline parks and bigger kids',
+        paragraphs: [
+          "[Boost Trampoline Park](/soft-play/leicester/boost-trampoline-park) is the city-centre trampoline park: Open Play is £14.95 per person for 90 minutes (ages 4 and over), with a £1.50 online booking fee, and it has a soft play area for under-4s and family play sessions. [Ninja Warrior UK Adventure Leicester](/soft-play/leicester/ninja-warrior-uk-adventure) has closed — its own website now says so — so Boost is the only trampoline park in the city itself.",
+          "For older children who have outgrown soft play frames, [Fun Valley](/soft-play/leicester/fun-valley) has a junior ninja climbing course and a climbing wall, [Parklands Play World](/soft-play/leicester/parklands-play-world-leicester) has trampolines built into its four-tier frame, and [Hinckley Leisure Centre](/soft-play/leicester/hinckley-leisure-centre-leicester) has a three-storey soft play for ages up to 12. For a full day out, [Windmill Adventure Play](/soft-play/leicester/windmill-adventure-play-leicester) is the indoor play barn at Windmill Farm Park near Kibworth: farm entry is from £8.95 per person (£11.95 at peak times) and includes the farm, animals and indoor play, with under-2s free — but the farm opens seasonally, so check its website before travelling.",
         ],
       },
     ],
     faqs: [
       {
-        question: 'Is there soft play in Leicester city centre?',
+        question: 'What is the cheapest soft play in Leicester?',
         answer:
-          "The city centre has Boost Trampoline Park on St George Street and Ninja Warrior UK Adventure at St Georges Retail Park. The nearest soft play frames are Rascal Ranch and Northfields Playbarn to the north-east and Fun Valley on Evington Valley Road.",
-      },
-      {
-        question: 'Is there soft play in Oadby and Wigston?',
-        answer:
-          "Yes. Oadby has Petite Street Play Village and Parklands Play World, and Wigston has Two Steeples Wacky Warehouse and Varney's Fun Factory, which is listed for parties.",
+          "The cheapest session we found is the Monday morning stay-and-play at [Little Dragon's Den Soft Play & Parties](/soft-play/leicester/little-dragon-s-den-soft-play-parties-leicester) in Coalville at £3 per person over 12 months. For a standard child ticket, [Rascal Ranch](/soft-play/leicester/rascal-ranch-leicester) starts at £5 and [Jungle Bugs Soft Play](/soft-play/leicester/jungle-bugs-soft-play-leicester) is £5 for ages 2 and over, while the Wacky Warehouses run a term-time Tots Club at £4.50 per child and [Petite Street Play Village](/soft-play/leicester/petite-street-play-village-leicester) charges £5 per child on Fiver Fridays.",
       },
       {
         question: 'Where can I take a baby or toddler to soft play near Leicester?',
         answer:
-          "Tots Play in Whetstone runs baby and toddler classes and is listed with baby and toddler areas, and Mini Mischiefs in Market Harborough is listed with a toddler area. Smallville Roleplay, a role-play centre, suits younger children too.",
+          "[Petite Street Play Village](/soft-play/leicester/petite-street-play-village-leicester) and [Smallville Roleplay](/soft-play/leicester/smallville-roleplay-leicester) are role-play villages for toddlers and pre-schoolers, [The Hub (Cafe & Soft Play)](/soft-play/leicester/the-hub-cafe-soft-play-leicester) takes ages 5 and under only, and [Little Cobblers Play Barn](/soft-play/leicester/little-cobblers-play-barn-leicester) is for ages 6 months to 7 years. [Jungle Bugs Soft Play](/soft-play/leicester/jungle-bugs-soft-play-leicester) and [Mini Mischiefs](/soft-play/leicester/mini-mischiefs) both have separate baby and toddler zones, and the Wacky Warehouses run under-5s-only Tots Clubs on term-time mornings.",
+      },
+      {
+        question: 'Which soft play near Leicester opens latest?',
+        answer:
+          "[Bees Knees Wacky Warehouse](/soft-play/leicester/bees-knees-wacky-warehouse-leicester) stays open until 8pm on Fridays and Saturdays (9am–7pm other days, last admission an hour before closing). [Boost Trampoline Park](/soft-play/leicester/boost-trampoline-park) is open until 7pm every day, and [Hinckley Leisure Centre](/soft-play/leicester/hinckley-leisure-centre-leicester) soft play runs until 7pm on weekdays. Most other venues close between 4pm and 6pm.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Leicester?',
+        answer:
+          "[Noah's Ark Soft Play Centre](/soft-play/leicester/noah-s-ark-soft-play-centre) keeps Mondays as a dedicated SEN day, and [Mini Mischiefs](/soft-play/leicester/mini-mischiefs) runs a Special Needs morning on the first Sunday of each month (8:30–9:30am, £4.50 per child). [Boost Trampoline Park](/soft-play/leicester/boost-trampoline-park) runs SEN sessions on Wednesday and Sunday afternoons. Smaller venues such as [The Hub (Cafe & Soft Play)](/soft-play/leicester/the-hub-cafe-soft-play-leicester), which caps sessions at 25 children, are calmer than the big frames.",
       },
       {
         question: 'Where can I have a soft play party in Leicester?',
         answer:
-          "Mini Mischiefs, 360 Play at Meridian Leisure Park, Varney's Fun Factory in Wigston and Little Dragon's Den near Coalville are listed for parties, as are the city party venues Party House and Soft Play Parties. Ask each venue for current packages and prices.",
+          "The cheapest per-child parties are £12 at [Bees Knees Wacky Warehouse](/soft-play/leicester/bees-knees-wacky-warehouse-leicester) and [Two Steeples Wacky Warehouse](/soft-play/leicester/two-steeples-wacky-warehouse-leicester), and from £12.95 at [Mini Mischiefs](/soft-play/leicester/mini-mischiefs). [Smallville Roleplay](/soft-play/leicester/smallville-roleplay-leicester) charges £15 per child for a mini party or £280 for exclusive hire, and [360 Play](/soft-play/leicester/360-play-leicester-family-entertainment-centre-and-party-venue-leicester) is £25 per child at weekends. [Varney's Fun Factory](/soft-play/leicester/varney-s-fun-factory-kids-parties-leicestershire-leicester) in South Wigston is party-only, from £249 for up to 25 children.",
       },
       {
-        question: 'Is there soft play in Leicestershire outside the city?',
+        question: 'Where are the trampoline parks near Leicester?',
         answer:
-          "Yes: Mini Mischiefs in Market Harborough, Jungle Bugs in Melton Mowbray, Noah's Ark in Shepshed, The Hub in Syston, Beanies in Anstey, Smallville Roleplay and Little Cobblers Play Barn east of the city, and Sunnyside Adventure and Little Dragon's Den around Coalville. Loughborough has its own page.",
+          "[Boost Trampoline Park](/soft-play/leicester/boost-trampoline-park) on St George Street is the trampoline park in the city centre: Open Play is £14.95 per person for 90 minutes. Ninja Warrior UK Adventure Leicester has closed. [Fun Valley](/soft-play/leicester/fun-valley) has a junior ninja climbing course rather than trampolines, and [Parklands Play World](/soft-play/leicester/parklands-play-world-leicester) has trampolines built into its soft play frame.",
+      },
+      {
+        question: 'Is there soft play in Leicester city centre?',
+        answer:
+          "The city centre has [Boost Trampoline Park](/soft-play/leicester/boost-trampoline-park) on St George Street; Ninja Warrior UK Adventure at St Georges Retail Park has closed. The nearest soft play frames are [Rascal Ranch](/soft-play/leicester/rascal-ranch-leicester) and [Fun Valley](/soft-play/leicester/fun-valley) to the north-east; Rascal Ranch is open 10am–6pm daily and Fun Valley 10am–6pm Tuesday to Sunday in term time.",
       },
     ],
   },
@@ -1143,6 +1185,304 @@ const GUIDES: Record<string, HubGuide> = {
         question: 'Where are the trampoline parks near Norwich?',
         answer:
           "High Altitude Trampoline Park is on Whiffler Road in Norwich and is listed for parties. On the coast, Jump Warehouse is in Great Yarmouth.",
+      },
+    ],
+  },
+  barnsley: {
+    // Prices, hours, ages, toddler/SEN/party details read from each venue's own
+    // website on 3 December 2026 (see verification notes). No published general
+    // admission price could be found for Playgroots, The Play Village, Tots
+    // Explore, Play Valley Rotherham or Jelly Beans, so none is quoted for them.
+    // Playmania's own entry-prices page lists no prices, so its admission prices
+    // are quoted from kidify and flagged [VERIFY]. Be Our Guest Yorkshire is a
+    // day nursery whose play café is closed for renovation, so it is not named
+    // as a soft play venue. Elsecar Heritage Centre, Elsecar Park, Superbowl UK
+    // and Minsthorpe Leisure Centre have no soft play of their own and are not
+    // named as venues. Jungle Monkeys is in Deepcar, Sheffield (S36) and is
+    // named as a Sheffield venue, not a Barnsley one.
+    // Title kept: Barnsley is a benchmark hub in the 12 Nov title comparison.
+    verifiedOn: '3 December 2026',
+    contentUpdated: '2026-12-03',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [
+      { slug: 'sheffield', label: 'Sheffield' },
+      { slug: 'doncaster', label: 'Doncaster' },
+      { slug: 'huddersfield', label: 'Huddersfield' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Barnsley: where it is',
+        paragraphs: [
+          "Barnsley's soft play is spread between the town centre and the villages around it, rather than clustered in one place. In the town centre, [Adventure Reef](/soft-play/barnsley/adventure-reef) is inside the Metrodome Leisure Complex on Queens Road, and [Playgroots Adventure Cafe Barnsley](/soft-play/barnsley/playgroots-adventure-cafe) is on Meadow Street — both are for younger children, Adventure Reef for ages 0–14 and Playgroots for ages 0–6. Just north of the centre, in Barugh Green, [Chestnut Tree Wacky Warehouse](/soft-play/barnsley/chestnut-tree-wacky-warehouse-barnsley) is at the Chestnut Tree pub on Claycliffe Road, and [SOAR Trampoline Park Barnsley](/soft-play/barnsley/soar-trampoline-park) is on Cannon Way. [The Play Village](/soft-play/barnsley/the-play-village) is at Mapplewell Business Park, and [Tots Explore Play Cafe and Play Area](/soft-play/barnsley/tots-explore-play-cafe-and-play-area-barnsley) is at Shafton Community Centre, near Wombwell.",
+          "South of the town, [Playmania Barnsley](/soft-play/barnsley/playmania) sits inside Elsecar Heritage Centre at Elsecar, and [Cannon Hall Farm](/soft-play/barnsley/cannon-hall-farm) is at Cawthorne, with its own indoor soft play included in farm admission. The highest-rated venues we list are Tots Explore at 5.0 from 31 reviews, Chestnut Tree Wacky Warehouse at 4.8 from 358 reviews and [Jungle Monkeys](/soft-play/barnsley/jungle-monkeys) at 4.8 from 117 reviews — though Jungle Monkeys is in Deepcar, Sheffield (S36), not Barnsley itself. [NovaCity Barnsley](/soft-play/barnsley/novacity-barnsley) on Peel Parade is a parkour and trampoline centre with a soft play area, aimed at older children rather than toddlers.",
+          "The rest of this page covers the towns around Barnsley. In Rotherham there is [Play Valley Rotherham](/soft-play/barnsley/play-valley-rotherham-soft-play-centre-kids-parties) at Wath upon Dearne, [Marquis Wacky Warehouse](/soft-play/barnsley/marquis-wacky-warehouse) at Low Stubbin and [The Play House & Cafe Thurnscoe](/soft-play/barnsley/the-play-house-cafe-thurnscoe) at Thurnscoe. Towards Wakefield there is [The Secret Garden](/soft-play/barnsley/the-secret-garden) at Horbury, [Rainbow Playrooms](/soft-play/barnsley/rainbow-playrooms-barnsley) in Wakefield city centre and [Walnut Tree Wacky Warehouse](/soft-play/barnsley/walnut-tree-wacky-warehouse), while [Hemsworth Waterpark & Playworld](/soft-play/barnsley/hemsworth-waterpark-playworld-barnsley) is an outdoor adventure playground at Kinsley. In Denby Dale, near Huddersfield, there is [Jelly Beans under 5's](/soft-play/barnsley/jelly-beans-under-5-s-barnsley) and [Leapfrogs Playgym Ltd](/soft-play/barnsley/leapfrogs-playgym-ltd-barnsley) at Skelmanthorpe. For Sheffield, see [soft play in Sheffield](/soft-play/sheffield); for Doncaster, see [soft play in Doncaster](/soft-play/doncaster); and for Huddersfield, see [soft play in Huddersfield](/soft-play/huddersfield).",
+        ],
+      },
+      {
+        heading: 'Prices: what a session costs',
+        paragraphs: [
+          "The cheapest published child price we found is the Wacky Warehouse Tots Club: £4.50 per child at [Chestnut Tree Wacky Warehouse](/soft-play/barnsley/chestnut-tree-wacky-warehouse-barnsley) and [Marquis Wacky Warehouse](/soft-play/barnsley/marquis-wacky-warehouse), 9am–3pm on term-time weekdays for under-5s. General admission at both is £6 per child, with adults and under-12-months free. [Adventure Reef](/soft-play/barnsley/adventure-reef) charges £8 per child aged 4–14, £6 for toddlers aged 1–3 and £3 for under-1s, with under-6-months free. [Jungle Monkeys](/soft-play/barnsley/jungle-monkeys) in Deepcar charges £5.95 for ages 1–6 and £1.50 for under-1s for two hours of play, with adults free and under-6-months free with a paying sibling.",
+          "[Playmania Barnsley](/soft-play/barnsley/playmania) charges £3.45 for ages 0–11 months (under-6-months free with a paying sibling), £6.45 for ages 1–3 and £7.45 for ages 4–11, with adults at £1.50 — though these prices come from a listings site, as Playmania's own prices page currently shows no prices. [The Secret Garden](/soft-play/barnsley/the-secret-garden) at Horbury charges £7.20 for ages 1–9 and £3.25 for up to 12 months, with the first adult free and additional adults at £2.75; its Play & Eat deal (play session plus a children's meal) is £9.25 on term-time weekdays. [Cannon Hall Farm](/soft-play/barnsley/cannon-hall-farm) is £7.95 per person on weekdays and £12.95 at weekends and in school holidays, with under-2s free and tickets from £5 depending on arrival time — that covers the whole farm, including the soft play. [Hemsworth Waterpark & Playworld](/soft-play/barnsley/hemsworth-waterpark-playworld-barnsley) is £3 per child for its outdoor adventure playground, open weekends and school holidays in season. We could not find published general admission prices for Playgroots, The Play Village, Tots Explore, Play Valley Rotherham or Jelly Beans, so check with them directly. Prices as published on each venue's own website on 3 December 2026, except where noted.",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "Barnsley is well served for under-5s. [Playgroots Adventure Cafe Barnsley](/soft-play/barnsley/playgroots-adventure-cafe) is built for ages 0–6, with soft play, role play and a baby area, and runs bookable morning and lunchtime sessions on Tuesdays to Fridays. [Tots Explore Play Cafe and Play Area](/soft-play/barnsley/tots-explore-play-cafe-and-play-area-barnsley) is an under-5s play café at Shafton, open Monday to Friday 9:15am–2:30pm, with Sensory Tots classes for ages 3–18 months on Monday mornings. [The Play Village](/soft-play/barnsley/the-play-village) at Mapplewell is for ages 0–8 and is open weekday mornings, 9:30am–2:30pm, closed at weekends.",
+          "[Adventure Reef](/soft-play/barnsley/adventure-reef) has a dedicated exploration area for ages 0–5 alongside its main frame for ages 5–12, and says it is breastfeeding and bottle-feeding friendly, with high chairs and baby changing. [Playmania Barnsley](/soft-play/barnsley/playmania) has a separate under-3s two-tier frame and an over-3s three-tier frame, for ages up to around 11. [Jungle Monkeys](/soft-play/barnsley/jungle-monkeys) in Deepcar is for ages 0–6 only, with a designated baby area for under-1s, and [The Play House & Cafe Thurnscoe](/soft-play/barnsley/the-play-house-cafe-thurnscoe) is for ages 5 and under, with Alfie's Corner for pre-crawlers, a Toddler Jungle for under-2s and a role-play village. In Denby Dale, [Jelly Beans under 5's](/soft-play/barnsley/jelly-beans-under-5-s-barnsley) is for under-5s only, with a soft play frame, ball pool, bouncy castle and ride-ons, and in Wakefield [Rainbow Playrooms](/soft-play/barnsley/rainbow-playrooms-barnsley) is a Montessori-inspired playroom for ages 0–7 with baby-only sessions.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "[Playmania Barnsley](/soft-play/barnsley/playmania) is the most party-focused venue in Barnsley itself: its Play Party is £12.95 per child (minimum 12) for two hours including a party host, boxed meal, 30 minutes in a party room and a free return play pass for the birthday child, with Disco, Character and Football party options from £14.95 to £17.95 per child, and private hire from £325. [Chestnut Tree Wacky Warehouse](/soft-play/barnsley/chestnut-tree-wacky-warehouse-barnsley) and [Marquis Wacky Warehouse](/soft-play/barnsley/marquis-wacky-warehouse) both charge £12 per child for a party with play, food, party bags and a host. [Adventure Reef](/soft-play/barnsley/adventure-reef) parties are £12.99 off-peak and £15.99 at peak, for a minimum of 12 and maximum of 20 children, with 90 minutes of play.",
+          "[Playgroots Adventure Cafe Barnsley](/soft-play/barnsley/playgroots-adventure-cafe) parties start from £220 for up to 16 children, with two hours of exclusive play, a cold picnic buffet, a bubble disco and table decoration; extra children are £12 each and a mascot visit is £30. [Tots Explore Play Cafe and Play Area](/soft-play/barnsley/tots-explore-play-cafe-and-play-area-barnsley) offers exclusive use of the play café from £12 per head for its standard party, £14 for messy play and £15 for games or craft packages. In Rotherham, [Play Valley Rotherham](/soft-play/barnsley/play-valley-rotherham-soft-play-centre-kids-parties) parties start from £13 per person for its two-hour Super Play Party, with Glow parties from £14 and Laser parties at £19.95 per person, and exclusive venue hire from £375. [The Secret Garden](/soft-play/barnsley/the-secret-garden) at Horbury offers exclusive-use parties at £295 plus £14.95 per child. [The Play Village](/soft-play/barnsley/the-play-village) and [Jelly Beans under 5's](/soft-play/barnsley/jelly-beans-under-5-s-barnsley) also take party bookings; ask them for current prices.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly and quieter sessions',
+        paragraphs: [
+          "None of the 26 venues we list under Barnsley is marked SEN-friendly in our listings, but several run quieter sessions. [Play Valley Rotherham](/soft-play/barnsley/play-valley-rotherham-soft-play-centre-kids-parties) runs SEN sessions with reduced capacity, no music and ear defenders to borrow, at £8 per child with parents and carers free; its next session is a SEN Christmas PJ Party on 22 December, 4:30–6:30pm. [Jelly Beans under 5's](/soft-play/barnsley/jelly-beans-under-5-s-barnsley) in Denby Dale runs quieter sessions every Friday from 9am to 10am for under-5s with additional needs — just turn up, no booking needed.",
+          "[Adventure Reef](/soft-play/barnsley/adventure-reef) has a sensory play area and a Chill Out Zone aimed at pre-teens aged 8 and over, though it does not advertise a dedicated SEN session. [NovaCity Barnsley](/soft-play/barnsley/novacity-barnsley) lists a SEND session on Sundays from 10am to 11am. Session times change, so ask each venue what is running and when.",
+        ],
+      },
+      {
+        heading: 'Older children: trampolines, parkour and days out',
+        paragraphs: [
+          "Most of Barnsley's soft play frames top out at age 10 to 12 — Play Valley Rotherham goes up to 12, Adventure Reef to 14 and Playmania to around 11. For older children, [SOAR Trampoline Park Barnsley](/soft-play/barnsley/soar-trampoline-park) in Barugh Green is the main option: Open Jump is £13.50 for one hour or £20 for two hours for ages 4 and over, with a main arena, airbag, dodgeball, battle beam and Wipeout, plus Mini SOARers sessions for ages 2–4 at £5. It is closed on Mondays and Tuesdays in term time. [NovaCity Barnsley](/soft-play/barnsley/novacity-barnsley) on Peel Parade has a trampoline park, a bespoke parkour park, a sprung floor and a soft play area, with open sessions at £11 for one hour or £15 for two hours; its trampoline page quotes £8 for one hour and £10 for two, so confirm before booking.",
+          "For a longer day, [Cannon Hall Farm](/soft-play/barnsley/cannon-hall-farm) at Cawthorne includes indoor and outdoor play areas, a reptile house, tractor rides and animal talks in its farm admission, and is open daily 10am–6pm except Christmas Day and Boxing Day. The Metrodome's [Barnsley Metrodome Waterpark (Calypso Cove)](/soft-play/barnsley/barnsley-metrodome-waterpark-calypso-cove) is on the same site as Adventure Reef for a combined visit, and [Hemsworth Waterpark & Playworld](/soft-play/barnsley/hemsworth-waterpark-playworld-barnsley) at Kinsley is a lakeside park with pedalos, a beach and an outdoor adventure playground — but it is seasonal and weather-dependent, so phone before travelling in winter.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Barnsley?',
+        answer:
+          "The cheapest published child price we found is the Wacky Warehouse Tots Club at Chestnut Tree in Barugh Green and Marquis in Rotherham: £4.50 per child, 9am–3pm on term-time weekdays for under-5s, with adults and under-12-months free. General admission at both is £6 per child. Adventure Reef charges £3 for under-1s (under-6-months free) and £6 for toddlers aged 1–3. Prices as published on the venues' own websites on 3 December 2026.",
+      },
+      {
+        question: 'Which soft play in Barnsley is best for toddlers?',
+        answer:
+          "Playgroots Adventure Cafe in the town centre is built for ages 0–6 with soft play, role play and a baby area. Tots Explore at Shafton is an under-5s play café, and The Play Village at Mapplewell is for ages 0–8. Adventure Reef has a dedicated area for ages 0–5, Playmania has a separate under-3s frame, and Jungle Monkeys in Deepcar is for ages 0–6 only with a baby area for under-1s. The Play House & Cafe at Thurnscoe is for ages 5 and under, with a pre-crawler corner and a toddler area.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Barnsley?',
+        answer:
+          "None of the venues we list is marked SEN-friendly, but several run quieter sessions. Play Valley Rotherham runs SEN sessions with reduced capacity, no music and ear defenders to borrow, at £8 per child with carers free. Jelly Beans in Denby Dale runs quieter sessions every Friday 9–10am for under-5s with additional needs. Adventure Reef has a sensory play area and a Chill Out Zone for ages 8 and over, and NovaCity Barnsley lists a SEND session on Sundays 10–11am. Ask each venue for current times.",
+      },
+      {
+        question: 'Where can I have a soft play party in Barnsley?',
+        answer:
+          "Playmania at Elsecar is the most party-focused, with its Play Party at £12.95 per child (minimum 12) and Disco, Character and Football options from £14.95. Chestnut Tree and Marquis Wacky Warehouses both charge £12 per child, Adventure Reef parties are £12.99 off-peak and £15.99 at peak, and Playgroots parties start from £220 for up to 16 children. Tots Explore offers exclusive use from £12 per head, and Play Valley Rotherham parties start from £13 per person. Prices as published on 3 December 2026.",
+      },
+      {
+        question: 'Is there a trampoline park in Barnsley?',
+        answer:
+          "Yes. SOAR Trampoline Park in Barugh Green has Open Jump at £13.50 for one hour or £20 for two hours for ages 4 and over, with a main arena, airbag, dodgeball and Wipeout, plus Mini SOARers sessions for ages 2–4 at £5. It is closed on Mondays and Tuesdays in term time. NovaCity Barnsley on Peel Parade also has a trampoline park alongside its parkour park, with open sessions at £11 for one hour or £15 for two hours.",
+      },
+      {
+        question: 'Which soft play near Barnsley opens latest?',
+        answer:
+          "The Wacky Warehouses stay open latest: Chestnut Tree in Barugh Green is open until 8pm on Fridays and Saturdays (9am–7pm other days), and Marquis in Rotherham is open until 8pm on Saturdays (9:30am–7pm weekdays, 9am–7pm Sundays). Playmania is open until 6:30pm on Tuesdays, Thursdays and Fridays, and Adventure Reef is open until 6pm daily; The Secret Garden at Horbury is open until 6pm on weekdays — check its weekend hours before you go. Most of the under-5s play cafés close by 2:30pm or 3pm, so check hours before you go.",
+      },
+    ],
+  },
+  bradford: {
+    // Prices, hours, ages, toddler/SEN/party details read from each venue's own
+    // website on 3 December 2026 (see verification notes). No general admission
+    // price could be found for Blessings Play City, Happy Planet Play Centre,
+    // The Hidden Village Keighley or Infinity Bradford, so none is quoted for
+    // them; Megaplay has no findable own website, so its price is from a
+    // third-party listing and its hours conflict across sources. Play Bradford
+    // is an outdoor adventure playground, not indoor soft play, and is covered
+    // separately below. Funzy's own site currently shows a "coming soon" holding
+    // page, so its prices are from third-party listings and flagged [VERIFY].
+    // Title kept: Bradford is a benchmark hub in the 12 Nov title comparison.
+    verifiedOn: '3 December 2026',
+    contentUpdated: '2026-12-03',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [
+      { slug: 'leeds', label: 'Leeds' },
+      { slug: 'halifax', label: 'Halifax' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Bradford: where it is',
+        paragraphs: [
+          "We list 17 venues under Bradford: 14 indoor soft play centres and three bigger adventure attractions. In the city centre, [Funzy](/soft-play/bradford/funzy) is at the Leisure Exchange on Vicar Lane and [Flip Out Bradford](/soft-play/bradford/flip-out) is at The Broadway on Hall Ings. South of the centre are [Insane Air Bradford](/soft-play/bradford/insane-air) on Beckside Road in Wibsey, [5 Alive Bradford Adventure Soft Play Centre](/soft-play/bradford/5-alive-bradford-adventure-soft-play-centre-indoor-football-see-website-for-operating-hours) and [Blessings Play City](/soft-play/bradford/blessings-play-city-bradford) in Manningham, [Megaplay Bradford](/soft-play/bradford/megaplay) on Duncombe Way, and [Grass Hoppers Indoor & Outdoor Play (Tong Garden Centre)](/soft-play/bradford/grass-hoppers-indoor-outdoor-play-tong-garden-centre) at Tong, on the southern edge of the city. In Greengates are [Infinity Bradford](/soft-play/bradford/infinity) at Albion Mills and the outdoor adventure playground [Play Bradford](/soft-play/bradford/play) in Eccleshill, while [Bambinis Play Cafe](/soft-play/bradford/bambinis-play-cafe) is on the Bradford–Leeds edge at Birkenshaw Community Hall.",
+          "The Aire Valley towns have their own venues, and they are not Bradford venues. Shipley and Baildon have [Funopolis](/soft-play/bradford/funopolis) on Dockfield Road, [Happy Planet Play Centre](/soft-play/bradford/happy-planet-play-centre) at Baildon Green Mills and [Jigsaw Juniors Shipley](/soft-play/bradford/jigsaw-juniors-shipley) at The Sidings. Keighley has [Cheeky Monkeys Keighley](/soft-play/bradford/cheeky-monkeys-keighley) in the Airedale Centre on Towngate and [The Hidden Village Keighley](/soft-play/bradford/the-hidden-village-keighley-role-play-village-sensory-room-caf) on the first floor of Churchill House. Queensbury has [Jungle at the Junction](/soft-play/bradford/jungle-at-the-junction) at Black Dyke Mills, and Ilkley has [Dan's Den at Christchurch](/soft-play/bradford/dan-s-den-at-christchurch) at Christchurch on The Grove. The highest-rated venues we list are Bambinis Play Cafe at 4.8 from 80 reviews, The Hidden Village Keighley at 4.8 from 30 and Cheeky Monkeys Keighley at 4.8 from 25, followed by Happy Planet Play Centre at 4.7 from 57 and Infinity Bradford at 4.7 from 276; the most-reviewed are Insane Air Bradford (4.6 from 1,776 reviews), Funzy (4.5 from 1,353) and Funopolis (4.2 from 1,233). The lowest-rated are Flip Out Bradford (3.1 from 192) and Megaplay Bradford (3.3 from 648). For Leeds, see [soft play in Leeds](/soft-play/leeds), and for Halifax see [soft play in Halifax](/soft-play/halifax).",
+        ],
+      },
+      {
+        heading: 'Prices: what a session costs',
+        paragraphs: [
+          "The cheapest sessions we verified are at [Grass Hoppers Indoor & Outdoor Play (Tong Garden Centre)](/soft-play/bradford/grass-hoppers-indoor-outdoor-play-tong-garden-centre), where child tickets on its booking site run from £3.45 to £8.40 depending on the session (under-12-months from £1.25, and two adults go free with each child), and at [Jungle at the Junction](/soft-play/bradford/jungle-at-the-junction) in Queensbury: £1.50 for 0–6 months, £4.25 for 7–23 months and £6.50 for ages 2–8, for two-hour sessions. [Funopolis](/soft-play/bradford/funopolis) in Shipley is £5.95 per child off-peak on term-time weekdays, £7.95 at standard weekend times and £9.95 at peak (weekends 11am–4pm and school holidays), with under-5s £7.95 in the holidays and adults and under-1s always free. In Keighley, [Cheeky Monkeys Keighley](/soft-play/bradford/cheeky-monkeys-keighley) charges £2.99 for under-1s, £4.99 for under-3s, £7.99 for ages 3–6 and £5.99 for ages 7–9, and [Jigsaw Juniors Shipley](/soft-play/bradford/jigsaw-juniors-shipley) charges £3 for under-1s, £7.50 for ages 1–4 and £8.50 for ages 5 and over, with one adult free per child, extra adults £1, and no time limit.",
+          "[Dan's Den at Christchurch](/soft-play/bradford/dan-s-den-at-christchurch) in Ilkley charges £5.95 for a general session, with extra afternoon sessions from 1–3pm at £3. [Bambinis Play Cafe](/soft-play/bradford/bambinis-play-cafe) is £7.50 per child, with siblings over 6 months £5, siblings under 6 months free, and adults £3.95 including a free drink. [5 Alive Bradford Adventure Soft Play Centre](/soft-play/bradford/5-alive-bradford-adventure-soft-play-centre-indoor-football-see-website-for-operating-hours) charges £9 in term time and £10 at weekends and holidays for its junior adventure play and trampoline area (ages 2 and over); its tots area is £7 for ages 1–2 and £8 for ages 2–4 in term time (£8 and £10 at weekends and holidays), with under-1s £3 (£3.50 at weekends). [Insane Air Bradford](/soft-play/bradford/insane-air) soft play is £4, as are its Insane Tots sessions for under-5s; its full Insane Zone is £12 for one hour and £15 for two hours. [Funzy](/soft-play/bradford/funzy) is from £9.95 per person for open play with toddler-only sessions at £6. [Flip Out Bradford](/soft-play/bradford/flip-out) charges by timed arena session: one hour is £14 standard, £10 for under-5s and £10 for an accompanying adult, and two hours is £19 standard. [Megaplay Bradford](/soft-play/bradford/megaplay) is listed from £3.50 per child on a third-party site, but we could not verify that on its own website. Blessings Play City, Happy Planet Play Centre, The Hidden Village Keighley and Infinity Bradford publish no general admission price, so check with them directly. Prices as published on 3 December 2026.",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "Bradford is unusually good for the youngest children, with several venues built for under-5s rather than just tolerating them. [Bambinis Play Cafe](/soft-play/bradford/bambinis-play-cafe) in Birkenshaw is a calm, Montessori-inspired play café for babies, toddlers and pre-school children, with imaginative and sensory toys and role play; sessions are pre-bookable only, on Mondays, Thursdays and Fridays (9:30–11:15am and 11:45am–1:45pm), with community classes on Tuesdays and Wednesdays. [Dan's Den at Christchurch](/soft-play/bradford/dan-s-den-at-christchurch) in Ilkley is for ages 0–8, with a three-level play frame, a baby area and a purpose-built sensory room; it is open Monday to Friday 9:30am–3pm and Saturday 9:30am–12:30pm, closed Sundays. [The Hidden Village Keighley](/soft-play/bradford/the-hidden-village-keighley-role-play-village-sensory-room-caf) is a role-play village for ages 0–8 with seven themed zones and an under-the-sea sensory room included in every 90-minute session, open at weekends.",
+          "[Cheeky Monkeys Keighley](/soft-play/bradford/cheeky-monkeys-keighley) is for ages 6 and under, with a soft play castle, slides and role play, in two-hour sessions. [Jigsaw Juniors Shipley](/soft-play/bradford/jigsaw-juniors-shipley) is for ages 0–8 and has a large sensory room including an area for babies under 12 months. [Happy Planet Play Centre](/soft-play/bradford/happy-planet-play-centre) in Baildon is an eco-friendly, not-for-profit play centre with a large baby area, open Monday to Friday 9:15am–2:30pm in three sessions and private hire only at weekends. [Funopolis](/soft-play/bradford/funopolis) has a toddler soft play zone for ages 0–4, [5 Alive Bradford Adventure Soft Play Centre](/soft-play/bradford/5-alive-bradford-adventure-soft-play-centre-indoor-football-see-website-for-operating-hours) has a dedicated, gated tots area for under-3s that it calls the largest in West Yorkshire, and [Funzy](/soft-play/bradford/funzy) has a smaller play area for under-4s plus toddler-only sessions on weekday mornings (10am–12pm) and at weekends (9–10am). [Insane Air Bradford](/soft-play/bradford/insane-air) runs Insane Tots for under-5s, Monday to Thursday 11am–2pm at £4 per child with one parent free, and [Grass Hoppers Indoor & Outdoor Play (Tong Garden Centre)](/soft-play/bradford/grass-hoppers-indoor-outdoor-play-tong-garden-centre) has a dedicated toddler zone alongside its giant play frame.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "Most of the bigger venues here do parties, and the per-child prices are unusually well published. [Funopolis](/soft-play/bradford/funopolis) in Shipley charges £13.95 per child on weekdays and £15.95 at weekends, with the birthday child free. [5 Alive Bradford Adventure Soft Play Centre](/soft-play/bradford/5-alive-bradford-adventure-soft-play-centre-indoor-football-see-website-for-operating-hours) runs a VIP party at £14.95 per child: 80 minutes of trampoline and play, 40 minutes for lunch, a dedicated host and a hot and cold buffet, with a £50 deposit. [Insane Air Bradford](/soft-play/bradford/insane-air) parties start at £18 per person for one hour of bouncing plus 30 minutes in a party room with food, and its Ultimate package is £24 per person for two hours. [Infinity Bradford](/soft-play/bradford/infinity) parties start from £14.50 per child, with a toddler package from £14.95, an Ultimate package from £16.95 and exclusive VIP hire from £19.95. [Blessings Play City](/soft-play/bradford/blessings-play-city-bradford) charges £14 per child without a party room, £16 with one, and £19 for two hours of exclusive hire, all with 90 minutes of soft play, 30 minutes for food and a party host.",
+          "For smaller or younger groups, [Jigsaw Juniors Shipley](/soft-play/bradford/jigsaw-juniors-shipley) offers exclusive hire for £199 for up to 36 children (self-catered), with weekday slots at 4–6pm and four slots on Saturdays; [Bambinis Play Cafe](/soft-play/bradford/bambinis-play-cafe) offers an exclusive party for £250 for up to 12 children, for 1 hour 45 minutes with a cold party buffet. [Cheeky Monkeys Keighley](/soft-play/bradford/cheeky-monkeys-keighley) offers exclusive hire from £200, and Sundays are private parties only. [Happy Planet Play Centre](/soft-play/bradford/happy-planet-play-centre) offers exclusive two-hour party hire for £145 at weekends. [The Hidden Village Keighley](/soft-play/bradford/the-hidden-village-keighley-role-play-village-sensory-room-caf) runs Gold and Silver party packages with two hours of exclusive hire for up to 15 children, and [Jungle at the Junction](/soft-play/bradford/jungle-at-the-junction) has a separate party room holding up to 35 children; neither publishes party prices on its own site, so ask for a quote. [Funzy](/soft-play/bradford/funzy) and [Flip Out Bradford](/soft-play/bradford/flip-out) also run parties. Package contents and prices change, so confirm with the venue before booking.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly soft play',
+        paragraphs: [
+          "[Dan's Den at Christchurch](/soft-play/bradford/dan-s-den-at-christchurch) in Ilkley runs a dedicated SEN in the DEN session every Tuesday — 4–6pm in term time and 3–5pm in school holidays — in a not-for-profit centre with a sensory room and a Changing Places-inspired accessible toilet with a mobile hoist. [Insane Air Bradford](/soft-play/bradford/insane-air) runs SEN sessions on Sunday mornings, with the first session at 10am, at £5 with carers free. [Funzy](/soft-play/bradford/funzy) advertises SEN-friendly sessions through the week, but we could not confirm current times from its own site, so ring ahead. [The Hidden Village Keighley](/soft-play/bradford/the-hidden-village-keighley-role-play-village-sensory-room-caf) is the one venue marked SEN-friendly in our listings: its under-the-sea sensory room is included in every visit, and its calm, small-scale role-play format suits children who find big frames overwhelming.",
+          "[Happy Planet Play Centre](/soft-play/bradford/happy-planet-play-centre) is not a SEN-session venue, but its own site says it will happily let families bring food for a neurodivergent need it cannot cater to, and it runs as a not-for-profit. [Infinity Bradford](/soft-play/bradford/infinity) is also advertised as running SEN sessions, but we could not verify times on its own site. [Play Bradford](/soft-play/bradford/play) runs a SEND Play Project at its outdoor Big Swing adventure playground on alternate Saturdays, at £3 per child, although the council listing for it ran only to the end of March 2026, so check whether it is still running. Session times for all of these change, so ask the venue what is running and when.",
+        ],
+      },
+      {
+        heading: 'Older children: trampolines, inflatables and adventure parks',
+        paragraphs: [
+          "[Insane Air Bradford](/soft-play/bradford/insane-air) is the big one for older children: over 25,000 square feet with trampolines, a foam pit, inflatables, a ninja warrior course, interactive football, a wipeout machine and its own soft play area, open until 8:30pm on Fridays, Saturdays and Sundays. [5 Alive Bradford Adventure Soft Play Centre](/soft-play/bradford/5-alive-bradford-adventure-soft-play-centre-indoor-football-see-website-for-operating-hours) has two floors of adventure play and trampolines for ages 5–16, with the largest slide in West Yorkshire, plus indoor football. [Funzy](/soft-play/bradford/funzy) is a 15,000 square foot inflatable theme park with a giant open bounce area, an inflatable obstacle course, slides and a cliff-edge drop, open until 9pm on Fridays and Saturdays. [Flip Out Bradford](/soft-play/bradford/flip-out) has no trampolines, despite the name: its seven attractions are bumper cars, laser tag, interactive football, an inflatable zone, a ninja wipeout course, and toddler and junior soft play areas.",
+          "[Infinity Bradford](/soft-play/bradford/infinity) in Greengates suits ages 0–14, with a three-floor soft play area for ages 0–12, an inflatable arena for ages 4–14, a football cage and a toddler village. [Grass Hoppers Indoor & Outdoor Play (Tong Garden Centre)](/soft-play/bradford/grass-hoppers-indoor-outdoor-play-tong-garden-centre) is for children up to 10, with a giant indoor play frame and a huge outdoor adventure park with a sandpit, zip wire, trim trail and bouncing pillows — although its outdoor area is closed until 28 December while its Santa's Grotto runs. Airobounce Trampoline Park at The Wardley Centre on Little Horton Lane is another Bradford trampoline park with soft play, trampolines, inflatables, laser tag and crazy golf, but it is not yet listed in our directory, so we cannot link to it here. For something different and free, [Play Bradford](/soft-play/bradford/play) in Eccleshill is an outdoor adventure playground — the Big Swing — with a fort maze, zip line, football pitch and jumping tower, open Tuesday to Friday 3:30–6pm and Saturday 12–3pm; it is not indoor soft play, and its public sessions are free.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How much does soft play cost in Bradford?',
+        answer:
+          "Prices verified on the venues' own websites on 3 December 2026: Funopolis in Shipley is £5.95 per child off-peak on term-time weekdays (£9.95 at peak), Jungle at the Junction in Queensbury is £6.50 for ages 2–8, Jigsaw Juniors in Shipley is £7.50 for ages 1–4 and £8.50 for ages 5 and over, and Dan's Den in Ilkley is £5.95 a session (£3 for afternoon sessions). Grass Hoppers child tickets run from £3.45 to £8.40 depending on the session. At the dearer end, Flip Out Bradford is £14 for a one-hour arena session and 5 Alive is £9–£10 for its junior adventure play and trampoline area. Blessings Play City, Happy Planet, The Hidden Village and Infinity publish no general admission price.",
+      },
+      {
+        question: 'Which soft play in Bradford is best for toddlers?',
+        answer:
+          "Bambinis Play Cafe in Birkenshaw is built for babies, toddlers and pre-school children, with sensory toys and role play in a calm café setting. Dan's Den in Ilkley (ages 0–8) has a baby area and a sensory room, and The Hidden Village in Keighley (ages 0–8) is a role-play village with a sensory room included. Cheeky Monkeys in Keighley is for ages 6 and under, Jigsaw Juniors in Shipley is for ages 0–8 with a sensory room, and Happy Planet in Baildon has a large baby area. Funopolis has a toddler zone for ages 0–4, 5 Alive has a gated tots area for under-3s, and Funzy runs toddler-only sessions on weekday and weekend mornings.",
+      },
+      {
+        question: 'Which soft play near Bradford opens latest?',
+        answer:
+          "Funzy in the city centre stays open latest: until 9pm on Fridays and Saturdays (8pm Monday to Thursday, 8pm on Sundays). Insane Air is open until 8:30pm on Fridays, Saturdays and Sundays (8pm Monday to Thursday), and Flip Out is open until 8pm on Fridays and Saturdays. Most of the smaller soft play centres close much earlier — Happy Planet and Jigsaw Juniors both close at 2:30–3pm, Dan's Den closes at 3pm on weekdays, and Cheeky Monkeys closes at 5:30pm. Check session times before you go, as several venues run fixed sessions rather than all-day opening.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Bradford?',
+        answer:
+          "Yes. Dan's Den in Ilkley runs a dedicated SEN in the DEN session every Tuesday (4–6pm in term time, 3–5pm in holidays) and has a sensory room and an accessible toilet with a mobile hoist. Insane Air runs SEN sessions on Sunday mornings from 10am at £5 with carers free. Funzy advertises SEN-friendly sessions through the week, and The Hidden Village in Keighley — the one venue marked SEN-friendly in our listings — includes its under-the-sea sensory room in every visit. Infinity Bradford also advertises SEN sessions, and Play Bradford runs a SEND Play Project at its outdoor adventure playground on alternate Saturdays at £3 per child. Ask each venue for current times.",
+      },
+      {
+        question: 'Where can I have a soft play party in Bradford?',
+        answer:
+          "Funopolis charges £13.95 per child on weekdays and £15.95 at weekends, 5 Alive runs a VIP party at £14.95 per child, Insane Air parties start at £18 per person, and Infinity parties start from £14.50 per child. Blessings Play City charges £14–£19 per child depending on the package. For exclusive hire, Jigsaw Juniors charges £199 for up to 36 children, Bambinis Play Cafe £250 for up to 12 children, Happy Planet £145 for two hours, and Cheeky Monkeys in Keighley from £200. The Hidden Village in Keighley and Jungle at the Junction in Queensbury also run parties but do not publish prices on their own sites, so ask for a quote.",
+      },
+      {
+        question: 'Are there trampoline parks in Bradford?',
+        answer:
+          "Yes. Insane Air on Beckside Road is Bradford's biggest trampoline and inflatable park, with trampolines, a foam pit, inflatables and a ninja warrior course alongside its own soft play area (£4), and its full Insane Zone is £12 for one hour or £15 for two. 5 Alive on York Street combines trampolines with two floors of adventure play for ages 5–16. Funzy is an inflatable park rather than a trampoline park. Flip Out Bradford has no trampolines at all — its attractions are bumper cars, laser tag, interactive football, inflatables and soft play. Airobounce at The Wardley Centre is another trampoline park with soft play, but it is not yet listed in our directory.",
+      },
+    ],
+  },
+  huddersfield: {
+    // Hand-written from each venue's own website and our venue pages, checked 3 December 2026.
+    // Prices found for 10 of the 16 venues. No general admission price could be found for
+    // Happy Adventures Play Village, Playgroots Adventure Cafe or Ultimate Kids Play Centre, and
+    // Inflata Nation's prices sit behind its booking widget (third-party figure quoted, see notes).
+    // The Magical Forest playgym (same address as Happy Adventures) looks closed/superseded and is
+    // not named as a current venue. Sensory World is in Dewsbury, Krazy Kids in Heckmondwike,
+    // The Edge in Brighouse and Wonderland Playgym in Slaithwaite — none of those is in Huddersfield
+    // itself, and they are named as nearby-town venues below, not Huddersfield venues.
+    // Title kept: Huddersfield is a benchmark hub in the 12 Nov title comparison.
+    verifiedOn: '3 December 2026',
+    contentUpdated: '2026-12-03',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [
+      { slug: 'halifax', label: 'Halifax' },
+      { slug: 'barnsley', label: 'Barnsley' },
+      { slug: 'leeds', label: 'Leeds' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Huddersfield: where it is',
+        paragraphs: [
+          "Huddersfield itself has eight soft play venues. On St Thomas' Road, just off the ring road, [Fizzy Lizard Play Gym](/soft-play/huddersfield/fizzy-lizard-play-gym-huddersfield) and [Inflata Nation Inflatable Theme Park Huddersfield](/soft-play/huddersfield/inflata-nation-inflatable-theme-park) sit almost next door to each other. In Marsh, [Playworld Huddersfield](/soft-play/huddersfield/playworld) is on Westbourne Road and [Happy Adventures Play Village](/soft-play/huddersfield/happy-adventures-play-village) is on St James's Road. [Town Playcafé Huddersfield](/soft-play/huddersfield/town-playcaf) is at Springfield Mill in Longwood, [Playgroots Adventure Cafe Huddersfield](/soft-play/huddersfield/playgroots-adventure-cafe-huddersfield) is at Bath Mills in Lockwood, [The Zone](/soft-play/huddersfield/the-zone) is on St Andrew's Road, and [Yeah! Days Out (Huddersfield)](/soft-play/huddersfield/yeah-days-out) is the Stompers soft play inside Huddersfield Leisure Centre on Spring Grove Street.",
+          "The other venues on this page are in the towns around Huddersfield. Batley has [The Little Town of Play Batley](/soft-play/huddersfield/the-little-town-of-play-batley), Heckmondwike has [Krazy Kids](/soft-play/huddersfield/krazy-kids), Dewsbury has [Sensory World Play Centre & Cafe](/soft-play/huddersfield/sensory-world-play-centre-cafe), Brighouse has [The Edge Play Gym](/soft-play/huddersfield/the-edge-play-gym), Slaithwaite has [Wonderland Playgym](/soft-play/huddersfield/wonderland-playgym), and Holmfirth has [Safari Sam's](/soft-play/huddersfield/safari-sam-s) in Honley and [Ultimate Kids Play Centre](/soft-play/huddersfield/ultimate-kids-play-centre) in Thongsbridge. The highest-rated venue we list is Town Playcafé Huddersfield at 4.8 from 182 reviews, followed by Sensory World at 4.8 from 42; the most-reviewed are Playworld (4.2 from 746 reviews), The Zone (4.0 from 687) and Krazy Kids (4.4 from 459). For Halifax, see [soft play in Halifax](/soft-play/halifax), and for Barnsley see [soft play in Barnsley](/soft-play/barnsley).",
+        ],
+      },
+      {
+        heading: 'Prices: what a session costs',
+        paragraphs: [
+          "The cheapest published prices are for the youngest children. Stompers at Huddersfield Leisure Centre, booked through [Yeah! Days Out (Huddersfield)](/soft-play/huddersfield/yeah-days-out), is £2.50 off-peak and £3 at peak for ages 5 and under, with adults free, for a one-hour session. [Fizzy Lizard Play Gym](/soft-play/huddersfield/fizzy-lizard-play-gym-huddersfield) charges £2.85 for 9 months to 4 years and £4.85 for 5 to 8 years, with under-9-months free. [Wonderland Playgym](/soft-play/huddersfield/wonderland-playgym) in Slaithwaite charges from £3 for a two-hour session (6–12 months £3.50, 1 year and over £4.50), with play & eat at £5 for under-1s and £6 for over-1s.",
+          "In the middle of the range, [The Zone](/soft-play/huddersfield/the-zone) charges £1.85 for under-12-months, £4.20 for age 1 and £6.75 for ages 2–11, and pre-booking is required. [Playworld Huddersfield](/soft-play/huddersfield/playworld) charges £5 for term-time Toddler & Tots on Thursday and Friday mornings, £6 for soft play at weekends and in school holidays, and £8.95 for after-school soft play. [Krazy Kids](/soft-play/huddersfield/krazy-kids) in Heckmondwike charges £3.60 for under-1s, £5.40 for 1–4 year olds and £6 for 5 and over, with adults £1 and unlimited play with no booking needed. [Safari Sam's](/soft-play/huddersfield/safari-sam-s) in Honley is £5 for the first child and £3.50 for each subsequent child, with non-walkers £1 (free with a sibling), for a maximum two-hour stay.",
+          "At the dearer end, [The Little Town of Play Batley](/soft-play/huddersfield/the-little-town-of-play-batley) charges £8.25 per child off-peak and £9.25 at peak for an 80-minute role-play session, with one adult free and extra adults £2.50. [The Edge Play Gym](/soft-play/huddersfield/the-edge-play-gym) in Brighouse charges £1 for 0–6 months, £2.50 for 6–12 months, £3.95 for 1 year olds and £5.10 for 3 years and over. [Town Playcafé Huddersfield](/soft-play/huddersfield/town-playcaf) charges £2 for 0–6 months, £3.50 for 7–11 months and £5.50 for 1–7 years, with one adult free per paying child and extra adults £1.50. Prices as published on each venue's own website on 3 December 2026; we could not find published general admission prices for Happy Adventures Play Village, Playgroots or Ultimate Kids Play Centre, so check with them directly. Inflata Nation does not show prices on its own site — third-party listings quote £5.99 for under-4s and £10.99 for ages 4–15 and adults, so confirm before booking.",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "[Town Playcafé Huddersfield](/soft-play/huddersfield/town-playcaf) is built for the youngest children: it describes itself as a soft play and role-play town aimed at 0–6 year olds, with a large separate baby area. [Playgroots Adventure Cafe Huddersfield](/soft-play/huddersfield/playgroots-adventure-cafe-huddersfield) is also for ages 0–6, with an imagination-led play village and a baby area, plus sports clubs from 18 months. [The Little Town of Play Batley](/soft-play/huddersfield/the-little-town-of-play-batley) suits children aged 6 and under best, and non-walking children go free with a paying child.",
+          "[Playworld Huddersfield](/soft-play/huddersfield/playworld) runs Toddler & Tots sessions every Thursday and Friday in term time, 9:30am–3pm, for ages 6 months to 5 years at £5 (£8.95 with a meal deal); its soft play is for ages 6 months to 10 years. Stompers at Huddersfield Leisure Centre, booked through [Yeah! Days Out (Huddersfield)](/soft-play/huddersfield/yeah-days-out), is a four-storey soft play for ages 5 and under, with sensory play activities. [Krazy Kids](/soft-play/huddersfield/krazy-kids) in Heckmondwike has separate play areas for under-4s and over-4s, [The Edge Play Gym](/soft-play/huddersfield/the-edge-play-gym) in Brighouse has a new meadow-themed play area for 0–3s, and [Wonderland Playgym](/soft-play/huddersfield/wonderland-playgym) in Slaithwaite is for under-8s and has a sensory room. [Happy Adventures Play Village](/soft-play/huddersfield/happy-adventures-play-village) in Marsh is open weekdays only, 9:30am–3pm.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "[Fizzy Lizard Play Gym](/soft-play/huddersfield/fizzy-lizard-play-gym-huddersfield) runs three packages: Little Lizards at £9.95 per child, a mid package at £14.95 and Incredible Iguanas at £16.95, all with exclusive use of the party room and, at the higher tiers, exclusive use of the play gym. [Town Playcafé Huddersfield](/soft-play/huddersfield/town-playcaf) charges £180 for up to 15 children for a shared-use party, or £250 for up to 20 children (£300 for up to 30) for private hire of the whole venue, with food, juice, a party room and a host included.",
+          "[The Zone](/soft-play/huddersfield/the-zone) charges £209 on weekdays and £225 at weekends for 15 children, with extra children at £9.95. [Safari Sam's](/soft-play/huddersfield/safari-sam-s) in Honley charges from £99.50 for 10 children for a standard two-hour party, or £140 for a deluxe party with a visit from Safari Sam. [The Edge Play Gym](/soft-play/huddersfield/the-edge-play-gym) in Brighouse charges £10.55 per child for a traditional party, £13 for a character-themed party and £9 for a midweek play & eat party, all for 1 hour 45 minutes with a minimum of 10–12 children. [Wonderland Playgym](/soft-play/huddersfield/wonderland-playgym) in Slaithwaite offers a £120 party deal for 12 children with two hours' sole use of the play gym. [Sensory World Play Centre & Cafe](/soft-play/huddersfield/sensory-world-play-centre-cafe) in Dewsbury runs themed parties from £6.50 per child, and [Playgroots Adventure Cafe Huddersfield](/soft-play/huddersfield/playgroots-adventure-cafe-huddersfield), [Playworld Huddersfield](/soft-play/huddersfield/playworld), [Krazy Kids](/soft-play/huddersfield/krazy-kids) and [Ultimate Kids Play Centre](/soft-play/huddersfield/ultimate-kids-play-centre) also take party bookings — ask each venue for current prices, as several do not publish them.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly and sensory play',
+        paragraphs: [
+          "[Sensory World Play Centre & Cafe](/soft-play/huddersfield/sensory-world-play-centre-cafe) in Dewsbury is the dedicated SEN venue on this page: a multi-sensory play centre for babies, children and adults with special needs, particularly autism, with a bubble-tube and heated water-bed room, a café, and sessions including a Wednesday Stay 'n Play (£2 per child including a snack) and ADHD support groups. Private hire of the sensory play room is £12 per hour per user, and sessions are best booked ahead — call Linda on 07801 065589.",
+          "[Inflata Nation Inflatable Theme Park Huddersfield](/soft-play/huddersfield/inflata-nation-inflatable-theme-park) runs disability-friendly sessions on Thursdays at 12pm and Saturdays at 6pm, with one carer bouncing free per full-paying person, and Inflata Tots sessions for under-4s on Mondays and Wednesdays at 12pm and Sundays at 9am. [Yeah! Days Out (Huddersfield)](/soft-play/huddersfield/yeah-days-out) says SEND-specific sessions with reduced capacity, lower music and feature lighting are being launched at TAG X and Dare2Air, and Stompers includes sensory play activities. [Wonderland Playgym](/soft-play/huddersfield/wonderland-playgym) in Slaithwaite has a sensory room alongside its play gym. No Huddersfield town-centre soft play venue advertises a regular SEN session, so Sensory World and Inflata Nation are the two to ask first.",
+        ],
+      },
+      {
+        heading: 'Older children: trampolines, inflatables and skating',
+        paragraphs: [
+          "There is no trampoline park among the 16 venues we list, and most of the soft play frames top out at age 10 or 12 — [Playworld Huddersfield](/soft-play/huddersfield/playworld) is for 6 months to 10 years, [The Zone](/soft-play/huddersfield/the-zone) is for ages 0–11, and [Krazy Kids](/soft-play/huddersfield/krazy-kids) is for ages 0–12. For older children, [Inflata Nation Inflatable Theme Park Huddersfield](/soft-play/huddersfield/inflata-nation-inflatable-theme-park) is the big bounce option, for ages 4–15 and adults, with an under-4s area and one-hour sessions; spectators are free. At Huddersfield Leisure Centre, [Yeah! Days Out (Huddersfield)](/soft-play/huddersfield/yeah-days-out) also runs Dare2Air, an eight-zone inflatable for ages 4 and over, alongside the Splash Park.",
+          "[Playworld Huddersfield](/soft-play/huddersfield/playworld) suits a mixed-age group: alongside its three-storey soft play it has an indoor roller-skating rink, with Skate & Play entry at £7.50 after school and £8 at weekends and in school holidays. [The Zone](/soft-play/huddersfield/the-zone) describes its soft play as the largest indoor play structure in Yorkshire, with three floors, winding mazes, climbing frames and a rainbow slide. [Ultimate Kids Play Centre](/soft-play/huddersfield/ultimate-kids-play-centre) in Thongsbridge, for under-11s, has trampolines, a mirror maze and a ball pool alongside its soft play, and [Safari Sam's](/soft-play/huddersfield/safari-sam-s) in Honley has a bouncy castle room as well as its play gym, with a 148cm height limit.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How much does soft play cost in Huddersfield?',
+        answer:
+          "The cheapest published price is Stompers at Huddersfield Leisure Centre at £2.50 off-peak (£3 at peak) for ages 5 and under, with adults free. Fizzy Lizard is £2.85 for 9 months to 4 years and £4.85 for 5–8 years, Wonderland Playgym in Slaithwaite is from £3, and The Zone is £1.85 for under-12-months, £4.20 for age 1 and £6.75 for ages 2–11. The dearest is The Little Town of Play in Batley at £8.25 off-peak and £9.25 at peak per child. Prices as published on the venues' own websites on 3 December 2026; Happy Adventures, Playgroots and Ultimate Kids do not publish a general admission price.",
+      },
+      {
+        question: 'Which soft play in Huddersfield is best for toddlers?',
+        answer:
+          "Town Playcafé in Longwood is aimed at 0–6 year olds with a large separate baby area, and Playgroots in Lockwood is a role-play village for ages 0–6. Playworld runs Toddler & Tots sessions on Thursday and Friday mornings in term time for ages 6 months to 5 years (£5). Stompers at Huddersfield Leisure Centre is a four-storey soft play for ages 5 and under, and The Little Town of Play in Batley suits children aged 6 and under, with non-walkers free. Krazy Kids in Heckmondwike has a separate under-4s area, and The Edge in Brighouse has a meadow-themed area for 0–3s.",
+      },
+      {
+        question: 'Which soft play near Huddersfield opens latest?',
+        answer:
+          "Most venues close between 3pm and 3:30pm on weekdays. The Zone runs after-school soft play until 7pm in Kirklees term time (weekday morning and afternoon sessions too), though the building stays open later for other activities. Inflata Nation is open until 6pm on weekdays and until 7pm on Saturdays in school holidays (6pm off-peak), and Playworld is open until 7pm on Thursdays and Fridays in term time. Safari Sam's in Honley is open until 5:30pm on Mondays, Wednesdays and Fridays, and Krazy Kids in Heckmondwike closes at 3:30pm every day.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Huddersfield?',
+        answer:
+          "Sensory World Play Centre & Cafe in Dewsbury is the dedicated SEN venue: a multi-sensory centre for babies, children and adults with special needs, particularly autism, with a bubble-tube and heated water-bed room, a Wednesday Stay 'n Play and ADHD support groups; private sensory room hire is £12 per hour per user, so book ahead. Inflata Nation runs disability-friendly sessions on Thursdays at 12pm and Saturdays at 6pm, with one carer free per full-paying person. Yeah! Days Out says SEND sessions are being launched at TAG X and Dare2Air, and Wonderland Playgym in Slaithwaite has a sensory room.",
+      },
+      {
+        question: 'Where can I have a soft play party in Huddersfield?',
+        answer:
+          "Fizzy Lizard charges £9.95, £14.95 or £16.95 per child depending on the package. Town Playcafé charges £180 for up to 15 children, or £250 for up to 20 (£300 for up to 30) for private hire. The Zone charges £209 on weekdays and £225 at weekends for 15 children, with extra children at £9.95. Safari Sam's in Honley charges from £99.50 for 10 children, The Edge in Brighouse from £9 per child midweek, and Wonderland Playgym in Slaithwaite offers a £120 party for 12 children. Sensory World in Dewsbury runs themed parties from £6.50 per child. Playworld, Krazy Kids, Playgroots and Ultimate Kids also take party bookings.",
+      },
+      {
+        question: 'Is there a trampoline park in Huddersfield?',
+        answer:
+          "Not one we list among the 16 soft play venues. For bouncing, Inflata Nation on St Thomas' Road is an inflatable theme park for ages 4–15 and adults, with an under-4s area, and Dare2Air at Huddersfield Leisure Centre is an eight-zone inflatable for ages 4 and over. Playworld in Marsh has an indoor roller-skating rink alongside its soft play, with Skate & Play entry from £7.50, and Ultimate Kids in Thongsbridge has trampolines inside its play centre for under-11s.",
+      },
+      {
+        question: 'Is there role-play soft play near Huddersfield?',
+        answer:
+          "Yes. Town Playcafé in Longwood is a soft play and role-play town for ages 0–6, and Playgroots in Lockwood is an imagination-led play village for ages 0–6 with a café. The Little Town of Play in Batley is a miniature town with 11 role-play areas — a pet clinic, supermarket, hospital, café, school room, garage, builder's yard and theatre — in 80-minute sessions for £8.25 off-peak and £9.25 at peak, with one adult free. Happy Adventures Play Village in Marsh is also a role-play village, open weekdays 9:30am–3pm.",
       },
     ],
   },
