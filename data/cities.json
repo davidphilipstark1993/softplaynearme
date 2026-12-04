@@ -3868,5 +3868,21 @@
       "Sittingbourne"
     ],
     "faqs": []
+  },
+  {
+    "slug": "kendal",
+    "name": "Kendal",
+    "county": "Westmorland and Furness",
+    "region": "North West",
+    "metaTitle": "Soft Play in Kendal",
+    "metaDescription": "Find soft play centres in Kendal, Cumbria. Compare venues, facilities and ratings.",
+    "h1": "Soft Play Centres in Kendal",
+    "intro": "Soft play centres in Kendal and the surrounding area of South Lakeland, Cumbria.",
+    "nearbyAreas": [
+      "Lancaster",
+      "Barrow-in-Furness",
+      "Carlisle"
+    ],
+    "faqs": []
   }
 ]

@@ -606,6 +606,12 @@
     "avgRating": "4.4"
   },
   {
+    "name": "Kendal",
+    "slug": "kendal",
+    "venueCount": 1,
+    "avgRating": null
+  },
+  {
     "name": "Kettering",
     "slug": "kettering",
     "venueCount": 1,

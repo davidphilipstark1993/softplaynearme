@@ -499,6 +499,11 @@
     "lng": 1.15283,
     "source": "os-names:Town"
   },
+  "kendal": {
+    "lat": 54.33041,
+    "lng": -2.74738,
+    "source": "os-names:Town"
+  },
   "kettering": {
     "lat": 52.39995,
     "lng": -0.72831,

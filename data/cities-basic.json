@@ -908,5 +908,10 @@
     "slug": "gillingham",
     "name": "Gillingham",
     "county": "Medway"
+  },
+  {
+    "slug": "kendal",
+    "name": "Kendal",
+    "county": "Westmorland and Furness"
   }
 ]
