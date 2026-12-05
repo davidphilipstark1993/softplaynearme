@@ -3238,6 +3238,401 @@ const GUIDES: Record<string, HubGuide> = {
     ],
   },
 
+  // ── Batch 8 (5 Dec 2026): Bridlington, Tamworth, Rugby, Telford, Guildford ─────────────
+  // Facts read from each venue's own website on 5 Dec 2026 unless the text says otherwise.
+  // Where a venue's own site could not be read (Montyzoomers, Top Fun, Bounce at The Forum,
+  // The Little Play Company, Coffee & Crepes, Jungle Madness, Panda-Monium, The Big Play Barn,
+  // Little Rascals at Ego), the guide names it and its town only and says the details are not
+  // published. Distances are straight-line from the town centre (postcodes.io).
+
+  bridlington: {
+    verifiedOn: '2026-12-05',
+    contentUpdated: '2026-12-05',
+    keepGeneratedTitle: true,
+    nearbyHubs: [
+      { slug: 'beverley', label: 'Beverley' },
+      { slug: 'hull', label: 'Hull' },
+      { slug: 'york', label: 'York' },
+    ],
+    sections: [
+      {
+        heading: 'Rainy-day soft play in Bridlington: where it is',
+        paragraphs: [
+          "This list covers three different places, so it is worth knowing which is which before you set off. In Bridlington itself, the indoor options are close to the seafront: [Montyzoomers](/soft-play/bridlington/montyzoomers-bridlington) on Marlborough Terrace, and Bounce at The Forum and Top Fun UK on the Promenade and Esplanade. The town's one dedicated soft play centre, [Candy Kingdom](/soft-play/bridlington/candy-kingdom), is in Carnaby, a village about three miles south-west of the town centre, so you will need the car or a bus.",
+          "The other two venues on this page are near Scarborough, about 14 to 15 miles north. [The Little Play Company](/soft-play/bridlington/the-little-play-company) is in Seamer, and [Play Planet Scarborough](/soft-play/bridlington/the-secret-realm-scarborough) is on Hopper Hill Road in Eastfield, in the building that used to be The Secret Realm (which has closed). They are worth the drive if you are staying between the two towns, but they are not in Bridlington.",
+          "If you only have an hour and are already on the seafront, stay in town. If you want a full morning of proper soft play with a café and free parking, Candy Kingdom in Carnaby is the one to choose.",
+        ],
+      },
+      {
+        heading: 'Candy Kingdom, Carnaby: the main soft play centre',
+        paragraphs: [
+          "Candy Kingdom is an indoor adventure play centre for ages 0 to 12. It has a baby area for 0 to 3 years with ride-ons and a baby gym, a toddler area for 1 to 4 years with a two-lane slide and a ball pool, a three-storey junior frame for 5 to 12 year olds, and a sports arena with a mini football pitch and basketball nets. It has a café serving hot and cold food, and free parking.",
+          "Off-peak (weekdays in term time) it is £7.50 for ages 1 to 12, including a free glass of juice, and £3.50 for babies aged 6 to 11 months. At weekends and in school holidays it is £9.00 for ages 1 to 12 and £4.00 for 6 to 11 months. Under-6-months are free, one adult goes in free with each paying child, and extra adults are £2.00. Its website says it is open 9.30am to 6pm every day, with last admission at 5pm, but that page has not been updated for a while, so check before a long drive. Socks must be worn.",
+        ],
+      },
+      {
+        heading: 'On and near the seafront',
+        paragraphs: [
+          "[Montyzoomers](/soft-play/bridlington/montyzoomers-bridlington), at 2 Marlborough Terrace just off the seafront, is listed locally as a café and bar with a children's play gym. It does not publish its prices or opening hours online, so ring ahead if you are planning around it.",
+          "Bounce at The Forum, on the Promenade, is an inflatable bounce park rather than a soft play frame, and Top Fun UK is on the Esplanade. We could not read either venue's own website, so we can't confirm their current prices, ages or opening times. Treat them as a seafront fallback rather than a planned day out.",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "Candy Kingdom is the best choice for under-4s near Bridlington. It has separate baby (0 to 3) and toddler (1 to 4) areas away from the big frame, babies under 6 months go free, and 6 to 11 month olds are £3.50 off-peak.",
+          "Near Scarborough, Play Planet has a baby soft play area alongside its main frame and role-play village. Babies under 1 are free, toddlers aged 1 to 3 are £8.50 and children 4 and over are £11.50, with adults £1.95. See [toddler soft play](/toddler-soft-play) for more across the country.",
+        ],
+      },
+      {
+        heading: 'Play Planet Scarborough and Seamer',
+        paragraphs: [
+          "Play Planet Scarborough has soft play, a role-play village, a baby area, a sensory room, the Snapdragon Café and free on-site parking. It runs 90-minute sessions. In term time they start at 9.15am, 11.15am, 1.15pm and 3.15pm at weekends (3.45pm on weekdays), and in school holidays they run every day at the same times. Walk-ins are taken, but it advises booking online. Carers go in free with a paying disabled child.",
+          "[The Little Play Company](/soft-play/bridlington/the-little-play-company) is on Main Street in Seamer, just outside Scarborough. We could not read its website, so check its prices and session times with the venue directly.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "Candy Kingdom's parties cost £14.25 per child, with a minimum of 10 children. They last two hours and include adventure play, a private party room, a buffet and unlimited squash. Every guest gets £1 off their next visit, and the birthday child gets a free return visit. Play Planet Scarborough also runs parties, but does not publish its prices on its main pages. Compare more options on our [soft play parties](/soft-play-parties) page.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is Candy Kingdom in Bridlington?',
+        answer:
+          "It is in Carnaby, a village about three miles south-west of Bridlington town centre, with a Bridlington postcode (YO15 3QY) and free parking. It is not on the seafront, so you will need the car or a bus from town.",
+      },
+      {
+        question: 'What is the cheapest soft play in Bridlington?',
+        answer:
+          "[Candy Kingdom](/soft-play/bridlington/candy-kingdom) is £7.50 for ages 1 to 12 on weekdays in term time, with a free glass of juice and one adult free per paying child. At weekends and in school holidays it is £9.00. The seafront venues do not publish their prices online.",
+      },
+      {
+        question: 'Is there soft play on Bridlington seafront?',
+        answer:
+          "[Montyzoomers](/soft-play/bridlington/montyzoomers-bridlington) on Marlborough Terrace is a café-bar with a children's play gym just off the seafront, and Bounce at The Forum on the Promenade is an inflatable bounce park. None of them publish prices or hours online, so ring first. The nearest dedicated soft play centre is Candy Kingdom in Carnaby.",
+      },
+      {
+        question: 'Are the Scarborough soft play centres near Bridlington?',
+        answer:
+          "They are about 14 to 15 miles north. [Play Planet Scarborough](/soft-play/bridlington/the-secret-realm-scarborough) (formerly The Secret Realm) is in Eastfield and [The Little Play Company](/soft-play/bridlington/the-little-play-company) is in Seamer. They are useful if you are staying between the two towns, but they are not in Bridlington.",
+      },
+      {
+        question: 'Where can I book a soft play birthday party in Bridlington?',
+        answer:
+          "[Candy Kingdom](/soft-play/bridlington/candy-kingdom) in Carnaby charges £14.25 per child (minimum 10 children). That covers two hours with a private party room, a buffet and unlimited squash.",
+      },
+    ],
+  },
+
+  tamworth: {
+    verifiedOn: '2026-12-05',
+    contentUpdated: '2026-12-05',
+    keepGeneratedTitle: true,
+    nearbyHubs: [
+      { slug: 'nuneaton', label: 'Nuneaton' },
+      { slug: 'walsall', label: 'Walsall' },
+      { slug: 'cannock', label: 'Cannock' },
+      { slug: 'birmingham', label: 'Birmingham' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Tamworth: play cafés or a big frame?',
+        paragraphs: [
+          "Tamworth's soft play falls into two groups. The larger centres have big multi-level frames for children up to 8 or 12: the PAC-MAN soft play at [NAMCO Funscape](/soft-play/tamworth/kids-kingdom-soft-play-namco-funscape) by the Castle Grounds, and That Fun Place next to [Jump Xtreme](/soft-play/tamworth/jump-xtreme-trampoline-park-that-fun-place-tamworth) in Wilnecote. The play cafés are smaller places built around a café, mainly for babies and preschoolers. The main one is [Crumb & Play](/soft-play/tamworth/crumb-and-play-birmingham), about five miles west at Heart of the Country near Lichfield.",
+          "Some listings here are outside Tamworth itself. Crumb & Play is near Swinfen, by Lichfield, and [Jungle Madness](/soft-play/tamworth/jungle-madness) is on Church Street in Donisthorpe, Leicestershire, about nine miles north-east. [Emily's Adventure Play](/soft-play/tamworth/emily-s-adventure-play) is inside Drayton Manor theme park, so it is part of a park day rather than a stand-alone soft play. [Coffee & Crepes](/soft-play/tamworth/coffee-crepes-cafe-and-soft-play-birmingham) (B77) is a café with soft play in Tamworth, but it does not publish its details online.",
+        ],
+      },
+      {
+        heading: 'Which venue suits which age',
+        paragraphs: [
+          "For under-4s, [Crumb & Play](/soft-play/tamworth/crumb-and-play-birmingham) is the obvious choice. Its soft play corner is for children up to age 4, and its role-play village, Crumbs Lane, is for ages 3 to 6. It is also the most expensive: £12.95 for children 2 and over (£13.95 peak) and £9.95 for under-2s (£10.95 peak), with the first adult free. Non-crawlers are £3.95 (£4.95 peak) and extra adults £2.",
+          "For ages 1 to 8, the PAC-MAN soft play at [NAMCO Funscape](/soft-play/tamworth/kids-kingdom-soft-play-namco-funscape) is the cheapest larger frame. It takes children under 8 and up to 145cm tall, and costs £4.95 per child off-peak (Monday to Friday, not school holidays) or £6.50 at weekends and in school holidays. Adults and under-1s are £2, with a maximum of four adults per booking, and unlimited squash is included.",
+          "For older children and mixed ages, That Fun Place at [Jump Xtreme](/soft-play/tamworth/jump-xtreme-trampoline-park-that-fun-place-tamworth) is for babies up to age 12 and sits next to the trampoline park. A soft play ticket does not include the trampolines. It is open 10am to 6pm, but closed on Tuesdays and Wednesdays in term time. It does not publish its general admission prices online.",
+        ],
+      },
+      {
+        heading: 'Sessions and booking rules',
+        paragraphs: [
+          "NAMCO Funscape runs pre-booked 90-minute sessions starting at 10am, 12pm, 2pm and 4pm, every day. You can't bring your own food or drink, but there is a Costa and Clyde's Bar & Grill on site. Crumb & Play sells tickets online, and pre-booked tickets are non-refundable. It has free parking. Jump Xtreme and That Fun Place also book online.",
+          "At [Emily's Adventure Play](/soft-play/tamworth/emily-s-adventure-play) in Drayton Manor's Thomas Land, the maximum height is 1.3m. Children aged 4 and under use the toddler area with an adult, and the main frame is adult-free.",
+        ],
+      },
+      {
+        heading: 'Birthday parties: who publishes prices',
+        paragraphs: [
+          "That Fun Place publishes the clearest party prices. Its standard party is £20.95 per child at peak times (Friday to Sunday) and £18.95 off-peak. The Gold party is £22.95 or £19.95, and the VIP party £24.95 or £20.95. Each includes 90 minutes of soft play and 30 minutes in a party room with food, but not the trampolines. Book online at least a week ahead; for short notice, ring the park. The minimum is 10 children.",
+          "NAMCO Funscape's kids' parties are bowling parties with food. They must be booked at least a week in advance, and prices are not published. Crumb & Play asks you to contact it for party packages. See [soft play parties](/soft-play-parties) for more.",
+        ],
+      },
+      {
+        heading: 'Nearby',
+        paragraphs: [
+          "[The Big Play Barn](/soft-play/middleton/the-big-play-barn-birmingham) at Ash End House Children's Farm in Middleton is about four miles south, but its website was unavailable when we checked, so confirm prices with the farm. For more play cafés, see our [play cafés](/play-cafes) page. For trampoline parks, see [trampoline parks](/trampoline-parks).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Tamworth?',
+        answer:
+          "The PAC-MAN soft play at [NAMCO Funscape](/soft-play/tamworth/kids-kingdom-soft-play-namco-funscape) is £4.95 per child on weekdays outside school holidays, and £6.50 at weekends, including unlimited squash. Adults and under-1s are £2.",
+      },
+      {
+        question: 'Is there a play café for toddlers near Tamworth?',
+        answer:
+          "Yes — [Crumb & Play](/soft-play/tamworth/crumb-and-play-birmingham) at Heart of the Country near Lichfield, about five miles west, has a soft play corner for under-4s and a role-play village for ages 3 to 6. It costs £12.95 for children 2 and over and £9.95 for under-2s (more at peak times), with the first adult free.",
+      },
+      {
+        question: 'Which Tamworth soft play is best for older children?',
+        answer:
+          "That Fun Place at [Jump Xtreme](/soft-play/tamworth/jump-xtreme-trampoline-park-that-fun-place-tamworth) in Wilnecote takes children up to 12. The [NAMCO Funscape](/soft-play/tamworth/kids-kingdom-soft-play-namco-funscape) soft play is for under-8s and up to 145cm.",
+      },
+      {
+        question: 'Where can I book a soft play party in Tamworth?',
+        answer:
+          "That Fun Place at Jump Xtreme publishes party prices from £18.95 per child off-peak to £24.95 per child at peak times (minimum 10). Book online at least a week ahead. NAMCO Funscape runs bowling parties, which must be booked at least a week ahead; it does not publish prices.",
+      },
+      {
+        question: 'Do I need to book soft play in Tamworth?',
+        answer:
+          "At NAMCO Funscape, yes — sessions are pre-booked 90-minute slots at 10am, 12pm, 2pm and 4pm. Crumb & Play sells tickets online, and they are non-refundable once bought. That Fun Place is closed on Tuesdays and Wednesdays in term time.",
+      },
+    ],
+  },
+
+  rugby: {
+    verifiedOn: '2026-12-05',
+    contentUpdated: '2026-12-05',
+    keepGeneratedTitle: true,
+    nearbyHubs: [
+      { slug: 'coventry', label: 'Coventry' },
+      { slug: 'nuneaton', label: 'Nuneaton' },
+      { slug: 'leicester', label: 'Leicester' },
+      { slug: 'northampton', label: 'Northampton' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Rugby: the three options side by side',
+        paragraphs: [
+          "Rugby has three places to go, and they are quite different. [The Adventure Zone](/soft-play/rugby/the-adventure-zone-soft-play) is a dedicated soft play centre on Level 2 of the Rugby Central shopping centre, open five days a week with no booking needed. [Yum Yum World](/soft-play/rugby/yum-yum-world) on the High Street combines soft play, inflatables and free arcade games, but in term time it mostly opens at weekends. [The Queen's Diamond Jubilee Centre](/soft-play/rugby/the-queens-diamond-jubilee-centre) on Bruce Williams Way is a leisure-centre soft play run by Better, which you book through Better.",
+          "For a weekday visit with a toddler, go to The Adventure Zone. For a Saturday with mixed ages, Yum Yum World has the most to do. For a party with a lot of children, the Jubilee Centre's room packages are the best value per head.",
+        ],
+      },
+      {
+        heading: 'The Adventure Zone, Rugby Central',
+        paragraphs: [
+          "The Adventure Zone is for ages 0 to 12, with a separate area for 0 to 4 year olds. It costs £6.00 for ages 1 to 12, and £1.80 for babies under 12 months and for adults, paid on arrival. You don't need to book: it is walk-in only, and when it is full it is one out, one in. At weekends and in school holidays there is a two-hour maximum stay.",
+          "It is closed on Mondays and Tuesdays. It opens Wednesday to Saturday from 9.30am to 6pm, and Sunday from 10am to 5pm. The café seating is inside the soft play area, serving food and Lavazza coffee. Outside food is not allowed, apart from baby food and medical needs.",
+        ],
+      },
+      {
+        heading: 'Yum Yum World, High Street',
+        paragraphs: [
+          "Yum Yum World has a separate area for 0 to 2 year olds and a double-height soft play zone for 2 to 8 year olds, plus inflatables and free arcade games. It costs £6.95 for ages 3 to 11, £4.50 for 1 to 2 year olds, and £1 for babies under 12 months, who go free with a paying £6.95 child. Adults are £1.50. There is a two-hour maximum stay, and a café on site.",
+          "Its hours vary through the year. Its website says it is generally closed Monday to Friday in term time and open on Saturdays (10am to 5pm) and Sundays (10am to 4pm), with extra days in school holidays and on teacher training days. Check its Facebook page before a weekday visit. Laser tag (Laser X) is £10 for two hours, for ages 7 and over, at weekends.",
+        ],
+      },
+      {
+        heading: "The Queen's Diamond Jubilee Centre (leisure centre)",
+        paragraphs: [
+          "The soft play at the Jubilee Centre is for children aged 11 and under, with three floors and a separate area for under-3s. It costs £3.75 for under-2s and £7.50 for over-2s, with one adult free per paying child and extra adults £5.00. Book through Better's website or app. Its online timetable did not list public soft play sessions when we checked, so ring the centre for current times before you go.",
+        ],
+      },
+      {
+        heading: 'Toddlers and babies',
+        paragraphs: [
+          "All three have a separate area for little ones: The Adventure Zone for ages 0 to 4, Yum Yum World for 0 to 2, and the Jubilee Centre for under-3s. For babies, The Adventure Zone is cheapest at £1.80 for under-12-months. The Jubilee Centre's £3.75 for under-2s is the cheapest for a walking one-year-old. None of the three publishes a dedicated SEN or quiet session. See [toddler soft play](/toddler-soft-play) for more.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "The Adventure Zone's soft play parties are £13.95 per child on selected weekdays and £15.95 at weekends, with a minimum of 10 children. That covers 90 minutes of play and 30 minutes of party food, and you can book online. Private hire of the whole venue is £395 for 16 children (£15.95 per extra child), arranged by phone or email.",
+          "Yum Yum World's parties are £14.99 per child for ages 0 to 11, with a minimum of 12 children. They last two hours, with food after the first hour, and the party area is not exclusive. The Jubilee Centre's catered weekend packages are £165 for 10 to 20 children in a park room, or £297 for 18 to 30 in the jungle room. Two hours of exclusive soft play hire is £550 for up to 30 children, and its bookings are non-refundable.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I need to book soft play in Rugby?',
+        answer:
+          "Not at [The Adventure Zone](/soft-play/rugby/the-adventure-zone-soft-play), which is walk-in only (one out, one in when full). [The Queen's Diamond Jubilee Centre](/soft-play/rugby/the-queens-diamond-jubilee-centre) soft play is booked through Better, and [Yum Yum World](/soft-play/rugby/yum-yum-world) takes online bookings.",
+      },
+      {
+        question: 'Which soft play in Rugby is open on weekdays?',
+        answer:
+          "[The Adventure Zone](/soft-play/rugby/the-adventure-zone-soft-play) is open Wednesday to Saturday from 9.30am to 6pm and Sunday from 10am to 5pm. It is closed on Mondays and Tuesdays. [Yum Yum World](/soft-play/rugby/yum-yum-world) is generally closed on weekdays in term time.",
+      },
+      {
+        question: 'What is the cheapest soft play in Rugby?',
+        answer:
+          "[The Adventure Zone](/soft-play/rugby/the-adventure-zone-soft-play) is £6.00 for ages 1 to 12, with babies and adults £1.80. [Yum Yum World](/soft-play/rugby/yum-yum-world) is £4.50 for 1 to 2 year olds and £6.95 for 3 to 11. The Jubilee Centre is £3.75 for under-2s and £7.50 for over-2s.",
+      },
+      {
+        question: 'Where can I have a soft play party in Rugby?',
+        answer:
+          "[The Adventure Zone](/soft-play/rugby/the-adventure-zone-soft-play) from £13.95 per child (minimum 10). [Yum Yum World](/soft-play/rugby/yum-yum-world) at £14.99 per child (minimum 12). [The Queen's Diamond Jubilee Centre](/soft-play/rugby/the-queens-diamond-jubilee-centre) has weekend room packages from £165 for 10 to 20 children, or exclusive hire from £550.",
+      },
+      {
+        question: 'Is there soft play in Rugby town centre?',
+        answer:
+          "Yes — two. [The Adventure Zone](/soft-play/rugby/the-adventure-zone-soft-play) is on Level 2 of Rugby Central, and [Yum Yum World](/soft-play/rugby/yum-yum-world) is at 4 High Street. The Queen's Diamond Jubilee Centre is on Bruce Williams Way, about half a mile from the town centre.",
+      },
+    ],
+  },
+
+  telford: {
+    verifiedOn: '2026-12-05',
+    contentUpdated: '2026-12-05',
+    keepGeneratedTitle: true,
+    nearbyHubs: [
+      { slug: 'wombourne', label: 'Wombourne' },
+      { slug: 'cannock', label: 'Cannock' },
+      { slug: 'walsall', label: 'Walsall' },
+    ],
+    sections: [
+      {
+        heading: 'Role-play or traditional soft play?',
+        paragraphs: [
+          "Telford parents now have a real choice between two kinds of indoor play. Traditional soft play means padded frames, slides, ball pits and nets, which suit children who want to run and climb. Role-play centres are small pretend towns with a shop, a vet, a hairdresser and a fire station, where younger children play make-believe. They are calmer, smaller and usually booked by session. Our [role-play centres](/role-play-centres) page lists them across the country.",
+          "[Pirates & Princesses Adventure Zone](/soft-play/telford/pirates-princesses-adventure-zone) in Halesfield, Madeley, is traditional soft play for ages 0 to 12. [Little Tots Play Village](/soft-play/telford/little-tots-play-village) in Newport is a role-play centre for babies up to age 8. For children who want both, Flip Out Telford (soft play only, no trampolines) has a big soft play and a toddler area.",
+        ],
+      },
+      {
+        heading: 'Traditional soft play in Telford',
+        paragraphs: [
+          "[Pirates & Princesses](/soft-play/telford/pirates-princesses-adventure-zone) is at Cedar Court, Halesfield 17, at the Madeley end of the Halesfield estate. It is for children up to 12, with a babies' and toddlers' area for under-2s, and a padded sensory room with fibre-optic lighting. It is open every day from 10am to 6pm and has on-site parking. Food is from its own restaurant; picnics aren't allowed. Prices start at £1.50, and it is cheapest if you book in advance.",
+          "Flip Out Telford has no trampolines; its soft play includes a toddler area. Off-peak (weekdays in term time), an hour is £7 for under-1.2m children and participating adults, or £10 for those over 1.2m. Its Stay & Play for under-5s runs 10am to 12pm in term time, at £7.50 for one child and one adult. It books online, and asks you to arrive 15 minutes early.",
+          "[Panda-Monium Telford](/soft-play/telford/panda-monium-telford-birmingham) is listed at The Bridges Business Park in Horsehay. We could not confirm from its own website what it currently runs there, so check before visiting.",
+        ],
+      },
+      {
+        heading: 'Role-play centres',
+        paragraphs: [
+          "[Little Tots Play Village](/soft-play/telford/little-tots-play-village) is in The Old Ballroom in central Newport, a separate market town about seven miles north of Telford town centre. It has seven themed zones, including a shop, vet, bakery, salon and emergency services. There is a parent café, and a sensory room with specialist SEN equipment. All sessions must be booked in advance, and include toddler-only and after-school sessions. It does not publish its prices online.",
+          "In Madeley, Big Street Little Feet on Anstice Square is a role-play centre with a soft play zone and baby sessions, booked by timed session. It is not on our listings yet, so check its sessions directly.",
+        ],
+      },
+      {
+        heading: 'Nearby: Shifnal and Shrewsbury',
+        paragraphs: [
+          "These two are shown below the Telford list because they are not in Telford. [Apley Playbarn](/soft-play/shifnal/apley-playbarn) is at Apley Farm Shop in Norton, near Shifnal, on the A442 between Telford and Bridgnorth, about six miles south of the town centre. It is for children aged 8 and under. It costs £3.95 on term-time weekdays and £4.95 at weekends and in school holidays; adults and under-6-months go free. It is open 9.30am to 4pm daily, with last entry an hour before closing, and has the Apley Kitchen café.",
+          "[Little Rascals at Ego](/soft-play/shrewsbury/little-rascals-at-ego) is at Bicton Heath on the western edge of Shrewsbury, about 15 miles from Telford. We could not read its own website, so check prices with the venue.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "Apley Playbarn publishes the simplest prices. Shared parties for up to 20 children are £9.99 per child, including the party room, a buffet, ice cream and a party bag, plus free entry for up to two adults per child. Exclusive hire is £375 for up to 25 children or £475 for up to 35. Flip Out Telford parties are £19.95 per person midweek in term time, or £21 to £26 on Fridays, weekends and in school holidays, with a minimum of 10 guests. Little Tots Play Village offers private parties, but does not publish prices.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the difference between role-play and soft play?',
+        answer:
+          "Soft play is padded climbing frames, slides and ball pits. Role-play centres such as [Little Tots Play Village](/soft-play/telford/little-tots-play-village) in Newport are miniature towns (a shop, vet, salon and so on) for make-believe play. They are usually calmer, best for under-6s and booked by session.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Telford?',
+        answer:
+          "[Pirates & Princesses](/soft-play/telford/pirates-princesses-adventure-zone) in Halesfield has a padded sensory room with fibre-optic lighting. [Little Tots Play Village](/soft-play/telford/little-tots-play-village) in Newport has a sensory room with specialist SEN equipment. Neither publishes a dedicated SEN session time, so ask when you book.",
+      },
+      {
+        question: 'What is the cheapest soft play near Telford?',
+        answer:
+          "[Apley Playbarn](/soft-play/shifnal/apley-playbarn) near Shifnal is £3.95 on term-time weekdays and £4.95 at weekends, with adults free. In Telford, [Pirates & Princesses](/soft-play/telford/pirates-princesses-adventure-zone) starts at £1.50 when booked in advance.",
+      },
+      {
+        question: 'Is Apley Playbarn in Telford?',
+        answer:
+          "No — it is at Apley Farm Shop in Norton, near Shifnal, on the A442 about six miles south of Telford town centre. That is why it is listed separately under Shifnal.",
+      },
+      {
+        question: 'Where can I book a soft play party in Telford?',
+        answer:
+          "Flip Out Telford parties run from £19.95 per person midweek, with a minimum of 10 guests. [Apley Playbarn](/soft-play/shifnal/apley-playbarn) near Shifnal is £9.99 per child for a shared party, or £375 for exclusive hire for up to 25 children. [Little Tots Play Village](/soft-play/telford/little-tots-play-village) in Newport offers private parties on request.",
+      },
+    ],
+  },
+
+  guildford: {
+    verifiedOn: '2026-12-05',
+    contentUpdated: '2026-12-05',
+    keepGeneratedTitle: true,
+    nearbyHubs: [
+      { slug: 'horley', label: 'Horley' },
+      { slug: 'sunbury-on-thames', label: 'Sunbury-on-Thames' },
+      { slug: 'london', label: 'London' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play around Guildford: baby cafés or a big frame?',
+        paragraphs: [
+          "Most of the soft play around Guildford is aimed at babies and toddlers: small play cafés and hall sessions in the villages, with strict age limits and booked sessions. [Gym Jams](/soft-play/guildford/gym-jams-soft-play) in Normandy (west, about five miles) is for ages 0 to 3 only, and [Giggleville](/soft-play/guildford/giggleville-soft-play-compton) in Compton (south-west, about four miles) is a soft play café for ages 0 to 7.",
+          "For bigger children, the main option in the town itself is Specky's Pirate Ship at Guildford Spectrum on Parkway. It has a four-storey frame for children aged 10 and under. Out of town, [Small+Mighty](/soft-play/guildford/small-mighty-family-club) in Godalming is a larger play café for under-6s.",
+        ],
+      },
+      {
+        heading: 'Baby and toddler play',
+        paragraphs: [
+          "[Gym Jams](/soft-play/guildford/gym-jams-soft-play) at Manor Fruit Farm, Normandy, is exclusively for ages 0 to 3; children aged 4 and over can't go in. It runs four 90-minute sessions, at 9.30am, 11.15am, 1pm and 2.45pm, on Wednesdays and Fridays, with occasional weekends and extra days in the school holidays. It costs £6.75 for under-1s and £8.50 for ages 1 to 3, with adults £4.25 and siblings under 9 months free. Booking is advised and is done by text message. It takes cash or cheque only, and parking is free.",
+          "[Giggleville](/soft-play/guildford/giggleville-soft-play-compton) at The Compton Club, Spiceall, is an under-the-sea soft play café for ages 0 to 7. Sessions last 90 minutes, at 9.30am, 11.30am, 1.30pm and 3.30pm, and are booked online. It costs £8.50 for ages 1 to 7 and £5 for 6 to 12 month olds, and under-6-months go free. One adult per family is free and extra adults are £2.50. Parking is free.",
+          "In Guildford itself, Ninja Warrior UK on Thornberry Way has a Mini Ninjas soft play for ages 0 to 4. It costs £3.95, including one adult, opens from 9am on weekdays, and all sessions must be pre-booked. The council's PlayZone at The Hive in Park Barn is a carpeted soft play room with a mini ball pond. It has an under-2s-only session on Monday afternoons and a Relaxed Play session on Tuesdays from 9am to 11am, with reduced noise and light. PlayZone does not publish its prices.",
+        ],
+      },
+      {
+        heading: "Larger play: Specky's Pirate Ship at Guildford Spectrum",
+        paragraphs: [
+          "Specky's Pirate Ship is a four-storey frame with ball pools, a tube slide and a cargo net, for children aged 10 and under. Sessions last 50 minutes, and each adult can supervise up to three children. It can't currently be booked online, so book by phone (01483 443322) or through the app. Spectrum does not publish its soft play prices on its website. There are more than 1,000 free parking spaces.",
+        ],
+      },
+      {
+        heading: 'Out of town: Godalming',
+        paragraphs: [
+          "[Small+Mighty Family Club](/soft-play/guildford/small-mighty-family-club) on Godalming High Street, about five miles south, is the biggest play café nearby. It has six play areas, including a sensory zone for pre-walkers, a bistro, and room for 60 per session, for children under 6. Sessions are from £4.95 and open seven days a week, from 9am on weekdays and 9.30am at weekends. Book ahead: walk-ins are only taken if there is room. The nearest car park is South Street.",
+          "Bears Little Play, also in Godalming, hires out soft play equipment for parties and events rather than running public sessions, so it is not a venue you can turn up to.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "Giggleville's non-exclusive parties are £17 per child for 5 to 12 children, and exclusive weekend hire is £375 for up to 20 children, with a £100 non-refundable deposit. Gym Jams can be hired exclusively on Wednesday and Friday afternoons (3pm to 5pm) for £115, or at weekends for £185. Small+Mighty's shared parties start from £63 for up to 10 children, and exclusive hire starts from £490 for up to 28 children. Guildford Spectrum's soft play parties are for up to 30 children; ring for prices.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is there soft play for babies near Guildford?',
+        answer:
+          "Yes. [Gym Jams](/soft-play/guildford/gym-jams-soft-play) in Normandy is for ages 0 to 3 only, at £6.75 for under-1s. [Giggleville](/soft-play/guildford/giggleville-soft-play-compton) in Compton is free for under-6-months and £5 for 6 to 12 months. PlayZone at The Hive in Park Barn runs an under-2s-only session on Monday afternoons.",
+      },
+      {
+        question: 'Do I need to book soft play in Guildford?',
+        answer:
+          "Mostly, yes. Giggleville and Ninja Warrior UK's Mini Ninjas are pre-booked online. Gym Jams is booked by text, and Specky's Pirate Ship at Guildford Spectrum by phone or the app. [Small+Mighty](/soft-play/guildford/small-mighty-family-club) in Godalming takes walk-ins only if there is space.",
+      },
+      {
+        question: 'What age is Specky’s Pirate Ship for?',
+        answer:
+          "Children aged 10 and under. Sessions last 50 minutes, and one adult can supervise up to three children.",
+      },
+      {
+        question: 'Where can I have a soft play party near Guildford?',
+        answer:
+          "[Giggleville](/soft-play/guildford/giggleville-soft-play-compton) in Compton charges £17 per child for a shared party, or £375 for exclusive weekend hire for up to 20. [Gym Jams](/soft-play/guildford/gym-jams-soft-play) is £115 for weekday exclusive hire and £185 at weekends. [Small+Mighty](/soft-play/guildford/small-mighty-family-club) in Godalming has parties from £63.",
+      },
+      {
+        question: 'Is there a quiet or SEN soft play session in Guildford?',
+        answer:
+          "PlayZone at The Hive in Park Barn runs Relaxed Play on Tuesdays from 9am to 11am, with reduced noise, light and capacity. [Small+Mighty](/soft-play/guildford/small-mighty-family-club) in Godalming has no dedicated SEN session, but asks families to get in touch about calmer times.",
+      },
+    ],
+  },
+
 }
 
 
