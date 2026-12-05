@@ -36,7 +36,7 @@ export const revalidate = 3600
 export async function generateMetadata(): Promise<Metadata> {
   const { total } = await getVenueCounts()
   const countStr = formatVenueTotal(total)
-  const description = `Search ${countStr} indoor soft play centres across the UK by postcode. Compare hours, reviews, toddler areas & parties. Free parent-built directory.`
+  const description = `Search ${countStr} indoor soft play centres across the UK by postcode. Compare prices, hours, reviews, toddler areas and parties. Free to use, no sign-up.`
   // Next.js replaces (does not deep-merge) the whole `openGraph` / `twitter`
   // object when a page defines one, so anything the root layout set here has to
   // be restated. Omitting `card` previously silently downgraded the homepage's
@@ -44,14 +44,14 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     // `absolute` skips the layout's "| Soft Play Near Me" suffix, which would
     // repeat the brand phrase that is already the lead of the title.
-    title: { absolute: `Soft Play Near Me: ${countStr} UK Soft Play Centres` },
+    title: { absolute: `Soft Play Near Me: ${countStr} UK Soft Play Centres by Postcode` },
     description,
     openGraph: {
       type: 'website',
       locale: 'en_GB',
       url: 'https://www.softplaynearme.co.uk',
       siteName: 'Soft Play Near Me',
-      title: `Soft Play Near Me: ${countStr} UK Soft Play Centres`,
+      title: `Soft Play Near Me: ${countStr} UK Soft Play Centres by Postcode`,
       description,
     },
     twitter: {
@@ -221,7 +221,7 @@ export default async function Home() {
               Soft Play Near Me: Find the Best Indoor Soft Play Centres
             </h1>
             <p className="text-purple-100 text-lg mb-8">
-              Search {venueCountDisplay} indoor play centres across the UK. Compare facilities and reviews, see opening hours where venues have published them, and find the right venue for your family.
+              Search {venueCountDisplay} indoor play centres across the UK. Compare prices, facilities and reviews, see opening hours where venues have published them, and find the right venue for your family.
             </p>
 
             <SearchHero />
@@ -528,7 +528,7 @@ export default async function Home() {
           </h2>
           <div className="space-y-4 text-slate-600 leading-relaxed">
             <p>
-              Soft play centres have become one of the most popular indoor activities for families across the UK, and for good reason. They offer children a safe, supervised environment to climb, slide, bounce, and explore — whatever the weather. For parents, they provide a chance to relax with a coffee while the kids burn off energy.
+              Soft play centres — the thing families search for as &lsquo;soft play near me&rsquo;, &lsquo;soft plays near me&rsquo; or simply &lsquo;softplay near me&rsquo; — have become one of the most popular indoor activities for families across the UK, and for good reason. They offer children a safe, supervised environment to climb, slide, bounce, and explore — whatever the weather. For parents, they provide a chance to relax with a coffee while the kids burn off energy.
             </p>
             <p>
               Whether you are looking for <Link href="/soft-play/hull" className="text-purple-600 underline underline-offset-2 hover:text-purple-700">soft play in Hull</Link>, <Link href="/soft-play/leeds" className="text-purple-600 underline underline-offset-2 hover:text-purple-700">indoor play centres in Leeds</Link>, <Link href="/soft-play/york" className="text-purple-600 underline underline-offset-2 hover:text-purple-700">family venues in York</Link>, <Link href="/soft-play/sheffield" className="text-purple-600 underline underline-offset-2 hover:text-purple-700">play areas in Sheffield</Link>, <Link href="/soft-play/brighton" className="text-purple-600 underline underline-offset-2 hover:text-purple-700">soft play in Brighton</Link>, <Link href="/soft-play/bournemouth" className="text-purple-600 underline underline-offset-2 hover:text-purple-700">indoor play in Bournemouth</Link>, or <Link href="/soft-play/norwich" className="text-purple-600 underline underline-offset-2 hover:text-purple-700">children&apos;s venues in Norwich</Link>, our directory helps you compare your options in one place. Every listing includes the venue&apos;s address, contact details, facilities, and directions.
