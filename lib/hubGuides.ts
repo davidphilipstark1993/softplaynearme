@@ -248,10 +248,11 @@ const GUIDES: Record<string, HubGuide> = {
   },
 
   hull: {
-    // Prices and venue notes: the hand-checked Hull list (data/hullCuratedVenues.ts, approved
-    // 14 September 2026, from each venue's own website). Areas: our listings' postcodes.
-    verifiedOn: '14 September 2026',
-    contentUpdated: '2026-11-17',
+    // Prices re-verified 5 December 2026 from each venue's own website. Several Hull
+    // venues only show prices inside their booking systems, so those prices are not
+    // quoted here rather than repeated from older guides. Areas: our listings' postcodes.
+    verifiedOn: '2026-12-05',
+    contentUpdated: '2026-12-05',
     keepGenericFaqs: [/^How many soft play/, /best rated/],
     nearbyHubs: [
       { slug: 'beverley', label: 'Beverley' },
@@ -268,25 +269,26 @@ const GUIDES: Record<string, HubGuide> = {
       {
         heading: 'What soft play costs in Hull',
         paragraphs: [
-          "Prices published by the venues themselves: Adventure Play Town charges £6.50 per child and £2.50 per adult, with pre-walkers free, for a 90-minute session. Let's Play Hull charges £7 for children aged 1–7, £5 for babies under 12 months and £2 for adults, also for 90 minutes. Crazy Club at Superbowl is £6.50 for ages 1+ off-peak (adults free) and £7.50 at peak times (adults £1), with under-1s £2. Ping Pong Tots has published midweek soft play at £10, and our listing for Little Astronauts shows prices from £8.95. Just outside the city, Blue Kangaroo in Cottingham charges £6.95 for ages 1–8, and Kingstown Wacky Warehouse in Hedon around £5 for general play and £3.50 for tots. Little Monkeys at Active+ doesn't publish soft play prices clearly, so ask the venue.",
+          "Only a few Hull venues publish entry prices on their own websites, so this is what we could verify on 5 December 2026. [Ping Pong Tots](/soft-play/hull/ping-pong-tots) charges £10 per child with adults free for its midweek walk-in sessions. [Little Astronauts](/soft-play/hull/little-astronauts-hull) charges from £8.95: over-2s £9.95 off-peak or £11.95 at peak times, under-2s £8.95 or £10.75, under-12-months £3.00 or £3.75, under-6-months free, and adults £2.50 or £3.75, for at least two hours. [Kingstown Wacky Warehouse](/soft-play/hull/kingstown-wacky-warehouse-hull) in Hedon charges £5.00 per child for general admission. [Our Imagination Station](/soft-play/hull/our-imagination-station-hull) in Hessle charges £7.95 for children aged 2 and over, £5.95 for ages 1 to 2 and £1.50 per adult, with under-1s free. [William's Den](/soft-play/hull/william-s-den-hull) near North Cave charges from £7.70 for all-day admission in term time, with toddler play on Fridays from £5.70. [Gravity Active](/soft-play/hull/gravity-active) at St Stephen's charges £15.00 for one hour of open jump.",
+          "Adventure Play Town, Let's Play Hull, Crazy Club at Superbowl, Blue Kangaroo, Big Fun, Monkey Bizness, Little Monkeys at Active+ and The Secret Village do not publish entry prices on their own websites — prices appear only when you book — so check with the venue before you go rather than relying on older prices quoted elsewhere. Prices as published by each venue on 5 December 2026; check before you travel.",
         ],
       },
       {
         heading: 'Babies and toddlers',
         paragraphs: [
-          "Let's Play Hull has a baby soft play area within its fantasy village, and babies under 12 months pay less than older children. Adventure Play Town lets pre-walkers in free. Ping Pong Tots combines soft play with role play. In Cottingham, [Blue Kangaroo](/soft-play/hull/blue-kangaroo-hull) is for children up to about 8, so younger ones aren't sharing the frame with much older children, and it lets babies up to 8 months in free. [Kingstown Wacky Warehouse](/soft-play/hull/kingstown-wacky-warehouse-hull) in Hedon has a separate tots price.",
+          "Let's Play Hull has a baby soft play area within its fantasy village, and Adventure Play Town is a role-play town aimed at younger children. [Little Astronauts](/soft-play/hull/little-astronauts-hull) has separate zones for under-4s and over-4s, plus a Baby Social on Wednesday mornings at £6 for a parent and baby. [Ping Pong Tots](/soft-play/hull/ping-pong-tots) is for ages 0 to 8 and mixes soft play with role play. In Cottingham, [Blue Kangaroo](/soft-play/hull/blue-kangaroo-hull) is for children up to about 8, with a separate under-3s area. [Kingstown Wacky Warehouse](/soft-play/hull/kingstown-wacky-warehouse-hull) in Hedon has a tots area, and [Our Imagination Station](/soft-play/hull/our-imagination-station-hull) in Hessle is aimed at ages 1 to 7. [The Secret Village](/soft-play/hull/the-secret-village-hull) in Anlaby runs 90-minute role-play sessions.",
         ],
       },
       {
         heading: 'SEN and sensory play',
         paragraphs: [
-          "Let's Play Hull is listed with SEN sessions, and Simsory Sensory in Bransholme is a sensory play venue. Session times change through the year, so check with the venue before you go, and ask whether a quieter session is available.",
+          "Little Astronauts runs SEND sessions on Tuesdays from 4pm to 6pm, and Ping Pong Tots describes its play as SEN-inclusive. Let's Play Hull is listed with SEN sessions, and Simsory Sensory in Bransholme is a sensory play venue. Gravity Active and Rock Up both run SEN sessions or tickets, and William's Den near North Cave describes itself as SEND-friendly. Session times change through the year, so check with the venue before you go, and ask whether a quieter session is available.",
         ],
       },
       {
         heading: 'Older children',
         paragraphs: [
-          "Once a frame stops being a challenge, Rock Up Hull adds climbing walls to its soft play, and [Inflata Nation](/soft-play/hull/inflata-nation-inflatable-theme-park) is an inflatable park; both price by booking, so book online for current prices. Gravity Active Hull is a trampoline park. [William's Den](/soft-play/hull/william-s-den-hull) near North Cave is an adventure play barn and says on its own site that it is not soft play.",
+          "Once a frame stops being a challenge, Rock Up Hull adds climbing walls to its soft play, and [Inflata Nation](/soft-play/hull/inflata-nation-inflatable-theme-park) is an inflatable park; both price by booking, so book online for current prices. Gravity Active Hull charges £15.00 for one hour of open jump. [William's Den](/soft-play/hull/william-s-den-hull) near North Cave is an adventure play barn and says on its own site that it is not soft play.",
         ],
       },
       {
@@ -301,12 +303,12 @@ const GUIDES: Record<string, HubGuide> = {
       {
         question: 'How much does soft play cost in Hull?',
         answer:
-          "Most published prices in Hull are £6.50–£7 per child: Adventure Play Town £6.50 (adults £2.50, pre-walkers free), Let's Play Hull £7 for ages 1–7 (babies £5, adults £2) and Crazy Club at Superbowl £6.50 off-peak or £7.50 at peak times. Ping Pong Tots has published £10 midweek, and Little Astronauts is listed from £8.95. Prices as published by the venues; check before you go.",
+          "The prices we could verify on 5 December 2026: [Kingstown Wacky Warehouse](/soft-play/hull/kingstown-wacky-warehouse-hull) in Hedon £5.00 per child; [Our Imagination Station](/soft-play/hull/our-imagination-station-hull) in Hessle £7.95 for ages 2 and over; [Ping Pong Tots](/soft-play/hull/ping-pong-tots) £10 per child with adults free; [Little Astronauts](/soft-play/hull/little-astronauts-hull) from £8.95; [William's Den](/soft-play/hull/william-s-den-hull) from £7.70. Adventure Play Town, Let's Play Hull, Crazy Club, Blue Kangaroo and several others do not publish entry prices on their own websites — prices appear only when you book. Check before you go.",
       },
       {
         question: 'Which soft play in Hull is best for babies and toddlers?',
         answer:
-          "Let's Play Hull has a baby soft play area and a lower price for under-12-months, Adventure Play Town lets pre-walkers in free, and Ping Pong Tots mixes soft play with role play. Just outside the city, Blue Kangaroo in Cottingham is for children up to about 8, with babies up to 8 months free.",
+          "Let's Play Hull has a baby soft play area, [Little Astronauts](/soft-play/hull/little-astronauts-hull) has a separate under-4s zone and a Wednesday Baby Social at £6, and [Ping Pong Tots](/soft-play/hull/ping-pong-tots) is for ages 0 to 8. Just outside the city, Blue Kangaroo in Cottingham is for children up to about 8, with an under-3s area, and [Our Imagination Station](/soft-play/hull/our-imagination-station-hull) in Hessle is aimed at ages 1 to 7.",
       },
       {
         question: 'Where is soft play in east and west Hull?',
@@ -316,21 +318,34 @@ const GUIDES: Record<string, HubGuide> = {
       {
         question: 'Is there SEN-friendly or sensory soft play in Hull?',
         answer:
-          "Let's Play Hull is listed with SEN sessions, and Simsory Sensory in Bransholme is a sensory play venue. Session times change, so ask the venue which sessions are quieter or SEN-only.",
+          "Little Astronauts runs SEND sessions on Tuesday afternoons, [Ping Pong Tots](/soft-play/hull/ping-pong-tots) describes its play as SEN-inclusive, and Let's Play Hull is listed with SEN sessions. Simsory Sensory in Bransholme is a sensory play venue, and [William's Den](/soft-play/hull/william-s-den-hull) near North Cave describes itself as SEND-friendly. Session times change, so ask the venue which sessions are quieter or SEN-only.",
       },
       {
         question: 'What is there for older children in Hull?',
         answer:
-          "Rock Up Hull combines soft play with climbing walls, Inflata Nation is an inflatable park and Gravity Active Hull is a trampoline park; all three price by online booking. William's Den near North Cave is an adventure play barn rather than soft play.",
+          "Rock Up Hull combines soft play with climbing walls, Inflata Nation is an inflatable park and Gravity Active Hull charges £15 for one hour of open jump; Rock Up and Inflata Nation price by online booking. [William's Den](/soft-play/hull/william-s-den-hull) near North Cave is an adventure play barn rather than soft play.",
+      },
+      {
+        question: 'Which soft play in Hull is open latest?',
+        answer:
+          "Rock Up at St Stephen's is open until 7.30pm in term time (8pm in the holidays), and Gravity Active there until 8pm. Most dedicated soft play centres close earlier — Little Astronauts until 6pm Monday to Saturday, Adventure Play Town until 5pm at weekends. Superbowl UK and Funstation stay open much later, but they are bowling and arcade venues with soft play alongside rather than soft play centres.",
+      },
+      {
+        question: 'Is there soft play near Hull city centre?',
+        answer:
+          "Yes — Little Astronauts is on the top floor of the Prospect Centre, and St Stephen's has Rock Up, Gravity Active and Funstation together. Crazy Club is at Superbowl UK in Princes Quay on the marina. Big Fun and Adventure Play Town are a short drive west in HU5, on National Avenue and Clough Road.",
       },
     ],
   },
 
+
   nottingham: {
-    // From our listings (Google Places addresses and types, checked 17 November 2026) — no
-    // venue prices are held for Nottingham, so none are quoted.
-    kind: 'listings',
-    contentUpdated: '2026-11-17',
+    // Verified guide 5 December 2026, replacing the listings guide: prices read from each
+    // venue's own website. Venues that only show prices when you book are named as not
+    // publishing prices. Hucknall, Long Eaton, Mansfield and Ashfield venues are named
+    // in their real towns, as in the Swansea guide.
+    verifiedOn: '2026-12-05',
+    contentUpdated: '2026-12-05',
     keepGenericFaqs: [/^How many soft play/, /best rated/],
     nearbyHubs: [
       { slug: 'derby', label: 'Derby' },
@@ -346,15 +361,28 @@ const GUIDES: Record<string, HubGuide> = {
         ],
       },
       {
+        heading: 'Prices: what soft play costs in Nottingham',
+        paragraphs: [
+          "The cheapest published prices we found are at [Plank & Leggit Wacky Warehouse](/soft-play/nottingham/plank-leggit-wacky-warehouse-nottingham) in Sawley, which charges £6.00 per child for general admission. [Pirates Play](/soft-play/nottingham/pirates-play-party-laser-centre-nottingham) in Sherwood charges £6.00 online for ages 6 months to 3 years and £7.00 online for ages 4 to 11, with adults £1.00 and under-6-month-olds £1.00. [Little Foxes Play Town](/soft-play/nottingham/little-foxes-play-town-nottingham) in Beeston charges £7.95 on weekdays or £8.95 at weekends for a child aged 1 or over plus one free adult, with non-walkers £4.00 or £5.00. [Devastation Station](/soft-play/nottingham/devastation-station-play-cafe) in the city centre charges £7.00 for children aged 12 months and over, £4.00 for ages 6 to 12 months, with under-6-month-olds free — and play is free with lunch. [Fun Valley](/soft-play/nottingham/fun-valley) in Colwick charges £9.40 for ages 0 to 4 and £11.90 for ages 5 and over, with under-12-month-olds £3.00 and adults £2.50; members pay £7.50 and £9.50. [Ed & Molly's Playbarn](/soft-play/nottingham/ed-molly-s-playbarn-nottingham) in East Bridgford charges £9.50 for ages 3 and over, £7.50 for ages 12 to 36 months, £4.50 for ages 6 to 11 months and £1.50 per adult.",
+          "Tumble Town, Tiny Town Adventures, Robyn's World, Kidz Kaboom, Meadows Play Centre, Planet Bounce, Hocus Pocus, Mighty Monsters, The Square Play Cafe, Squiggles Playden, Oceans of Fun, Cyril's Fun House, Treetops, Supernova, Playmania, i FUN, Jimmy Beans and Bizzy Beans do not publish entry prices on their own websites — prices appear only when you book — so check with the venue before you go. Prices as published by each venue on 5 December 2026; check before you travel.",
+        ],
+      },
+      {
         heading: 'Role play, inflatables and play cafés',
         paragraphs: [
           "Not every Nottingham venue is a climbing frame. Tiny Town Adventures, Robyn's World and Little Foxes Play Town are built around role play, which suits imaginative younger children. Planet Bounce is an inflatable park and Pirates adds laser games to its soft play, which suit older children. The Square Play Cafe in Beeston and Devastation Station in the city centre are play cafés, smaller and calmer than the big frames.",
         ],
       },
       {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "Fun Valley charges £14 per child off-peak or £17 at peak times, for 105 minutes including food. Mighty Monsters in Stapleford charges from £235 for a Mini Monsters party for up to 20 children, or £355 for exclusive use. The Square Play Cafe in Beeston charges £225 for its Silver party or £300 for Gold, both for 90 minutes of exclusive hire. Ed & Molly's Playbarn in East Bridgford charges £275 for 15 children. Hocus Pocus in Beeston, Pirates Play, Tumble Town, Squiggles Playden, Oceans of Fun, Cyril's Fun House, Playmania and Jimmy Beans all run parties too, but none publishes a party price on its own website — ask the venue for a quote.",
+        ],
+      },
+      {
         heading: 'Trampoline parks near Nottingham',
         paragraphs: [
-          "We don't list a trampoline park inside Nottingham. The nearest we list are [Freestyle Trampoline Park](/soft-play/nottingham/freestyle-trampoline-park-soft-play-and-inflatable-nottingham) in Kirkby-in-Ashfield, which also has soft play and inflatables, and [i FUN Trampoline & Soft Play](/soft-play/nottingham/i-fun-trampoline-soft-play-mansfield) in Mansfield Woodhouse.",
+          "We don't list a trampoline park inside Nottingham. The nearest we list are [Freestyle Trampoline Park](/soft-play/nottingham/freestyle-trampoline-park-soft-play-and-inflatable-nottingham) in Kirkby-in-Ashfield, which also has soft play and inflatables — its open jump plus climbing wall bundle is £18.90 per person — and [i FUN Trampoline & Soft Play](/soft-play/nottingham/i-fun-trampoline-soft-play-mansfield) in Mansfield Woodhouse, which prices by booking. Planet Bounce in the city centre is an inflatable park and also prices by booking.",
         ],
       },
       {
@@ -365,6 +393,11 @@ const GUIDES: Record<string, HubGuide> = {
       },
     ],
     faqs: [
+      {
+        question: 'What is the cheapest soft play in Nottingham?',
+        answer:
+          "[Plank & Leggit Wacky Warehouse](/soft-play/nottingham/plank-leggit-wacky-warehouse-nottingham) in Sawley charges £6.00 per child. In Nottingham itself, [Pirates Play](/soft-play/nottingham/pirates-play-party-laser-centre-nottingham) charges £6.00 online for ages 6 months to 3 years, and [Devastation Station](/soft-play/nottingham/devastation-station-play-cafe) in the city centre charges £7.00 for children aged 12 months and over, with under-6-month-olds free.",
+      },
       {
         question: 'Where is soft play in Nottingham city centre?',
         answer:
@@ -378,25 +411,34 @@ const GUIDES: Record<string, HubGuide> = {
       {
         question: 'Are there trampoline parks near Nottingham?',
         answer:
-          "Not inside the city in our listings. The nearest we list are Freestyle Trampoline Park in Kirkby-in-Ashfield, which also has soft play and inflatables, and i FUN Trampoline & Soft Play in Mansfield Woodhouse. Planet Bounce in the city centre is an inflatable park.",
+          "Not inside the city in our listings. The nearest we list are Freestyle Trampoline Park in Kirkby-in-Ashfield, which also has soft play and inflatables — its open jump plus climbing wall bundle is £18.90 per person — and i FUN Trampoline & Soft Play in Mansfield Woodhouse, which prices by booking. Planet Bounce in the city centre is an inflatable park.",
       },
       {
         question: 'Is there SEN-friendly soft play in Nottingham?',
         answer:
-          "The Square Play Cafe in Beeston is listed with SEN-friendly sessions as well as toddler and baby areas. Smaller play cafés and role-play centres are often calmer than the big frames; ask any venue whether it runs a quieter session.",
+          "Pirates Play runs a SEND session on the first Wednesday of each month from 4pm to 6pm, and Cyril's Fun House in Long Eaton runs SEN quiet sessions with a sensory room. The Square Play Cafe in Beeston is listed with SEN-friendly sessions. Smaller play cafés and role-play centres are often calmer than the big frames; ask any venue whether it runs a quieter session.",
       },
       {
         question: 'Where can I have a kids party in Nottingham?',
         answer:
-          "Hocus Pocus in Beeston is a soft play and party venue, and Pirates Play, Party & Laser Centre adds laser games. Pop and Play by Holly in Keyworth and Playmania in Mansfield are also listed for parties. Packages and prices are set by each venue, so ask them directly.",
+          "Fun Valley charges £14 per child off-peak or £17 at peak times. Mighty Monsters in Stapleford charges from £235, The Square Play Cafe in Beeston from £225, and Ed & Molly's Playbarn in East Bridgford £275 for 15 children. Hocus Pocus in Beeston is a soft play and party venue, and Pirates Play adds laser games. Packages and prices are set by each venue, so ask them directly.",
+      },
+      {
+        question: 'Which soft play in Nottingham is open latest?',
+        answer:
+          "[Plank & Leggit Wacky Warehouse](/soft-play/nottingham/plank-leggit-wacky-warehouse-nottingham) in Sawley is open until 8pm on Fridays and Saturdays. Freestyle Trampoline Park in Kirkby-in-Ashfield is open until 7pm Monday to Saturday, and Squiggles Playden and Playmania in Mansfield until 6.30pm on weekdays. Most soft play centres in Nottingham close at 6pm.",
       },
     ],
   },
 
+
   birmingham: {
-    // From our listings (Google Places addresses and types, checked 17 November 2026).
-    kind: 'listings',
-    contentUpdated: '2026-11-17',
+    // Verified guide 5 December 2026, replacing the listings guide: prices read from each
+    // venue's own website. Venues that only show prices when you book are named as not
+    // publishing prices. Redditch, Smethwick and Willenhall venues are named in their
+    // real towns, as in the Swansea guide.
+    verifiedOn: '2026-12-05',
+    contentUpdated: '2026-12-05',
     keepGenericFaqs: [/^How many soft play/, /best rated/],
     nearbyHubs: [
       { slug: 'solihull', label: 'Solihull' },
@@ -413,15 +455,29 @@ const GUIDES: Record<string, HubGuide> = {
         ],
       },
       {
+        heading: 'Prices: what soft play costs in Birmingham',
+        paragraphs: [
+          "The cheapest published prices we found are at [Monster Mayhem](/soft-play/birmingham/monster-mayhem-redditch) in Redditch: £1.00 for under-1s and £4.50 off-peak for ages 1 to 3, or £5.50 at peak times, with ages 4 to 15 at £5.50 or £6.50. In Birmingham itself, [Bounce Mania](/soft-play/birmingham/bounce-mania-birmingham) in Bordesley Green charges £5.00 for under-4s and £5.00 per child for unlimited stay and play Monday to Thursday, or £7.00 for ages 4 and over, with adults £2.00. [Grapevine](/soft-play/birmingham/grapevine-soft-play-great-barr) in Great Barr charges £5.00 for ages 6 to 23 months, £7.80 for ages 2 to 13, £2.00 per adult and £4.00 for SEN sessions. [Rock Up](/soft-play/birmingham/rock-up-birmingham) on Ladywood Middleway charges £5.95 for its under-5s soft play, with under-11-month-olds and parents free. [Flamingoo](/soft-play/birmingham/flamingoo-soft-play-birmingham) in Erdington charges £6.95 for ages 1 to 3 and £8.95 for ages 3 to 10 on weekdays, or £8.95 and £9.95 at weekends, with two parents free.",
+          "The dearest is [360 Play](/soft-play/birmingham/360-play-birmingham) on Ladywood Middleway, which charges £14.95 off-peak or £16.95 at peak times for ages 4 to 12, with adults £6.95 or £7.95 — though it has no time limit, so children can stay all day. It is cheaper after 3pm on term-time weekdays: £8.95 for ages 1 to 3 and £9.95 for ages 4 to 12. [AirHop](/soft-play/birmingham/airhop-adventure-trampoline-park-birmingham-formerly-rush-birmingham) in Kings Norton charges from £15.95 for 60 minutes of open jump.",
+          "Berzerk in Kings Heath, Monster Mayhem at Star City, Teenie Weenies in the city centre, Treasure Island in Northfield, Inflata Nation in Stechford, Gravity Active at Star City, Humpty Dumpty's, Little Tinkers, The Soft Play Café, Tumble & Giggle, Wibbly Wobbly, Neverland, Party and Play, The Play Station and the Fuzzy Ed's sites do not publish entry prices on their own websites — prices appear only when you book — so check with the venue before you go. Prices as published by each venue on 5 December 2026; check before you travel.",
+        ],
+      },
+      {
         heading: 'Inflatable parks, trampolines and climbing',
         paragraphs: [
-          "For older children, Inflata Nation in Stechford and Air Nation in Kings Heath are inflatable parks, and Rock Up adds climbing walls to its soft play. Birmingham's trampoline parks, [AirHop](/soft-play/birmingham/airhop-adventure-trampoline-park-birmingham-formerly-rush-birmingham) in Kings Norton and [Gravity Active](/soft-play/birmingham/gravity-active) at Star City, are listed under other family activities.",
+          "For older children, Inflata Nation in Stechford and Air Nation in Kings Heath are inflatable parks, and Rock Up adds climbing walls to its soft play. AirHop in Kings Norton charges from £15.95 for 60 minutes of open jump, with After Dark sessions on Friday and Saturday evenings at £19.95. Gravity Active at Star City prices by booking. Rock Up's soft play is £5.95 for under-5s, with toddler climbing at £12.95 on weekday mornings.",
         ],
       },
       {
         heading: 'Toddlers, SEN and play cafés',
         paragraphs: [
-          "The Soft Play Café in Stirchley, Little latte Land in Quinton and The Little High Street in Harborne are smaller, café-style venues that suit toddlers. Fuzzy Ed's at St Bernards Grange is listed with a toddler area. Monster Mayhem and Rock Up are listed with SEN sessions; ask either venue for current times.",
+          "The Soft Play Café in Stirchley, Little Latte Land in Quinton and The Little High Street in Harborne are smaller, café-style venues that suit toddlers. Little Tinkers in Weoley Castle is for birth to 4 years only. Flamingoo in Erdington is for ages 1 to 10, with a separate toddler price. Bounce Mania has a dedicated toddler area, and Grapevine has a SEN price of £4.00. Monster Mayhem at Star City and Rock Up are listed with SEN sessions; Berzerk runs dedicated SEND sessions, Gravity Active and Inflata Nation list SEN-friendly sessions, and Imagination Street in Redditch lists a SEN session in its booking options. Ask any venue for current times.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "[Bounce Mania](/soft-play/birmingham/bounce-mania-birmingham) runs parties at £10.99 per child, with 90 minutes of play, a hot buffet, a private room and a host. [The Play Station](/soft-play/birmingham/the-play-station-birmingham) in Saltley charges £12.00 per child, and [Neverland Fun House](/soft-play/birmingham/neverland-fun-house-under-new-management-birmingham) in Erdington also charges £12.00 per child. [Imagination Street](/soft-play/birmingham/imagination-street-redditch) in Redditch charges £16.95 per child for soft play parties, £13.45 for inflatable park parties and £17.95 for a combination. [Monster Mayhem](/soft-play/birmingham/monster-mayhem-redditch) in Redditch charges £11.00 off-peak or £12.00 at peak times per child. [Flamingoo](/soft-play/birmingham/flamingoo-soft-play-birmingham) runs exclusive-hire parties from £450. 360 Play, Rock Up, Party and Play, Little Tinkers, Grapevine, Teenie Weenies and Treasure Island all run parties too, but none publishes a party price on its own website — ask the venue for a quote.",
         ],
       },
       {
@@ -432,6 +488,11 @@ const GUIDES: Record<string, HubGuide> = {
       },
     ],
     faqs: [
+      {
+        question: 'What is the cheapest soft play in Birmingham?',
+        answer:
+          "[Monster Mayhem](/soft-play/birmingham/monster-mayhem-redditch) in Redditch charges £1.00 for under-1s and £4.50 off-peak for ages 1 to 3. In Birmingham itself, [Bounce Mania](/soft-play/birmingham/bounce-mania-birmingham) charges £5.00 for under-4s and for unlimited stay and play Monday to Thursday, [Grapevine](/soft-play/birmingham/grapevine-soft-play-great-barr) charges £5.00 for ages 6 to 23 months, and Rock Up's soft play is £5.95 for under-5s.",
+      },
       {
         question: 'Where is soft play in south Birmingham?',
         answer:
@@ -445,20 +506,26 @@ const GUIDES: Record<string, HubGuide> = {
       {
         question: 'Are there trampoline and inflatable parks in Birmingham?',
         answer:
-          "Yes. AirHop in Kings Norton and Gravity Active at Star City are trampoline parks, and Inflata Nation in Stechford and Air Nation in Kings Heath are inflatable parks. Rock Up on Ladywood Middleway combines climbing walls with soft play.",
+          "Yes. AirHop in Kings Norton charges from £15.95 for 60 minutes of open jump, and Gravity Active at Star City prices by booking. Inflata Nation in Stechford and Air Nation in Kings Heath are inflatable parks. Rock Up on Ladywood Middleway combines climbing walls with soft play.",
       },
       {
         question: 'Is there SEN-friendly soft play in Birmingham?',
         answer:
-          "Monster Mayhem at Star City and Rock Up Birmingham are listed with SEN sessions. Session times change, so ask the venue which sessions are quieter or SEN-only.",
+          "[Grapevine](/soft-play/birmingham/grapevine-soft-play-great-barr) in Great Barr charges £4.00 for SEN sessions. Berzerk in Kings Heath runs dedicated SEND sessions, and Rock Up, Gravity Active and Inflata Nation all list SEN sessions or SEN-friendly sessions. Monster Mayhem at Star City is listed with SEN sessions. Session times change, so ask the venue which sessions are quieter or SEN-only.",
       },
       {
         question: 'Where can I have a kids party in Birmingham?',
         answer:
-          "360 Play and Rock Up on Ladywood Middleway, Party and Play in Erdington, Little Tinkers in Weoley Castle and Grapevine in Great Barr are all listed for parties. Packages and prices are set by each venue, so ask them directly.",
+          "[Bounce Mania](/soft-play/birmingham/bounce-mania-birmingham) charges £10.99 per child, The Play Station and Neverland Fun House both charge £12.00 per child, and [Monster Mayhem](/soft-play/birmingham/monster-mayhem-redditch) in Redditch charges £11.00 off-peak or £12.00 at peak times. [Imagination Street](/soft-play/birmingham/imagination-street-redditch) in Redditch charges £16.95 per child for soft play parties. 360 Play, Rock Up, Party and Play, Little Tinkers and Grapevine also run parties — ask them for a quote.",
+      },
+      {
+        question: 'Which soft play in Birmingham is open latest?',
+        answer:
+          "Gravity Active at Star City lists closing at 10pm on Fridays, Saturdays and Sundays. AirHop in Kings Norton lists closing at 9pm on Fridays and Saturdays. Among the dedicated soft play centres, Rock Up is open until 7.30pm in term time (8pm in the holidays), and [Monster Mayhem](/soft-play/birmingham/monster-mayhem-redditch) in Redditch and Bounce Mania both close at 8pm on Fridays and Saturdays. Most soft play centres close by 6pm or 6.30pm.",
       },
     ],
   },
+
 
   liverpool: {
     // From our listings (Google Places addresses, types and status, checked 17 November 2026).
@@ -3076,6 +3143,101 @@ const GUIDES: Record<string, HubGuide> = {
       },
     ],
   },
+  leeds: {
+    // New verified guide 5 December 2026, replacing the data-driven guide. Prices read
+    // from each venue's own website; venues that only show prices when you book are
+    // named as not publishing prices. Replaces the 'best-soft-play-in-leeds' blog post,
+    // which 301s to /soft-play/leeds.
+    verifiedOn: '2026-12-05',
+    contentUpdated: '2026-12-05',
+    keepGeneratedTitle: true,
+    nearbyHubs: [
+      { slug: 'bradford', label: 'Bradford' },
+      { slug: 'halifax', label: 'Halifax' },
+      { slug: 'huddersfield', label: 'Huddersfield' },
+      { slug: 'york', label: 'York' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Leeds: where it is',
+        paragraphs: [
+          "In Leeds itself, [The Kidsplay](/soft-play/leeds/the-kidsplay-formerly-kidzplay) in Seacroft and [Monster Kidz](/soft-play/leeds/monster-kidz-leeds) in Bramley are the biggest dedicated soft play centres, with a second Monster Kidz in Beeston. [The Hidden Village](/soft-play/leeds/the-hidden-village-children-s-role-play-village-caf-leeds) on Call Lane is a role-play village in the city centre, and [Little Leeds](/soft-play/leeds/little) in Moortown is a role-play café. [Tiny Boo](/soft-play/leeds/tiny-boo-ltd-leeds) in Headingley is for under-5s only, inside the HEART Centre on Bennett Road. [Craftea Cafe](/soft-play/leeds/craftea-cafe-leeds) in Meanwood and [The Calf Shed](/soft-play/leeds/the-calf-shed-leeds) are smaller café-style venues.",
+          "Horsforth has [Kids Club House](/soft-play/leeds/kids-club-house-leeds) and [Jigsaw Juniors](/soft-play/leeds/jigsaw-juniors-horsforth-leeds); Yeadon has [Kids About TARN](/soft-play/leeds/kids-about-tarn-ltd-leeds) and [Yanki Doodlz](/soft-play/leeds/yanki-doodlz-playzone-diner-leeds); Garforth has [Monkey Maze](/soft-play/leeds/monkey-maze-leeds) and [Kidzone Play Centre](/soft-play/leeds/kidzone-play-centre-leeds); Morley has [Munchkins](/soft-play/leeds/munchkins-soft-play-leeds) and [The Play Lounge](/soft-play/leeds/the-play-lounge-leeds); Pudsey and Stanningley have [Jigsaw Gyms](/soft-play/leeds/jigsaw-gyms), [Tiny Tykes Play](/soft-play/leeds/tiny-tykes-play) and [Little Burrowers](/soft-play/leeds/little-burrowers-leeds); Farsley has [Jackaboos](/soft-play/leeds/jackaboos-ltd-leeds). Wetherby has [Crazy Tykes](/soft-play/leeds/crazy-tykes-indoor-and-outdoor-children-s-soft-play-centre) at Thorp Arch and Stockeld Park, and Rothwell has [Swithens Farm](/soft-play/leeds/swithens-farm).",
+          "A few listings filed under Leeds are actually in other towns — Cheeky Monkeys is in Wakefield, Daisy's Play Centre and Yeah! Days Out are in Batley, Skye Pie's is in Castleford, and the Squinting Cat Wacky Warehouse, World of Their Own and The Little Bees are in Harrogate — so check the address before you travel.",
+        ],
+      },
+      {
+        heading: 'Prices: what soft play costs in Leeds',
+        paragraphs: [
+          "The cheapest published price we found is at [Swithens Farm](/soft-play/leeds/swithens-farm) in Rothwell, where the Play Barn is £3.00 per child with adults free — but it is closed for the season from 2 November to 15 January. Among the centres open now, [Munchkins](/soft-play/leeds/munchkins-soft-play-leeds) in Morley is cheapest: £5.00 for walkers aged 2 and over, £4.00 for walking toddlers under 2 and £3.00 for crawlers, for two-hour sessions. [Tiny Tykes Play](/soft-play/leeds/tiny-tykes-play) in Stanningley charges £6.95 per child with adults free and pre-walkers £2.95. [Monster Kidz](/soft-play/leeds/monster-kidz-leeds) in Bramley charges £7.00 for ages 5 and over, £6.00 for ages 2 to 4, £4.00 for 1-year-olds and £3.00 for under-1s, with adults £1.00. [Kids Club House](/soft-play/leeds/kids-club-house-leeds) in Horsforth charges £8.00 for over-4s, £7.00 for ages 2 to 3, £6.00 for under-2s and £3.50 for pre-walkers, with adults £1.50. [Jigsaw Juniors](/soft-play/leeds/jigsaw-juniors-horsforth-leeds) in Horsforth charges £8.50 for ages 5 and over, £7.50 for ages 1 to 4 and £3.00 for babies under 1, with one free adult per child. [Crazy Tykes](/soft-play/leeds/crazy-tykes-indoor-and-outdoor-children-s-soft-play-centre) near Wetherby charges £8.50 for over-1s, £3.50 for ages 6 to 11 months and £2.50 per adult.",
+          "The trampoline parks are a separate tier: [Flip Out](/soft-play/leeds/flip-out) in Seacroft charges from £15.25 for one hour, and [Jump Inc](/soft-play/leeds/jump-inc-by-airhop-adventure-trampoline-park) in Holbeck from £9.99 for 60 minutes of open jump.",
+          "The Kidsplay, Monkey Maze, Kidzone, Grass Hoppers, Kids About TARN, Yanki Doodlz, Jackaboos, Jigsaw Gyms, The Play Lounge, The Hidden Village, Gravity Active and Ninja Warrior do not publish entry prices on their own websites — prices appear only when you book — so check with the venue before you go. Prices as published by each venue on 5 December 2026; check before you travel.",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "Tiny Boo in Headingley is for under-5s only, with pay-on-the-door play Monday to Friday or a pre-booked table of four. Jigsaw Juniors in Horsforth is for ages birth to 6, with a sensory room for babies under 12 months. Tiny Tykes Play in Stanningley is for ages birth to 5, with a sensory area, and Little Burrowers in Pudsey is for ages 0 to 5, with a sensory baby room for birth to 18 months and a role-play town for 18 months to 5 years. Munchkins in Morley has a dedicated under-2s area, and Crazy Tykes near Wetherby has an indoor toddler area for under-3s. Kids Club House in Horsforth has a separate pre-walker and toddler area, and The Kidsplay in Seacroft has a gated toddler area for under-4s. The Play Lounge in Morley is listed with a baby area.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "Monster Kidz in Bramley runs standard parties at £11.50 per child, with 80 minutes of play, food and a mascot. Kidzone in Garforth charges from £12.50 per child in term-time weekdays and £15 at weekends and in school holidays. Munchkins in Morley charges from £11.00 per child. Little Burrowers in Pudsey charges £160 for two hours of exclusive use for up to 10 children. Jump Inc in Holbeck runs trampoline parties from £22.95, with its Ultimate party at £32.95. Jigsaw Juniors, Kids Club House, The Kidsplay, Kids About TARN, Monkey Maze, Crazy Tykes, Tiny Tykes Play, Jackaboos and The Play Lounge all run parties too, but none publishes a party price on its own website — ask the venue for a quote.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly soft play',
+        paragraphs: [
+          "Jump Inc in Holbeck runs SEN sessions from £9.95 off-peak, which are quieter, capped in numbers and without music, and Gravity Active in Kirkstall lists SEN sessions. Jigsaw Juniors in Horsforth has a sensory room for babies under 12 months, The Little Bees in Harrogate has a sensory room for under-3s, and Kids About TARN in Yeadon has a sensory room. No SEN session was found for the other soft play centres; the quietest time to visit is a weekday morning in term time.",
+        ],
+      },
+      {
+        heading: 'Trampoline parks and older children',
+        paragraphs: [
+          "Flip Out in Seacroft charges from £15.25 for one hour and is open until 9pm Wednesday to Sunday, but is closed on Mondays and Tuesdays. Jump Inc in Holbeck charges from £9.99 for 60 minutes of open jump and runs SEN sessions. Gravity Active in Kirkstall and Ninja Warrior UK in Seacroft both price by booking — Gravity is closed on Mondays, and Ninja Warrior's Mini Ninjas soft play suits younger children. Hollywood Bowl in Kirkstall is bowling, not soft play.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Leeds?',
+        answer:
+          "[Swithens Farm](/soft-play/leeds/swithens-farm) in Rothwell charges £3.00 per child for its Play Barn, with adults free — but it is closed for the season from 2 November to 15 January. Among the centres open now, [Munchkins](/soft-play/leeds/munchkins-soft-play-leeds) in Morley is cheapest at £5.00 for walkers aged 2 and over, then [Tiny Tykes Play](/soft-play/leeds/tiny-tykes-play) in Stanningley at £6.95 per child with adults free.",
+      },
+      {
+        question: 'Is there soft play for toddlers in Leeds?',
+        answer:
+          "Yes. Tiny Boo in Headingley is for under-5s only. Jigsaw Juniors in Horsforth is for ages birth to 6 with a sensory room, Tiny Tykes Play in Stanningley is for ages birth to 5, and Little Burrowers in Pudsey is for ages 0 to 5 with a sensory baby room. [Munchkins](/soft-play/leeds/munchkins-soft-play-leeds) in Morley has a dedicated under-2s area, and The Kidsplay in Seacroft has a gated area for under-4s.",
+      },
+      {
+        question: 'Where can I book a soft play birthday party in Leeds?',
+        answer:
+          "Monster Kidz in Bramley charges £11.50 per child, Kidzone in Garforth from £12.50 per child in term-time weekdays, and [Munchkins](/soft-play/leeds/munchkins-soft-play-leeds) in Morley from £11.00 per child. Little Burrowers in Pudsey charges £160 for two hours of exclusive use for up to 10 children, and Jump Inc in Holbeck runs trampoline parties from £22.95.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Leeds?',
+        answer:
+          "Jump Inc in Holbeck runs SEN sessions from £9.95, and Gravity Active in Kirkstall lists SEN sessions. Jigsaw Juniors in Horsforth, The Little Bees in Harrogate and Kids About TARN in Yeadon all have sensory rooms.",
+      },
+      {
+        question: 'Is there a trampoline park in Leeds?',
+        answer:
+          "Yes — Flip Out in Seacroft from £15.25 for one hour, Jump Inc in Holbeck from £9.99 for 60 minutes, Gravity Active in Kirkstall and Ninja Warrior UK in Seacroft, both priced by booking.",
+      },
+      {
+        question: 'Which soft play in Leeds is open latest?',
+        answer:
+          "Flip Out in Seacroft is open until 9pm Wednesday to Sunday, and Jump Inc in Holbeck until 8pm. Gravity Active in Kirkstall is open until 8pm Tuesday to Saturday. Most dedicated soft play centres close between 5pm and 6pm, and several of the under-5s venues close by 3pm.",
+      },
+      {
+        question: 'Is there soft play near Leeds city centre?',
+        answer:
+          "Yes — The Hidden Village on Call Lane is a role-play village in the city centre. Jump Inc in Holbeck and Gravity Active in Kirkstall are both a short drive out, and Little Leeds in Moortown is a role-play café to the north.",
+      },
+    ],
+  },
+
 }
 
 
