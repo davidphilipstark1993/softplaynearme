@@ -2702,6 +2702,380 @@ const GUIDES: Record<string, HubGuide> = {
       },
     ],
   },
+  nuneaton: {
+    verifiedOn: '2026-12-05',
+    contentUpdated: '2026-12-05',
+    keepGeneratedTitle: true,
+    nearbyHubs: [
+      { slug: 'coventry', label: 'Coventry' },
+      { slug: 'tamworth', label: 'Tamworth' },
+      { slug: 'leicester', label: 'Leicester' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Nuneaton: where it is',
+        paragraphs: [
+          "Nuneaton has three soft play centres, all within a short drive of the town centre. [Bermuda Adventure Soft Play World](/soft-play/nuneaton/bermuda-adventure-soft-play-world-leicester) is the biggest, on Bermuda Leisure Park off the A444 to the south of town, with a three-level frame, a toddler area and an outdoor climbing galleon. [Cheeky Monkeys Playcentre](/soft-play/nuneaton/cheeky-monkeys-playcentre-leicester) is in Whitestone, on the south-east edge of town, and [Krazy Krocs Play Centre](/soft-play/nuneaton/krazy-krocs-play-centre-leicester) is on St Mary's Road near the town centre.",
+          "All three publish their prices, and all three run bookable sessions. Bermuda and Cheeky Monkeys ask you to pre-book, and Krazy Krocs runs mostly as a private party venue at weekends, so check its Facebook page before you travel. If you are willing to drive a little further, Hinckley and Atherstone each have soft play too, and [Coventry](/soft-play/coventry) has the widest choice nearby.",
+        ],
+      },
+      {
+        heading: 'Prices: what soft play costs in Nuneaton',
+        paragraphs: [
+          "The cheapest standard entry is [Cheeky Monkeys Playcentre](/soft-play/nuneaton/cheeky-monkeys-playcentre-leicester): £3.95 for babies aged 6 to 12 months, £7.95 for ages 1 to 3, £8.95 for ages 4 and over, and £1.99 per adult. [Bermuda Adventure Soft Play World](/soft-play/nuneaton/bermuda-adventure-soft-play-world-leicester) charges £6.95 for ages 1 to 3 and £9.45 for ages 4 and over, with under-1s free, one adult free per child and extra adults at £1.85. [Krazy Krocs Play Centre](/soft-play/nuneaton/krazy-krocs-play-centre-leicester) charges £4.95 for ages 1 to 2, £6.95 for ages 3 and over and £7.95 for ages 7 to 12, with adults at £1.00.",
+          "Bermuda also runs toddler sessions at £4.95, which is the cheapest way into the biggest centre with a younger child. Bermuda runs 1.5-hour sessions and Cheeky Monkeys runs 2.5-hour sessions, and both ask you to pre-book. Socks are required at Bermuda, so bring your own or buy a pair on the day.",
+          "There is more soft play just outside Nuneaton. Funtastic in Nuneaton town centre is a large centre with more than 580 Google reviews, but it does not publish its entry prices. Bubbles Active Play in Hinckley charges £6.50 for ages 1 to 4 and £7.50 for ages 5 and over, with adults free. Berzerk Active Play in Atherstone charges £4.95 in term time and £8.95 at weekends and in school holidays, and also has go-karts. Dobbies in Atherstone has a soft play area too, but does not publish its prices.",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "Bermuda has a dedicated toddler area and runs toddler sessions at £4.95 on weekday mornings in term time, which suits under-4s who would be overwhelmed by the main frame. Cheeky Monkeys has a role-play street, Imagination Avenue, that works well for toddlers, and charges £3.95 for babies aged 6 to 12 months. Krazy Krocs takes children from age 1, with a separate price band for ages 1 to 2.",
+          "Under-1s go free at Bermuda. At Cheeky Monkeys, babies under 6 months are not listed in the published prices, so check with the centre before you go. All three centres run in bookable sessions, so a weekday morning is the quietest time for a baby or toddler.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "Bermuda runs parties from £13.75 per child, with a choice of party packages — book ahead, as sessions are timed. Cheeky Monkeys runs parties from £12.50 per child, with exclusive hire from £14.50 per child midweek and £18.50 per child at weekends, plus extras such as a disco room, a dedicated party host and a candy cart.",
+          "Krazy Krocs is the party-led option: it runs exclusive parties from £400 at weekends, with the whole venue to yourselves. That makes it a good choice for a larger group, but it means the centre is not open for ordinary play on Saturday and Sunday — check its Facebook page before travelling at the weekend.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly soft play',
+        paragraphs: [
+          "None of the three Nuneaton centres advertises a regular SEN or quiet session. The calmest time to visit is a weekday morning in term time, when Bermuda runs its toddler sessions and the centres are at their quietest.",
+          "If your child needs a quieter session, call the centre before you go and ask — smaller centres will often tell you which sessions are least busy. We will add SEN sessions here as soon as any Nuneaton venue advertises one.",
+        ],
+      },
+      {
+        heading: 'Trampoline parks and older children',
+        paragraphs: [
+          "Nuneaton has no trampoline park of its own. The nearest is Jump Xtreme in Tamworth, which has more than 115 interconnected trampolines. In Nuneaton itself, the older-children options are the big frames: Bermuda takes children up to age 12, Cheeky Monkeys has a large frame and a disco room, and Krazy Krocs charges a separate band for ages 7 to 12.",
+          "For older children who want more than soft play, Berzerk Active Play in Atherstone adds go-karts alongside its soft play, and [Tamworth](/soft-play/tamworth) has the wider choice of activities nearby.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Nuneaton?',
+        answer:
+          "Cheeky Monkeys Playcentre is the cheapest for a standard visit: £3.95 for babies aged 6 to 12 months, £7.95 for ages 1 to 3 and £8.95 for ages 4 and over, with adults at £1.99. Bermuda's toddler sessions at £4.95 are the cheapest way into the biggest centre with a younger child. Krazy Krocs charges £4.95 for ages 1 to 2.",
+      },
+      {
+        question: 'Is there soft play for toddlers in Nuneaton?',
+        answer:
+          "Yes. [Bermuda Adventure Soft Play World](/soft-play/nuneaton/bermuda-adventure-soft-play-world-leicester) has a dedicated toddler area and runs toddler sessions at £4.95 on weekday mornings in term time. [Cheeky Monkeys Playcentre](/soft-play/nuneaton/cheeky-monkeys-playcentre-leicester) has a role-play street that suits toddlers, and charges £3.95 for babies aged 6 to 12 months.",
+      },
+      {
+        question: 'Where can I book a soft play birthday party in Nuneaton?',
+        answer:
+          "Bermuda runs parties from £13.75 per child. [Cheeky Monkeys Playcentre](/soft-play/nuneaton/cheeky-monkeys-playcentre-leicester) runs parties from £12.50 per child, with exclusive hire from £14.50 midweek and £18.50 at weekends. [Krazy Krocs Play Centre](/soft-play/nuneaton/krazy-krocs-play-centre-leicester) runs exclusive weekend parties from £400.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Nuneaton?',
+        answer:
+          "None of the three centres advertises a regular SEN or quiet session. The calmest time to visit is a weekday morning in term time, when Bermuda runs its toddler sessions and the centres are at their quietest.",
+      },
+      {
+        question: 'Is there a trampoline park in Nuneaton?',
+        answer:
+          "No — the nearest trampoline park is Jump Xtreme in Tamworth. In Nuneaton itself, Bermuda takes children up to age 12 and Krazy Krocs has a separate price band for ages 7 to 12.",
+      },
+      {
+        question: 'Which soft play in Nuneaton is open latest?',
+        answer:
+          "Bermuda is open latest, until 6.10pm Monday to Saturday, with its last session starting at 4.10pm. Cheeky Monkeys runs its last session from 4pm to 6pm. Krazy Krocs is a private party venue at weekends, so check its Facebook page before travelling.",
+      },
+      {
+        question: 'Is there soft play near Nuneaton town centre?',
+        answer:
+          "Yes — [Krazy Krocs Play Centre](/soft-play/nuneaton/krazy-krocs-play-centre-leicester) is on St Mary's Road, near the town centre. [Bermuda Adventure Soft Play World](/soft-play/nuneaton/bermuda-adventure-soft-play-world-leicester) is on Bermuda Leisure Park, off the A444 to the south of town, and [Cheeky Monkeys Playcentre](/soft-play/nuneaton/cheeky-monkeys-playcentre-leicester) is in Whitestone, on the south-east edge of town.",
+      },
+    ],
+  },
+
+  dumfries: {
+    kind: 'listings',
+    verifiedOn: '2026-12-05',
+    contentUpdated: '2026-12-05',
+    keepGeneratedTitle: true,
+    nearbyHubs: [{ slug: 'carlisle', label: 'Carlisle' }],
+    sections: [
+      {
+        heading: 'Soft play in Dumfries: where it is',
+        paragraphs: [
+          "Dumfries has one listed soft play centre, and it is not in Dumfries itself. [Dino Soft Play at Hetland](/soft-play/dumfries/dino-soft-play-at-hetland) is at Hetland Garden Centre in Carrutherstown, about seven miles from Dumfries on the A75 towards Annan. It is open to the public and you do not need to book — just turn up. The outdoor Dino Park next door is seasonal and closes over winter, but the soft play is open all year.",
+          "There is more soft play in Dumfries town itself that is not yet on our listings. Farmers Den is on Glasgow Street in the town centre, and Dalscone Farm Fun is on Edinburgh Road on the edge of town. Tiny Town, a role-play town for under-8s, is on Queensberry Street in the town centre. All three are worth checking before you drive out to Hetland.",
+          "Further afield, there is soft play in Annan, Castle Douglas, Twynholm and Stranraer. [Carlisle](/soft-play/carlisle) is the nearest larger town with a full soft play listing.",
+        ],
+      },
+      {
+        heading: 'Prices: what soft play costs in Dumfries',
+        paragraphs: [
+          "Dino Soft Play charges £7.50 for ages 1 to 2 and £9.50 for ages 3 and over, with a family ticket for two adults and two children at £50 that also covers the outdoor Dino Park. There is no time limit and no booking needed.",
+          "In town, Farmers Den charges £5 per child, and Dalscone Farm Fun charges £7.50 per child in winter, with adults free at both. Busy Bees Soft Play at Ernespie Farm in Castle Douglas charges £6 for ages 0 to 3 and £9 for ages 4 and over, with adults free. The Cocoabean Company in Twynholm charges £8 for ages 4 and over, £5 for ages 1 to 3 and under-1s free, with adults free. Sweet Like Candy in Annan charges £6 for ages 1 to 3, with under-1s free.",
+          "Tiny Town in Dumfries runs bookable two-hour role-play sessions, but does not publish a headline price — check its booking page. The cheapest verified entry in Dumfries itself is Farmers Den at £5 per child.",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "Dalscone Farm Fun has a dedicated toddler zone for under-4s, and its soft play is part of a farm park with animals to see as well. Farmers Den runs Early Tots sessions for under-5s on weekday mornings. Tiny Town is built for under-8s, with role-play shops, a café and a soft play area, and runs baby group and toddler club sessions in term time.",
+          "Busy Bees in Castle Douglas has a quiet under-4s area, and the Cocoabean Company has an under-4s zone with a ball pit. Dino Soft Play does not advertise a separate toddler area — its play is for ages 1 and over, with the youngest band priced at £7.50.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "Dino Soft Play runs birthday parties at £12.99 per child, for a minimum of 10 children, with 90 minutes of play. Farmers Den and Tiny Town both run parties too — Farmers Den has a party room and Tiny Town offers exclusive hire — but neither publishes a party price, so ask the venue for a quote.",
+          "Dalscone Farm Fun runs parties on the farm, and Busy Bees in Castle Douglas and the Cocoabean Company in Twynholm also offer party packages. Prices are not published for these, so contact the venue directly.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly soft play',
+        paragraphs: [
+          "No Dumfries venue advertises a regular SEN or quiet session. The quietest time to visit Dino Soft Play is a weekday morning in term time, when it opens at 10am and the outdoor park is closed over winter.",
+          "The DG1 Leisure Complex in Dumfries runs an inflatable pirate ship on Sunday and Monday mornings, which suits younger children. If your child needs a quieter session, call the venue before you go — we will add SEN sessions here as soon as any Dumfries venue advertises one.",
+        ],
+      },
+      {
+        heading: 'Trampoline parks and older children',
+        paragraphs: [
+          "Dumfries has no trampoline park. The nearest is Fusion Trampoline Park in Carlisle, which has more than 100 trampolines and a three-storey soft play zone. In Dumfries itself, the older-children options are Dalscone Farm Fun, which suits children up to age 11, and the DG1 Leisure Complex, which has a swimming pool, climbing wall and sports hall alongside its inflatable sessions.",
+          "Dino Soft Play takes children up to age 11, and the family ticket covers the outdoor Dino Park as well as the soft play in the warmer months. For a full day out, Dalscone Farm Fun combines soft play with farm animals, a café and outdoor play.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Dumfries?',
+        answer:
+          "Farmers Den on Glasgow Street is the cheapest verified option in town, at £5 per child. Dalscone Farm Fun charges £7.50 per child in winter, with adults free. [Dino Soft Play at Hetland](/soft-play/dumfries/dino-soft-play-at-hetland) charges £7.50 for ages 1 to 2 and £9.50 for ages 3 and over.",
+      },
+      {
+        question: 'Is there soft play for toddlers in Dumfries?',
+        answer:
+          "Yes. Dalscone Farm Fun has a dedicated toddler zone for under-4s, Farmers Den runs Early Tots sessions for under-5s, and Tiny Town on Queensberry Street is a role-play town built for under-8s. [Dino Soft Play at Hetland](/soft-play/dumfries/dino-soft-play-at-hetland) takes children from age 1, but does not advertise a separate toddler area.",
+      },
+      {
+        question: 'Where can I book a soft play birthday party in Dumfries?',
+        answer:
+          "[Dino Soft Play at Hetland](/soft-play/dumfries/dino-soft-play-at-hetland) runs parties at £12.99 per child, for a minimum of 10 children. Farmers Den and Tiny Town both run parties too, but neither publishes a party price — ask the venue for a quote.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Dumfries?',
+        answer:
+          "No Dumfries venue advertises a regular SEN or quiet session. The quietest time to visit is a weekday morning in term time. The DG1 Leisure Complex runs an inflatable pirate ship on Sunday and Monday mornings, which suits younger children.",
+      },
+      {
+        question: 'Is there a trampoline park in Dumfries?',
+        answer:
+          "No — the nearest trampoline park is Fusion in Carlisle, which has more than 100 trampolines and a three-storey soft play zone. In Dumfries itself, Dalscone Farm Fun and the DG1 Leisure Complex are the best options for older children.",
+      },
+      {
+        question: 'Which soft play in Dumfries is open latest?',
+        answer:
+          "Dalscone Farm Fun is open until 5pm, Monday to Saturday. [Dino Soft Play at Hetland](/soft-play/dumfries/dino-soft-play-at-hetland) is open until 5pm at weekends and 4pm on weekdays in term time. Farmers Den is open until 5pm every day.",
+      },
+      {
+        question: 'Is there soft play near Dumfries town centre?',
+        answer:
+          "Yes — Farmers Den is on Glasgow Street in the town centre, and Tiny Town is on Queensberry Street, also in the centre. Dalscone Farm Fun is on Edinburgh Road, on the edge of town. [Dino Soft Play at Hetland](/soft-play/dumfries/dino-soft-play-at-hetland) is about seven miles out, at Hetland Garden Centre in Carrutherstown.",
+      },
+    ],
+  },
+
+  cannock: {
+    verifiedOn: '2026-12-05',
+    contentUpdated: '2026-12-05',
+    keepGeneratedTitle: true,
+    nearbyHubs: [
+      { slug: 'stafford', label: 'Stafford' },
+      { slug: 'walsall', label: 'Walsall' },
+      { slug: 'wolverhampton', label: 'Wolverhampton' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Cannock: where it is',
+        paragraphs: [
+          "Cannock has three soft play centres, all within a short drive of the town centre. [Kidz 2 Play](/soft-play/cannock/kidz-2-play) is on Lakeside Business Park, off the A5 on the south side of town. [Little Brown Mouse Play Cafe](/soft-play/cannock/little-brown-mouse-play-cafe) is in Bridgtown, just south of the town centre, and [The Beach Hut](/soft-play/cannock/the-beach-hut) is in Norton Canes, on the A5 to the east of town.",
+          "All three publish their prices. Kidz 2 Play is the biggest of the three, with a large frame and a separate under-3s area. Little Brown Mouse is a play café for under-5s, with a café you can sit in while the children play. The Beach Hut has a baby area, a toddler area and a junior frame, and runs regular SEND sessions.",
+          "There is more soft play nearby that is not yet on our listings. Kids Rule Play Cafe in Heath Hayes charges £6.50 per walking child and runs SEN sessions on Wednesdays. Little Land of Play in Cannock is for under-4s but does not publish its prices, and The Fun House in Hednesford and Jungle Juniorz in Rugeley are also close by. [Stafford](/soft-play/stafford), [Walsall](/soft-play/walsall) and [Wolverhampton](/soft-play/wolverhampton) all have more soft play within a short drive.",
+        ],
+      },
+      {
+        heading: 'Prices: what soft play costs in Cannock',
+        paragraphs: [
+          "The cheapest of the three listed centres is [Little Brown Mouse Play Cafe](/soft-play/cannock/little-brown-mouse-play-cafe), at £4.50 for a 90-minute session, with under-6-month-olds free and adults at £0.50. [Kidz 2 Play](/soft-play/cannock/kidz-2-play) charges £0.50 for babies up to 4 months, £3.50 for ages 5 months to 1 year and £6.90 for ages 1 and over, with adults at £1.50. [The Beach Hut](/soft-play/cannock/the-beach-hut) charges £6.75 off-peak and £7.75 at peak times for children aged 12 months and over, with adults at £1.75 off-peak and £2.00 at peak times.",
+          "All three centres run in timed sessions: 90 minutes at Little Brown Mouse and two hours at Kidz 2 Play. Kidz 2 Play is closed on Mondays. The Beach Hut is closed on the first Monday of each month. Book ahead at Little Brown Mouse, where sessions are bookable; Kidz 2 Play takes walk-ins.",
+          "Nearby, Kids Rule Play Cafe in Heath Hayes charges £6.50 per walking child. The Play Shed in Stafford charges £9.40 online or £9.95 on the door for ages 3 and over, and Active Kids Zone at Burntwood Leisure Centre charges £3 per child for 60 minutes.",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "Little Brown Mouse is built for under-5s, with a play café you can sit in while younger children play — the cheapest option for a baby or toddler at £4.50 a session. Kidz 2 Play has a separate under-3s area and charges £0.50 for babies up to 4 months and £3.50 for ages 5 months to 1 year.",
+          "The Beach Hut has a baby area and a toddler area alongside its junior frame, so it works for a mixed-age group. Kids Rule Play Cafe in Heath Hayes is also aimed at younger children, and Little Land of Play in Cannock is for under-4s.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "Kidz 2 Play runs parties at £15 per child for a traditional party and £19 per child for an exclusive party. Little Brown Mouse offers exclusive hire from £125. The Beach Hut runs parties too, but does not publish its party prices — ask the venue for a quote.",
+          "All three centres are small enough that parties are worth booking well ahead, especially at weekends. Kidz 2 Play is closed on Mondays, so weekend party slots go first.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly soft play',
+        paragraphs: [
+          "The Beach Hut runs regular SEND sessions — check its website for the current days and times. Kids Rule Play Cafe in Heath Hayes runs SEN sessions on Wednesdays, and Active Kids Zone at Burntwood Leisure Centre runs SEND sessions on Wednesday mornings from 9am to 10am.",
+          "Neither Kidz 2 Play nor Little Brown Mouse advertises a regular SEN session. The quietest time to visit is a weekday morning in term time, when the centres are at their least busy.",
+        ],
+      },
+      {
+        heading: 'Trampoline parks and older children',
+        paragraphs: [
+          "Cannock has no trampoline park — Boing Zone in Cannock has closed permanently. The nearest trampoline parks are Jump Xtreme in Tamworth and AirHop in Birmingham.",
+          "For older children, Kidz 2 Play has a large frame and The Beach Hut has a junior frame alongside its baby and toddler areas. The Play Shed in Stafford, which charges £9.40 online for ages 3 and over, is the nearest larger centre for older children.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Cannock?',
+        answer:
+          "[Little Brown Mouse Play Cafe](/soft-play/cannock/little-brown-mouse-play-cafe) is the cheapest of the three listed centres, at £4.50 for a 90-minute session, with under-6-month-olds free. [Kidz 2 Play](/soft-play/cannock/kidz-2-play) charges £6.90 for ages 1 and over, and [The Beach Hut](/soft-play/cannock/the-beach-hut) charges £6.75 off-peak. Active Kids Zone at Burntwood Leisure Centre, nearby, charges £3 per child for 60 minutes.",
+      },
+      {
+        question: 'Is there soft play for toddlers in Cannock?',
+        answer:
+          "Yes. [Little Brown Mouse Play Cafe](/soft-play/cannock/little-brown-mouse-play-cafe) is built for under-5s. [Kidz 2 Play](/soft-play/cannock/kidz-2-play) has a separate under-3s area, and [The Beach Hut](/soft-play/cannock/the-beach-hut) has a baby area and a toddler area.",
+      },
+      {
+        question: 'Where can I book a soft play birthday party in Cannock?',
+        answer:
+          "[Kidz 2 Play](/soft-play/cannock/kidz-2-play) runs parties at £15 per child for a traditional party and £19 per child for an exclusive party. [Little Brown Mouse Play Cafe](/soft-play/cannock/little-brown-mouse-play-cafe) offers exclusive hire from £125. [The Beach Hut](/soft-play/cannock/the-beach-hut) runs parties too, but does not publish its prices.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Cannock?',
+        answer:
+          "Yes — [The Beach Hut](/soft-play/cannock/the-beach-hut) runs regular SEND sessions, and Kids Rule Play Cafe in Heath Hayes runs SEN sessions on Wednesdays. Active Kids Zone at Burntwood Leisure Centre runs SEND sessions on Wednesday mornings from 9am to 10am.",
+      },
+      {
+        question: 'Is there a trampoline park in Cannock?',
+        answer:
+          "No — Boing Zone in Cannock has closed permanently. The nearest trampoline parks are Jump Xtreme in Tamworth and AirHop in Birmingham.",
+      },
+      {
+        question: 'Which soft play in Cannock is open latest?',
+        answer:
+          "[The Beach Hut](/soft-play/cannock/the-beach-hut) is open until 6pm, Monday to Friday, and until 5.30pm at weekends. [Kidz 2 Play](/soft-play/cannock/kidz-2-play) is open until 6pm on Saturdays and 5.30pm on weekdays, and is closed on Mondays.",
+      },
+      {
+        question: 'Is there soft play near Cannock town centre?',
+        answer:
+          "Yes — [Little Brown Mouse Play Cafe](/soft-play/cannock/little-brown-mouse-play-cafe) is in Bridgtown, just south of the town centre. [Kidz 2 Play](/soft-play/cannock/kidz-2-play) is on Lakeside Business Park off the A5, and [The Beach Hut](/soft-play/cannock/the-beach-hut) is in Norton Canes, on the A5 to the east of town.",
+      },
+    ],
+  },
+
+  swansea: {
+    verifiedOn: '2026-12-05',
+    contentUpdated: '2026-12-05',
+    keepGeneratedTitle: true,
+    nearbyHubs: [
+      { slug: 'llanelli', label: 'Llanelli' },
+      { slug: 'cardiff', label: 'Cardiff' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Swansea: where it is',
+        paragraphs: [
+          "Only four of the 14 soft play centres listed under Swansea are actually in Swansea itself. [Playzone](/soft-play/swansea/playzone) is in Llansamlet, [ZunoPlay](/soft-play/swansea/zunoplay) is in Fforestfach, [Brodie's Funhouse Indoor Play Centre](/soft-play/swansea/brodies-funhouse-indoor-play-centre) is in Cwmbwrla, and [Moss and Maple Play Cafe](/soft-play/swansea/moss-and-maple-play-cafe-swansea) is in Gorseinon. The rest are in Neath, Port Talbot, Llanelli, Bridgend, Maesteg, Aberdare, Merthyr Tydfil and Ammanford — this guide names each one in its real town.",
+          "In the city centre itself, the LC Swansea on Oystermouth Road has a four-storey soft play tower with a dedicated under-3s area, and Parc Tawe has Ninja Warrior and Tenpin for older children. Dobbies Garden Centre on Enterprise Park has a soft play area for ages 0 to 8 at £3.50, and BUZZ Trampoline Park in Llansamlet has a dedicated soft play area for ages 6 months to 6 years.",
+          "Around Swansea, the biggest centres are [Area 51 Play Centre](/soft-play/swansea/area-51-play-centre) in Neath, [Play-zone at Trago](/soft-play/swansea/play-zone-at-trago) in Merthyr Tydfil, [Dragons Den Soft Play](/soft-play/swansea/dragons-den-soft-play) in Aberdare and [Tiny Tots Town](/soft-play/swansea/tiny-tots-town) in Llanelli. [Soft Landings Play Zone](/soft-play/swansea/soft-landings-play-zone) is in Bridgend, [Dreamz Funhouse](/soft-play/swansea/dreamz-funhouse) is in Port Talbot, [Willows Playhouse Ltd](/soft-play/swansea/willows-playhouse-ltd) is in Maesteg and [Cwtsh Bach](/soft-play/swansea/cwtsh-bach) is in Ammanford.",
+        ],
+      },
+      {
+        heading: 'Prices: what soft play costs in Swansea',
+        paragraphs: [
+          "The cheapest entry we found is at [Dragons Den Soft Play](/soft-play/swansea/dragons-den-soft-play) in Aberdare: £2.50 for ages 1 to 11 in weekday term time, with under-1s free, and a £5 meal deal. [Play-zone at Trago](/soft-play/swansea/play-zone-at-trago) in Merthyr Tydfil charges £2.79 off-peak, £4.49 for ages 1 to 3 and £5.99 for ages 4 and over at peak times, with adults always free. Dobbies in Swansea charges £3.50 for ages 0 to 8.",
+          "In Swansea itself, [Playzone](/soft-play/swansea/playzone) charges £5.25 for ages 3 and under and £7.25 for ages 4 to 14 at peak times, or £4.95 and £6.75 off-peak, with under-1s at £1 and adults at £2. [ZunoPlay](/soft-play/swansea/zunoplay) charges between £5.95 and £9.95 by age, with different prices at peak times — check its booking page before you go, as its pricing page and booking page show different figures. [Moss and Maple Play Cafe](/soft-play/swansea/moss-and-maple-play-cafe-swansea) in Gorseinon charges £7.00 per child, including one free adult. [Brodie's Funhouse Indoor Play Centre](/soft-play/swansea/brodies-funhouse-indoor-play-centre) does not publish an entry price — prices vary by day and time, so check its booking page.",
+          "Elsewhere, [Area 51 Play Centre](/soft-play/swansea/area-51-play-centre) in Neath charges £5.99 for ages 1 to 2 and £6.99 for ages 3 to 10, or £7.99 and £8.99 at peak times, with under-1s at £3.00. [Tiny Tots Town](/soft-play/swansea/tiny-tots-town) in Llanelli charges £7.95 for over-6-month-olds and £3.95 for under-6-month-olds, with additional adults at £3.95. [Dreamz Funhouse](/soft-play/swansea/dreamz-funhouse) in Port Talbot charges £6.50 for ages 3 and over and £5.50 for ages 1 to 2 at weekends and in school holidays, with adults free. [Cwtsh Newydd](/soft-play/llanelli/cwtsh-newydd) in Ammanford has a Play and Eat deal at £10.95 per child. [Cwtsh Bach](/soft-play/swansea/cwtsh-bach) in Ammanford and [Willows Playhouse Ltd](/soft-play/swansea/willows-playhouse-ltd) in Maesteg do not publish their prices.",
+        ],
+      },
+      {
+        heading: 'Babies and toddlers',
+        paragraphs: [
+          "Moss and Maple Play Cafe in Gorseinon is for under-5s only, with an open-plan café so you can watch the children play. Tiny Tots Town in Llanelli is a role-play mini-town with a two-tier soft play and a sensory room, built for babies and toddlers. Playzone in Llansamlet has a dedicated toddler area for under-4s, and the LC Swansea has a designated under-3s area alongside its four-storey play tower.",
+          "BUZZ Trampoline Park in Llansamlet has a dedicated soft play area for ages 6 months to 6 years at £6 per child, with adults free, and runs Tots Takeover sessions on weekday mornings. ZunoPlay in Fforestfach has a junior zone for under-5s and a sensory room. Area 51 in Neath runs Toddler Tuesday, a reduced-capacity calmer session with a sensory room.",
+          "Under-1s go free at Dragons Den in Aberdare in weekday term time, at Play-zone at Trago off-peak, and at the LC Swansea. At Playzone, under-1s are £1. At ZunoPlay, babies under 12 months are free with an older sibling.",
+        ],
+      },
+      {
+        heading: 'Birthday parties',
+        paragraphs: [
+          "Playzone runs daytime parties at £11.50 per child, with two hours of play, a dedicated host and a private party room, and evening private parties at £13.50 per child. Area 51 in Neath runs parties at £10.99 per child, with 90 minutes of play and 30 minutes in the party room. Play-zone at Trago in Merthyr Tydfil charges £8.50 per child in weekday term time and £9.50 at weekends and in school holidays.",
+          "Tiny Tots Town in Llanelli runs exclusive-hire parties from £275 for up to 15 children, with its Ultimate Birthday Party at £425. Brodie's Funhouse runs midweek parties at £11 per child and weekend parties at £13 per child. Dobbies in Swansea runs children's parties at £12 per child, with 90 minutes of soft play and a hot meal or afternoon tea.",
+          "Dreamz Funhouse in Port Talbot, Soft Landings Play Zone in Bridgend, Willows Playhouse in Maesteg and Cwtsh Bach in Ammanford all run parties, but none publishes a party price — ask the venue for a quote. Dragons Den in Aberdare lists several different party prices on its website, so check the current figure with the venue before booking.",
+        ],
+      },
+      {
+        heading: 'SEN-friendly soft play',
+        paragraphs: [
+          "Soft Landings Play Zone in Bridgend runs a private ASD session on Sunday mornings from 9.30am to 11.30am, with strictly limited numbers for a low-sensory visit. The LC Swansea runs Quiet Time soft play on Sunday mornings at 9am, designed for children who prefer a quieter session.",
+          "Dragons Den in Aberdare runs a monthly session with Cynon Valley PALS on the first Wednesday of each month. Dreamz Funhouse in Port Talbot runs ALN sessions on Wednesdays from 4pm to 6pm. Tiny Tots Town in Llanelli has ALN sessions on its timetable, and Area 51 in Neath runs Toddler Tuesday, a reduced-capacity calmer session.",
+          "No SEN session was found for Playzone, ZunoPlay, Brodie's Funhouse, Moss and Maple, Cwtsh Bach or Willows Playhouse. The quietest time to visit is a weekday morning in term time.",
+        ],
+      },
+      {
+        heading: 'Trampoline parks and older children',
+        paragraphs: [
+          "BUZZ Trampoline Park in Llansamlet is the main trampoline option, with two hours of jumping for £15 and a dedicated soft play area for ages 6 months to 6 years at £6 per child. Ninja Warrior UK in Parc Tawe charges £9.95 for one hour, £12.95 for 90 minutes and £14.95 for two hours, with a minimum age of 4. Tenpin in Parc Tawe has bowling, karaoke, escape rooms and an arcade.",
+          "Playzone takes children up to age 14, with huge slides, rope walkways and fireman's poles, and runs adult-only nights on the first and third Friday of each month. Area 51 in Neath takes ages 0 to 11, with wave and spiral slides, tunnels and a splash pad area. Play-zone at Trago in Merthyr Tydfil claims to be the biggest soft play centre in South Wales, with 1,400 square metres of play.",
+          "Limitless Activity Centre in Swansea has trampolines and inflatables alongside a soft play area for smaller children. The LC Swansea has a waterpark, swimming pool and climbing wall alongside its soft play tower, so it works for a mixed-age family day out.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Swansea?',
+        answer:
+          "[Dragons Den Soft Play](/soft-play/swansea/dragons-den-soft-play) in Aberdare is the cheapest we found: £2.50 for ages 1 to 11 in weekday term time, with under-1s free. [Play-zone at Trago](/soft-play/swansea/play-zone-at-trago) in Merthyr Tydfil charges £2.79 off-peak. In Swansea itself, Dobbies charges £3.50 for ages 0 to 8, and [Playzone](/soft-play/swansea/playzone) charges £4.95 for ages 3 and under off-peak.",
+      },
+      {
+        question: 'Is there soft play for toddlers in Swansea?',
+        answer:
+          "Yes. [Moss and Maple Play Cafe](/soft-play/swansea/moss-and-maple-play-cafe-swansea) in Gorseinon is for under-5s only. [Playzone](/soft-play/swansea/playzone) has a dedicated toddler area for under-4s, [ZunoPlay](/soft-play/swansea/zunoplay) has a junior zone for under-5s and a sensory room, and the LC Swansea has a designated under-3s area. BUZZ Trampoline Park has a dedicated soft play area for ages 6 months to 6 years.",
+      },
+      {
+        question: 'Where can I book a soft play birthday party in Swansea?',
+        answer:
+          "[Playzone](/soft-play/swansea/playzone) runs daytime parties at £11.50 per child. [Area 51 Play Centre](/soft-play/swansea/area-51-play-centre) in Neath charges £10.99 per child, and [Play-zone at Trago](/soft-play/swansea/play-zone-at-trago) in Merthyr Tydfil charges £8.50 per child in weekday term time. [Tiny Tots Town](/soft-play/swansea/tiny-tots-town) in Llanelli runs exclusive-hire parties from £275.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Swansea?',
+        answer:
+          "Yes — [Soft Landings Play Zone](/soft-play/swansea/soft-landings-play-zone) in Bridgend runs a private ASD session on Sunday mornings, and the LC Swansea runs Quiet Time soft play on Sunday mornings at 9am. [Dragons Den Soft Play](/soft-play/swansea/dragons-den-soft-play) in Aberdare runs a monthly session with Cynon Valley PALS, and [Dreamz Funhouse](/soft-play/swansea/dreamz-funhouse) in Port Talbot runs ALN sessions on Wednesdays.",
+      },
+      {
+        question: 'Is there a trampoline park in Swansea?',
+        answer:
+          "Yes — BUZZ Trampoline Park in Llansamlet has two hours of jumping for £15, plus a dedicated soft play area for ages 6 months to 6 years. Ninja Warrior UK in Parc Tawe charges £9.95 for one hour. Limitless Activity Centre in Swansea has trampolines and inflatables alongside a soft play area.",
+      },
+      {
+        question: 'Which soft play in Swansea is open latest?',
+        answer:
+          "BUZZ Trampoline Park is open until 8pm, Monday to Sunday. [Playzone](/soft-play/swansea/playzone) is open until 6pm on weekdays and 5pm at weekends. [Area 51 Play Centre](/soft-play/swansea/area-51-play-centre) in Neath is open until 6pm on weekdays. Tenpin in Parc Tawe is open until midnight, but it is bowling, not soft play.",
+      },
+      {
+        question: 'Is there soft play near Swansea city centre?',
+        answer:
+          "Yes — the LC Swansea on Oystermouth Road has a four-storey soft play tower with an under-3s area, and Parc Tawe has Ninja Warrior and Tenpin for older children. [Brodie's Funhouse Indoor Play Centre](/soft-play/swansea/brodies-funhouse-indoor-play-centre) in Cwmbwrla and [ZunoPlay](/soft-play/swansea/zunoplay) in Fforestfach are both a short drive from the centre. [Playzone](/soft-play/swansea/playzone) is in Llansamlet, on the eastern edge of the city.",
+      },
+    ],
+  },
 }
 
 
