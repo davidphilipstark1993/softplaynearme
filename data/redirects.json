@@ -8365,6 +8365,11 @@
     "permanent": true
   },
   {
+    "source": "/blog/best-soft-play-in-swansea",
+    "destination": "/soft-play/swansea",
+    "permanent": true
+  },
+  {
     "source": "/soft-play/lincoln/whisby-garden-centre-lincoln",
     "destination": "/soft-play/lincoln/whisby-garden-centre-playbarn-lincoln",
     "permanent": true

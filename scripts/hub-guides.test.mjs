@@ -114,7 +114,7 @@ test('guide hubs: every guide FAQ renders — no custom question is cut off by t
   ]
   // Regression test for the Dec 2026 bug: kept generics came first and the cap cut off
   // the guide's last 1–2 questions ("open latest", "town centre") on 19 hubs.
-  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend', 'carlisle', 'beverley', 'bournemouth', 'plymouth']) {
+  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend', 'carlisle', 'beverley', 'bournemouth', 'plymouth', 'nuneaton', 'dumfries', 'cannock', 'swansea']) {
     const g = getHubGuide(city)
     const faqs = composeGuideFaqs(g, generic)
     assert.ok(faqs.length <= MAX_FAQS, `${city}: ${faqs.length}`)
@@ -131,6 +131,7 @@ test('guide hubs: no links to the merged Brighton blog post; Worthing guide no l
     assert.ok(!text.includes('best-soft-play-in-brighton'), city)
   }
   assert.ok(!fs.readFileSync(new URL('../lib/blogPostsSussex.ts', import.meta.url), 'utf8').includes('best-soft-play-in-brighton'))
+  assert.ok(!fs.readFileSync(new URL('../lib/blogPosts.ts', import.meta.url), 'utf8').includes('best-soft-play-in-swansea'), 'Swansea blog post removed (301s to the city page)')
   assert.ok(!JSON.stringify(getHubGuide('worthing')).includes('/soft-play/worthing/flying-fortress'))
   assert.ok(JSON.stringify(getHubGuide('brighton')).includes('Trampoline parks in Brighton'))
 })
@@ -156,7 +157,7 @@ test('guide hubs: every link in a guide goes to a live venue, hub or blog post (
   for (const a of LONDON_AREAS) if ((counts[a.slug] ?? 0) >= MIN_AREA_VENUES) hubs.add(londonAreaPath(a.slug))
   // Portsmouth is not listed: its guide links Cubano Beach Club Waterlooville, which is live on
   // the site (Neon) but missing from data/generated/venues.json until the next data:rebuild.
-  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend', 'carlisle', 'beverley', 'bournemouth', 'plymouth']) {
+  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend', 'carlisle', 'beverley', 'bournemouth', 'plymouth', 'nuneaton', 'dumfries', 'cannock', 'swansea']) {
     const g = getHubGuide(city)
     const text = [...g.sections.flatMap((s) => s.paragraphs), ...g.faqs.map((f) => f.answer)].join(' ')
     for (const [, href] of text.matchAll(/\]\((\/[^)]+)\)/g)) {
