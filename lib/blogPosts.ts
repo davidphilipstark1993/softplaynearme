@@ -13,6 +13,10 @@ import { ageLimitsPosts } from './blogPostsAgeLimits'
 import { socksPosts } from './blogPostsSocks'
 import { toddlerTrampolinePosts } from './blogPostsToddlerTrampoline'
 import { offPeakPosts } from './blogPostsOffPeak'
+import { toddlersPosts } from './blogPostsToddlers'
+import { partyPlanningPosts } from './blogPostsPartyPlanning'
+import { vsTrampolinePosts } from './blogPostsVsTrampoline'
+import { safetyPosts } from './blogPostsSafety'
 
 export interface BlogFaq {
   q: string
@@ -1807,7 +1811,7 @@ export const posts: BlogPost[] = [
   },
 ]
 
-posts.push(...sussexPosts, ...ukPosts, ...senPosts, ...cityGuidePosts, ...playCafePosts, ...hirePosts, ...northernIrelandPosts, ...santaPosts, ...partyCostPosts, ...closedPartyPosts, ...christmasHoursPosts, ...ageLimitsPosts, ...socksPosts, ...toddlerTrampolinePosts, ...offPeakPosts)
+posts.push(...sussexPosts, ...ukPosts, ...senPosts, ...cityGuidePosts, ...playCafePosts, ...hirePosts, ...northernIrelandPosts, ...santaPosts, ...partyCostPosts, ...closedPartyPosts, ...christmasHoursPosts, ...ageLimitsPosts, ...socksPosts, ...toddlerTrampolinePosts, ...offPeakPosts, ...toddlersPosts, ...partyPlanningPosts, ...vsTrampolinePosts, ...safetyPosts)
 
 export const blogPosts: BlogPost[] = posts
 
