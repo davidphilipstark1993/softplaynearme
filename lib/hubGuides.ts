@@ -3633,6 +3633,250 @@ const GUIDES: Record<string, HubGuide> = {
     ],
   },
 
+  // ── Batch 9 (6 Dec 2026): Yeovil, Derby, Southampton (the brief's reserve towns) ──────────
+  // Facts read from each venue's own website on 6 Dec 2026 unless the text says otherwise.
+  // Where a venue's own site could not be read (Cubs Soft Play: 404; Tubby Bear's Play Zone:
+  // domain now shows unrelated content; Infinity Parks Derby: prices not rendered; WonderWorld
+  // Southampton, Blossoms play cafe, Natural Explorers Play Garden: no own site found; Oxygen
+  // Derby: 403), the guide names it and its area only and says the details are not published.
+  // Oxygen's socks rule and Toddler Play ages are as already verified in lib/blogPostsSocks.ts.
+  // Distances are straight-line from the town centre (postcodes.io).
+
+  yeovil: {
+    verifiedOn: '2026-12-06',
+    contentUpdated: '2026-12-06',
+    keepGeneratedTitle: true,
+    nearbyHubs: [
+      { slug: 'bridport', label: 'Bridport' },
+      { slug: 'dorchester', label: 'Dorchester' },
+      { slug: 'taunton', label: 'Taunton' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Yeovil: one centre in town, two in nearby villages',
+        paragraphs: [
+          "Yeovil itself has one soft play centre: [Mini Kingdom Soft Play](/soft-play/yeovil/mini-kingdom-soft-play) on Sea King Road, on the western edge of town about a mile from the centre. The other two places on this page are outside Yeovil. [Play Haven Soft Play](/soft-play/yeovil/play-haven-soft-play) is on Tail Mill Lane in Merriott, about seven miles west, and [Cubs Soft Play](/soft-play/yeovil/cubs-soft-play-ltd) is at Broadoak Park in Ilminster, about 13 miles west.",
+          "Mini Kingdom and Play Haven both publish prices, hours and rules on their own websites. Cubs Soft Play's website was not working when we checked, so its prices and opening times are not published online; contact the centre before you go.",
+        ],
+      },
+      {
+        heading: 'Mini Kingdom, Yeovil: prices, ages and sessions',
+        paragraphs: [
+          "[Mini Kingdom Soft Play](/soft-play/yeovil/mini-kingdom-soft-play) prices tickets for under-2s and for children aged 2 to 10. On weekdays in term time it is £3.95 for under-2s, £7.95 for ages 2 to 10 and £2 per adult. At weekends, on bank holidays and in the school holidays it is £4.50, £9.50 and £2.50. Babies up to six months go free with an older sibling, and there is a sibling discount. Tickets are sold online.",
+          "In term time the doors open at 9:30am and close at 3pm on Mondays and Tuesdays, and at 6pm Wednesday to Friday. At weekends and in the holidays there are three sessions: 9:30am to 12pm, 12:30pm to 3pm and 3:30pm to 6pm. The opening times on its contact page do not always match the sessions page, so check before a late visit.",
+          "As well as the soft play frame, Mini Kingdom has a role-play area upstairs called Mini Play Town, laser tag for ages 5 and over, a café, and SEN sessions for ages 2 to 16. You can't bring your own food or drink. There is some parking at the front and side of the building, and street parking, which fills up quickly.",
+        ],
+      },
+      {
+        heading: 'Play Haven, Merriott: booked slots for ages 0 to 12',
+        paragraphs: [
+          "[Play Haven Soft Play](/soft-play/yeovil/play-haven-soft-play) is a dedicated play centre for children from birth to 12, with areas for toddlers and older children. Entry is £9.10 for ages 1 to 12, £4.60 for under-1s and £1.90 per adult, and babies up to six months are free. Two sibling tickets for ages 1 to 12 are £14.67, and term-time Tuesdays have a Bring a Buddy ticket for £12. A 6% booking fee is added to every price.",
+          "You book a time slot, and bookings are non-refundable. Every day has slots from 9:30am to 12pm and 12:30pm to 3pm, and on Tuesdays, Thursdays, Fridays and Saturdays there is also a 3:30pm to 6pm slot. Socks must be worn at all times. You can't bring your own food, but drinks and snacks are on sale, and there is plenty of parking. On the first Thursday of every month, the 3:30pm to 6pm session is an SEN session, with reduced capacity and no announcements.",
+        ],
+      },
+      {
+        heading: 'Birthday parties: who publishes prices',
+        paragraphs: [
+          "Play Haven publishes full party prices. A party is exclusive hire of the whole centre for 2 hours 15 minutes, for 15 to 35 children. The self-catered Classic Party is £270 at weekends, £200 on term-time weekdays and £225 on weekdays in the school holidays. The Fully Catered Party is £16.50 per child, with a minimum of 20 children. An £80 non-refundable deposit is needed, the balance is due seven days before the party, and you pay for the minimum number booked even if fewer children come.",
+          "Mini Kingdom offers a Royal Party, with a private party room, 2½ hours of soft play, food, a party host and a visit from Scorchy the Dragon, and a simpler Easy Peasy Party. It does not publish the prices on its website. Only one Royal Party is run per session. See [soft play parties](/soft-play-parties) for more ideas.",
+        ],
+      },
+      {
+        heading: 'Further afield',
+        paragraphs: [
+          "Bridport, about 15 miles south, has its own page: [soft play in Bridport](/soft-play/bridport). For toddler-friendly options across the country, see [toddler soft play](/toddler-soft-play).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is there soft play in Yeovil?',
+        answer:
+          "Yes. [Mini Kingdom Soft Play](/soft-play/yeovil/mini-kingdom-soft-play) on Sea King Road is the soft play centre in Yeovil itself. [Play Haven Soft Play](/soft-play/yeovil/play-haven-soft-play) in Merriott (about seven miles) and [Cubs Soft Play](/soft-play/yeovil/cubs-soft-play-ltd) in Ilminster (about 13 miles) are nearby.",
+      },
+      {
+        question: 'How much is soft play in Yeovil?',
+        answer:
+          "At Mini Kingdom, children aged 2 to 10 are £7.95 on term-time weekdays and £9.50 at weekends and in the holidays, under-2s are £3.95 or £4.50, and adults £2 or £2.50. At Play Haven in Merriott, ages 1 to 12 are £9.10, under-1s £4.60 and adults £1.90, plus a 6% booking fee.",
+      },
+      {
+        question: 'Do I need to book soft play near Yeovil?',
+        answer:
+          "At Play Haven, yes: you book a time slot online, and bookings are non-refundable. Mini Kingdom sells tickets online, and at weekends and in the holidays it runs three fixed sessions (9:30am, 12:30pm and 3:30pm).",
+      },
+      {
+        question: 'Where can I have a soft play party near Yeovil?',
+        answer:
+          "Play Haven in Merriott publishes its prices: exclusive hire for 15 to 35 children from £200 (term-time weekday, self-catered) to £270 (weekend), or £16.50 per child fully catered with a minimum of 20. Mini Kingdom in Yeovil runs Royal and Easy Peasy parties but does not publish prices.",
+      },
+      {
+        question: 'Is there an SEN soft play session near Yeovil?',
+        answer:
+          "Yes. Play Haven in Merriott runs an SEN session on the first Thursday of every month from 3:30pm to 6pm, with reduced capacity and no announcements. Mini Kingdom in Yeovil also runs SEN sessions, for ages 2 to 16.",
+      },
+    ],
+  },
+
+  derby: {
+    verifiedOn: '2026-12-06',
+    contentUpdated: '2026-12-06',
+    keepGeneratedTitle: true,
+    nearbyHubs: [
+      { slug: 'nottingham', label: 'Nottingham' },
+      { slug: 'leicester', label: 'Leicester' },
+      { slug: 'loughborough', label: 'Loughborough' },
+      { slug: 'matlock', label: 'Matlock' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Derby: what is in the city and what is further out',
+        paragraphs: [
+          "Derby's soft play is in three groups. In the city there are dedicated soft play centres: [Berzerk Active Play](/soft-play/derby/berzerk-active-play-derby) off Kingsway, [Fun Valley Derby](/soft-play/derby/fun-valley-derby) on Shaftesbury Street South, and Freddy's Play Kingdom, listed here as [Freddy & Friends](/soft-play/derby/freddy-friends), in Spondon. [Tubby Bear's Play Zone](/soft-play/derby/tubby-bear-s-play-zone) at Carrington Court and [Infinity Parks Derby](/soft-play/derby/infinity-parks-derby) at Riverlights are also in the city, but we could not read prices on either website, and Tubby Bear's web address no longer shows the venue. [Oxygen Derby](/soft-play/derby/oxygen-derby) at the Soccerdome is a trampoline park with a soft play area for under-5s.",
+          "The rest of the list is outside Derby. [JANGALA SoftPlay](/soft-play/derby/jangala-softplay) is at Hilton, about seven miles south-west, and [The Play Village](/soft-play/derby/the-play-village-ashbourne) is in Ashbourne, about 12 miles north-west. Burton upon Trent, eight to ten miles south-west, has [Mill House Wacky Warehouse](/soft-play/derby/mill-house-wacky-warehouse) in Stretton and Play World at [Meadowside Leisure Centre](/soft-play/derby/meadowside-leisure-centre). [Blossoms play cafe](/soft-play/derby/blossoms-play-cafe) is in Kilburn, near Belper, about seven miles north, and [Natural Explorers Play Garden](/soft-play/derby/natural-explorers-play-garden) is in Mickleover; neither publishes its details online.",
+        ],
+      },
+      {
+        heading: "Derby's own centres side by side",
+        paragraphs: [
+          "[Berzerk Active Play](/soft-play/derby/berzerk-active-play-derby) has large play frames, a separate area for under-5s, and go-karts at an extra charge. It is for children aged 1 to 10. Booked online, it is £6.99 per child on term-time weekdays and £8.50 at weekends and in the school holidays, adults are £1, and under-1s are £1.50 or free with an older sibling. Walk-ins are usually accepted, subject to capacity, with a £1.50 surcharge. It is open every day from 9:30am to 6pm, except Tuesdays, when it closes at 5pm and runs a SEND session from 5pm to 7pm. It is card-only, and you can't bring in outside food.",
+          "[Fun Valley Derby](/soft-play/derby/fun-valley-derby) has a junior play frame and a toddler frame. It is £6.25 for ages 0 to 3, £7.25 for ages 4 and over and £2 per adult, with under-1s free alongside a paying sibling and 20% off on term-time weekdays. It opens Tuesday to Sunday from 10am to 6pm, and on Mondays only in the holidays. Parking is free.",
+          "Freddy's Play Kingdom in Spondon ([Freddy & Friends](/soft-play/derby/freddy-friends)) needs no booking and has no time limit, so you can stay all day. In term time it is £5.50 for ages 1 to 3, £6.50 for ages 4 and over, £2 for babies of 6 to 12 months, and 50p per adult; at weekends and in the holidays the child prices are £6 and £7. Under-6-months are free. There is a toddler area for 0 to 3s and a three-storey frame for older children, a café and free parking. Its website gives two different sets of weekday closing times, so ring before an afternoon visit.",
+        ],
+      },
+      {
+        heading: 'Hilton, Ashbourne and Burton',
+        paragraphs: [
+          "[JANGALA SoftPlay](/soft-play/derby/jangala-softplay) at Hilton has a jungle play frame for toddlers to 10s and its own soft play space for babies. Everyone, including adults and babies, needs a ticket, booked online in advance. Tickets start from £1.95, and an adult goes free when booked online with a child, but adult tickets bought on the door are charged. Everyone on the frame must wear socks, adults included, and Jangala does not sell them. Food and drink from home is not allowed. It does not publish its opening hours on its website.",
+          "[The Play Village](/soft-play/derby/the-play-village-ashbourne) in Ashbourne is role play rather than soft play, best for toddlers to primary-school age, with a baby play area. Off-peak, a one-hour session is £6 per child and £1 per adult, and two hours £10; at weekends and in the holidays it is £9.95 per child and £1.95 per adult. Sessions are booked, and the doors close once a session starts. For more role play, see [role-play centres](/role-play-centres).",
+          "In Burton, [Mill House Wacky Warehouse](/soft-play/derby/mill-house-wacky-warehouse) is £5 per child with adults and under-1s free, and runs Tots Club on term-time weekdays from 9am to 3pm for £3.50. It is open 9am to 7pm Monday to Thursday and to 8pm on Fridays and Saturdays, with last entry an hour before closing. Walk-ins are accepted, but booking is advised. Play World at [Meadowside Leisure Centre](/soft-play/derby/meadowside-leisure-centre) is for babies up to age 12, with toddler areas, and is booked online through Everyone Active; its casual prices are not published on its pages.",
+        ],
+      },
+      {
+        heading: 'Birthday parties: who publishes prices',
+        paragraphs: [
+          "Most Derby centres publish party prices. [Berzerk](/soft-play/derby/berzerk-active-play-derby) parties are from £12.95 per child on term-time weekdays and from £15.95 at weekends, for 10 to 26 children, with food, a party room and a host; private hire on Saturday evenings is £395 for up to 50. [Fun Valley](/soft-play/derby/fun-valley-derby) parties last 105 minutes and are £13.20 per child off-peak and £16.50 at peak times, with a £50 deposit. Freddy's Play Kingdom prices parties per group: £80 for the Budget Saver and £115 for the Classic, each for up to 10 children, up to £312.50 for exclusive VIP use for 25, with a £50 non-refundable deposit.",
+          "Outside the city, [JANGALA](/soft-play/derby/jangala-softplay) parties are £14.95 per child for 10 to 25 children, with a weekday toddler birthday for 4s and under at £10 per child. [Mill House Wacky Warehouse](/soft-play/derby/mill-house-wacky-warehouse) parties are £12 per child for groups of eight or more. [The Play Village](/soft-play/derby/the-play-village-ashbourne) is £295 for up to 15 children, or £695 for the whole venue for up to 30. See [soft play parties](/soft-play-parties) for more.",
+        ],
+      },
+      {
+        heading: 'Trampoline park soft play',
+        paragraphs: [
+          "[Oxygen Derby](/soft-play/derby/oxygen-derby) is a trampoline park with a soft play area for under-5s and Toddler Play sessions for ages 0 to 5. Only Oxygen-branded grip socks may be worn on the equipment; they cost £3 at reception and can be reused. Oxygen's website could not be read when we checked, so confirm session times and prices when you book. For more, see [trampoline parks](/trampoline-parks).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Derby?',
+        answer:
+          "In the city, Freddy's Play Kingdom in Spondon ([Freddy & Friends](/soft-play/derby/freddy-friends)) is £5.50 for ages 1 to 3 and £6.50 for ages 4 and over in term time, with adults 50p and no time limit. [Fun Valley Derby](/soft-play/derby/fun-valley-derby) is £6.25 and £7.25, with 20% off on term-time weekdays. Mill House Wacky Warehouse in Burton is £5 per child with adults free.",
+      },
+      {
+        question: 'Do I need to book soft play in Derby?',
+        answer:
+          "Not at Freddy's Play Kingdom, which has no booking and no time limit. Berzerk recommends booking online, and walk-ins pay a £1.50 surcharge. JANGALA at Hilton asks everyone to book in advance online, and The Play Village in Ashbourne runs booked sessions.",
+      },
+      {
+        question: 'Which Derby soft play is best for toddlers?',
+        answer:
+          "Freddy's Play Kingdom has a separate 0 to 3 area, Fun Valley Derby has a toddler frame, and Berzerk has a separate area for under-5s. Oxygen Derby runs Toddler Play sessions for ages 0 to 5. Mill House Wacky Warehouse in Burton has Tots Club on term-time weekdays for £3.50.",
+      },
+      {
+        question: 'How much is a soft play party in Derby?',
+        answer:
+          "Berzerk is from £12.95 per child on term-time weekdays and from £15.95 at weekends (10 to 26 children). Fun Valley is £13.20 per child off-peak and £16.50 at peak times. Freddy's Play Kingdom has group prices from £80 for up to 10 children. JANGALA at Hilton is £14.95 per child.",
+      },
+      {
+        question: 'Is there an SEN soft play session in Derby?',
+        answer:
+          "Yes. [Berzerk Active Play](/soft-play/derby/berzerk-active-play-derby) runs a SEND session on Tuesdays from 5pm to 7pm, after it closes to the public at 5pm.",
+      },
+    ],
+  },
+
+  southampton: {
+    verifiedOn: '2026-12-06',
+    contentUpdated: '2026-12-06',
+    keepGeneratedTitle: true,
+    nearbyHubs: [
+      { slug: 'winchester', label: 'Winchester' },
+      { slug: 'portsmouth', label: 'Portsmouth' },
+      { slug: 'bournemouth', label: 'Bournemouth' },
+      { slug: 'salisbury', label: 'Salisbury' },
+    ],
+    sections: [
+      {
+        heading: 'Soft play in Southampton: walk-in centres and booked sessions',
+        paragraphs: [
+          "Southampton's main walk-in soft play is [Monkey Bizness](/soft-play/southampton/monkey-bizness-southampton) on Empress Road, about a mile north of the centre, where no booking is needed. East of the city, [Jumpin' Jax](/soft-play/southampton/jumpin-jax-soft-play-and-party) is in Sholing, and [WonderWorld Soft Play](/soft-play/southampton/wonderworld-soft-play-and-kids-group-party-venue-southampton) is at Antelope Park on Bursledon Road. Neither publishes its prices online. [Inflatazone](/soft-play/southampton/inflatazone-indoor-soft-play-centre-and-inflatable-zone) at Testlands Wellbeing Hub in Nursling only opens during half terms.",
+          "The other centres are outside the city, and we list them separately. [Play Shack](/soft-play/southampton/play-shack) is in Hedge End, about 4½ miles east, [Kids2Day](/soft-play/southampton/kids2day-ltd) is in Chandler's Ford, about five miles north, and [The Adventure Barn](/soft-play/southampton/the-adventure-barn) is at Marwell Resort, about eight miles north-east. Applemore PlayZone at [Applemore Health & Leisure](/soft-play/southampton/applemore-health-and-leisure) is across Southampton Water in Dibden, near Hythe.",
+        ],
+      },
+      {
+        heading: 'Monkey Bizness: prices and rules',
+        paragraphs: [
+          "[Monkey Bizness](/soft-play/southampton/monkey-bizness-southampton) is for children up to 12, with a height limit of 5ft 2in. Off-peak, it is £6.95 for ages 1 to 3, £7.95 for ages 4 and over, £3.95 for babies of 9 to 11 months and £2.50 per adult; under-9-months are free. At peak times (weekends, school and bank holidays, and teacher training days) children's prices rise to £9.95 and £10.95, and babies to £4.95. A visit is two hours of play, and last entry is an hour before closing.",
+          "Walk-ins are welcome. On term-time weekdays, toddler mornings are £5.95 per child if you arrive before 10am. Children and adults on the equipment must wear socks, which are sold at reception. You can't bring your own food or drink. It is card-only, and its car park is first come, first served.",
+        ],
+      },
+      {
+        heading: 'Hedge End, Chandler’s Ford and Marwell',
+        paragraphs: [
+          "[Play Shack](/soft-play/southampton/play-shack) in Hedge End needs no booking. Off-peak (term-time weekdays) it is £5.95 for ages 1 to 3, £7.95 for ages 4 to 12 and £2.75 for under-1s, who are free alongside a full-paying sibling; at weekends and in the holidays each is £1 more. Adults are £1.50. It is for children up to 12, has an area just for 3s and under, and has free parking. It is open 9:30am to 5:30pm Monday to Thursday and to 6pm Friday to Sunday, and play may be limited to 90 minutes when busy.",
+          "[Kids2Day](/soft-play/southampton/kids2day-ltd) in Chandler's Ford is open daily from 10am to 6pm. Off-peak, it is £7.50 for ages 1 to 3 and £9.50 for ages 4 to 12; at peak times it is £8.50 and £10.50. Babies of 9 to 11 months and adults are £2.50. Tickets are sold online, and visits are up to 90 minutes when busy.",
+          "[The Adventure Barn](/soft-play/southampton/the-adventure-barn) at Marwell Resort is a soft play centre for children up to 10, with an outdoor adventure zone. Children aged 4 and under are £6.95, ages 5 and over £7.95 and non-walkers £2.95 (free with a full-paying child), and adults go free. Play is limited to 90 minutes. It is open 9:30am to 6:30pm, with last entry at 5pm, except on term-time Tuesdays, when it closes at 3:30pm. On term-time weekday mornings until 1pm, a toddler session for 4s and under is £5.50 including a drink and a biscuit.",
+        ],
+      },
+      {
+        heading: 'Leisure centre and inflatable sessions',
+        paragraphs: [
+          "Applemore PlayZone at [Applemore Health & Leisure](/soft-play/southampton/applemore-health-and-leisure) in Dibden is for babies up to age 12, with areas for babies, toddlers and children 6 and over. At peak times, weekends and in the school holidays, it runs fixed 75-minute sessions, and pre-booking is strongly advised. On Tuesdays, 9am to 10:15am is an SEN-only session. Its prices are not published online, so ask reception.",
+          "[Inflatazone](/soft-play/southampton/inflatazone-indoor-soft-play-centre-and-inflatable-zone) at Testlands is an inflatable play centre with soft play for younger children. It only opens during half terms, so check its events page for dates. Sessions are 1 hour 45 minutes, children aged 0 to 4 must stay in the Early Years area, and socks must be worn on the inflatables.",
+        ],
+      },
+      {
+        heading: 'Birthday parties: who publishes prices',
+        paragraphs: [
+          "[Play Shack](/soft-play/southampton/play-shack) is £13.95 per child for its Classic Party, for at least 10 children, and £17.95 for a laser tag party, for 12 to 20 children on Fridays to Sundays. [Monkey Bizness](/soft-play/southampton/monkey-bizness-southampton) parties are for at least 12 children, from £12.95 per child off-peak and £14.95 at peak times, and exclusive evening hire is £325 off-peak or £395 at peak times. [The Adventure Barn](/soft-play/southampton/the-adventure-barn) runs weekend parties at £12.95 per child for 10 to 20 children. [Kids2Day](/soft-play/southampton/kids2day-ltd) is £16.50 per child, for at least 12 children. [Inflatazone](/soft-play/southampton/inflatazone-indoor-soft-play-centre-and-inflatable-zone) parties are £250, from 5pm to 7pm, during half terms only.",
+          "If you want the party to come to you, Hampshire's Funky Playbus is a mobile soft play bus for hire, for ages 2 to 8, at £180 for an hour for up to 16 children. See [soft play parties](/soft-play-parties) for more.",
+        ],
+      },
+      {
+        heading: 'For older children',
+        paragraphs: [
+          "[Ninja Warrior UK Adventure](/soft-play/southampton/ninja-warrior-uk-adventure-southampton) next to Antelope Park is not soft play. It is an obstacle and activity park for ages 4 and over, with an hour from £15, and children under 3 are not allowed in during Ninja sessions. For trampolining, see [trampoline parks](/trampoline-parks).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I need to book soft play in Southampton?',
+        answer:
+          "Not at [Monkey Bizness](/soft-play/southampton/monkey-bizness-southampton) on Empress Road or at [Play Shack](/soft-play/southampton/play-shack) in Hedge End, where you walk in and pay at the door. Kids2Day in Chandler's Ford sells tickets online, and Applemore PlayZone strongly advises pre-booking at weekends and in the holidays.",
+      },
+      {
+        question: 'What is the cheapest soft play near Southampton?',
+        answer:
+          "[Play Shack](/soft-play/southampton/play-shack) in Hedge End is £5.95 for ages 1 to 3 and £7.95 for ages 4 to 12 on term-time weekdays, with adults £1.50. At [The Adventure Barn](/soft-play/southampton/the-adventure-barn) at Marwell, adults go free, and children are £6.95 (4 and under) or £7.95.",
+      },
+      {
+        question: 'Is there a toddler session in Southampton?',
+        answer:
+          "Yes. Monkey Bizness runs term-time toddler mornings on weekdays at £5.95 per child if you arrive before 10am, and The Adventure Barn at Marwell has a term-time toddler session for 4s and under at £5.50 until 1pm, including a drink and a biscuit. Play Shack has a play area just for 3s and under.",
+      },
+      {
+        question: 'How much is a soft play party in Southampton?',
+        answer:
+          "Monkey Bizness is from £12.95 per child off-peak (minimum 12). Play Shack's Classic Party is £13.95 per child (minimum 10). The Adventure Barn is £12.95 per child for 10 to 20 at weekends, and Kids2Day £16.50 per child (minimum 12).",
+      },
+      {
+        question: 'Is there an SEN soft play session near Southampton?',
+        answer:
+          "Yes. Applemore PlayZone at [Applemore Health & Leisure](/soft-play/southampton/applemore-health-and-leisure) in Dibden runs an SEN-only session every Tuesday from 9am to 10:15am.",
+      },
+    ],
+  },
+
 }
 
 
