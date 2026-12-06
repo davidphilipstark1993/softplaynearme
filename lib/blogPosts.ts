@@ -17,6 +17,7 @@ import { toddlersPosts } from './blogPostsToddlers'
 import { partyPlanningPosts } from './blogPostsPartyPlanning'
 import { vsTrampolinePosts } from './blogPostsVsTrampoline'
 import { safetyPosts } from './blogPostsSafety'
+import { supervisionPosts } from './blogPostsSupervision'
 
 export interface BlogFaq {
   q: string
@@ -1811,7 +1812,7 @@ export const posts: BlogPost[] = [
   },
 ]
 
-posts.push(...sussexPosts, ...ukPosts, ...senPosts, ...cityGuidePosts, ...playCafePosts, ...hirePosts, ...northernIrelandPosts, ...santaPosts, ...partyCostPosts, ...closedPartyPosts, ...christmasHoursPosts, ...ageLimitsPosts, ...socksPosts, ...toddlerTrampolinePosts, ...offPeakPosts, ...toddlersPosts, ...partyPlanningPosts, ...vsTrampolinePosts, ...safetyPosts)
+posts.push(...sussexPosts, ...ukPosts, ...senPosts, ...cityGuidePosts, ...playCafePosts, ...hirePosts, ...northernIrelandPosts, ...santaPosts, ...partyCostPosts, ...closedPartyPosts, ...christmasHoursPosts, ...ageLimitsPosts, ...socksPosts, ...toddlerTrampolinePosts, ...offPeakPosts, ...toddlersPosts, ...partyPlanningPosts, ...vsTrampolinePosts, ...safetyPosts, ...supervisionPosts)
 
 export const blogPosts: BlogPost[] = posts
 
