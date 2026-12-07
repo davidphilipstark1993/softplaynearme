@@ -8375,6 +8375,16 @@
   "permanent": true
  },
  {
+  "source": "/blog/best-soft-play-in-hastings",
+  "destination": "/soft-play/hastings",
+  "permanent": true
+ },
+ {
+  "source": "/blog/best-soft-play-in-york",
+  "destination": "/soft-play/york",
+  "permanent": true
+ },
+ {
   "source": "/soft-play/lincoln/whisby-garden-centre-lincoln",
   "destination": "/soft-play/lincoln/whisby-garden-centre-playbarn-lincoln",
   "permanent": true
