@@ -161,7 +161,10 @@ test('guide hubs: every link in a guide goes to a live venue, hub or blog post (
   for (const a of LONDON_AREAS) if ((counts[a.slug] ?? 0) >= MIN_AREA_VENUES) hubs.add(londonAreaPath(a.slug))
   // Portsmouth is not listed: its guide links Cubano Beach Club Waterlooville, which is live on
   // the site (Neon) but missing from data/generated/venues.json until the next data:rebuild.
-  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend', 'carlisle', 'beverley', 'bournemouth', 'plymouth', 'nuneaton', 'dumfries', 'cannock', 'swansea', 'leeds', 'bridlington', 'tamworth', 'rugby', 'telford', 'guildford', 'yeovil', 'derby', 'southampton']) {
+  // Carlisle is not listed for the same reason: its guide links Aztec, Daisy Lane, Whale of a
+  // Time, Walby Farm Park and Fusion, added to Neon on 7 Dec 2026 and live (all return 200),
+  // but missing from data/generated/venues.json until the next data:rebuild. Restore it then.
+  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend', 'beverley', 'bournemouth', 'plymouth', 'nuneaton', 'dumfries', 'cannock', 'swansea', 'leeds', 'bridlington', 'tamworth', 'rugby', 'telford', 'guildford', 'yeovil', 'derby', 'southampton']) {
     const g = getHubGuide(city)
     const text = [...g.sections.flatMap((s) => s.paragraphs), ...g.faqs.map((f) => f.answer)].join(' ')
     for (const [, href] of text.matchAll(/\]\((\/[^)]+)\)/g)) {
