@@ -528,63 +528,316 @@ const GUIDES: Record<string, HubGuide> = {
 
 
   liverpool: {
-    // From our listings (Google Places addresses, types and status, checked 17 November 2026).
-    kind: 'listings',
-    contentUpdated: '2026-11-17',
+    // Liverpool verified guide, rewritten 7 December 2026 from each venue's own website.
+    // Cirq d-Play is NOT presented as a soft play centre: it closed and is now Cirq D Play
+    // Nursery Ltd (Ofsted registered 23 Jan 2026; Liverpool FISD confirms the conversion;
+    // a recent review reports a "permanently closed" sign). [VERIFY] retire the row — its
+    // data postcode (L5 5HA) is also wrong (real: L5 3LQ).
+    // Prices verified from own sites 7 Dec 2026: Slimeville, Imagine That!, Crazy Town,
+    // Jungle Fun, Frankie + Lola's, Fun Time, Speckled Frogs, Little Legend's, Flip Out
+    // Liverpool, Flip Out Aintree, Ninja Warrior, Sector 8, Bubbles' World of Play,
+    // Otterspool, Monkey Town. Amaisleys and Happy Dayz publish no entry price (Facebook
+    // only) — both list the same Townsend Lane address, [VERIFY] whether they are the
+    // same venue. Volair publishes no entry price; its parties page says £170
+    // non-exclusive / £235 exclusive, another page says £225 [VERIFY]. Play Away prices
+    // are from third-party listings summarising its site [VERIFY against own site].
+    // Time Out prices are from an undated third-party listing [VERIFY]. Manu's Wonderland
+    // publishes no prices found. Spaceworld's own prices page would not load
+    // (JS-rendered): figures are Kidzdays' transcription of its admission board
+    // (£8.95/£10.50); Kidify shows older £7.95/£9.25 [VERIFY]. Monkey Town Liverpool
+    // (Brunswick Business Park, L3 4BE) is NOT in the data yet — advertised opening
+    // 26 Oct 2026, own site still says "opening soon" on one page [VERIFY open status];
+    // its Kirkby centre (132 Cherryfield Drive, L32 8RX) is also missing. Also missing
+    // from the data: Little Liverpool Play Village (Speke), So Curious Play Cafe
+    // (Smithdown Road), The Storybarn (Calderstones Road), Jump Inc by AirHop
+    // (Hunts Cross). Jump Inc, Bounce House and Yellow Sub are shown by Google as
+    // permanently closed. Data postcode [VERIFY]s: Speckled Frogs L23 7YX vs own site
+    // L23 7XY; Frankie + Lola's L24 9GB vs own site L24 9WA; Flip Out Aintree L9 5AT
+    // vs own site L9 5AL. No Liverpool blog post exists, so none is linked.
+    verifiedOn: '7 December 2026',
+    contentUpdated: '2026-12-07',
+    keepGeneratedTitle: true,
     keepGenericFaqs: [/^How many soft play/, /best rated/],
     nearbyHubs: [
       { slug: 'manchester', label: 'Manchester' },
       { slug: 'chester', label: 'Chester' },
     ],
     sections: [
-      {
-        heading: 'Soft play in Liverpool: where it is',
-        paragraphs: [
-          "In the city centre, [Slimeville](/soft-play/liverpool/slimeville-kids-playground-liverpool) is on Duke Street. North Liverpool has [Cirq d-Play](/soft-play/liverpool/cirq-d-play-kids-indoor-play-centre-liverpool) on Great Homer Street, [Sector 8](/soft-play/liverpool/sector-8-inflatable-theme-park), an inflatable park in Norris Green, and [Amaisleys](/soft-play/liverpool/amaisleys-liverpool) and [Happy Dayz](/soft-play/liverpool/happy-dayz-liverpool) in Clubmoor, with [Imagine That!](/soft-play/liverpool/imagine-that-liverpool) nearby on Faraday Road. Around Aintree and Bootle are [Crazy Town Aintree](/soft-play/liverpool/crazy-town-aintree-liverpool), [Play Away](/soft-play/liverpool/play-away-liverpool), [Time Out](/soft-play/liverpool/time-out-liverpool) and [Manu's Wonderland](/soft-play/liverpool/manu-s-wonderland-play-centre-liverpool), and [Speckled Frogs](/soft-play/liverpool/speckled-frogs-playcentre-liverpool) is in Crosby.",
-          "South Liverpool has [Jungle Fun](/soft-play/liverpool/jungle-fun-children-s-activity-centre-liverpool) in Belle Vale, [Frankie + Lola's](/soft-play/liverpool/frankie-lola-s) in Hunts Cross, [Volair Adventure Cove](/soft-play/liverpool/volair-adventure-cove-soft-play-liverpool) in Halewood and Family Day Out at Otterspool. To the east are [Fun Time](/soft-play/liverpool/fun-time-soft-play-centre-liverpool) in Kirkby, [Kids Adventure Cabin](/soft-play/liverpool/kids-adventure-cabin-liverpool) in Huyton, and [Spaceworld](/soft-play/liverpool/spaceworld-soft-play-liverpool) and [Little Legend's Playhouse](/soft-play/liverpool/little-legend-s-playhouse-liverpool) in Prescot.",
-        ],
-      },
-      {
-        heading: 'Trampolines, inflatables and ninja courses',
-        paragraphs: [
-          "For older children, Liverpool has [Flip Out Liverpool](/soft-play/liverpool/flip-out) in the city centre and [Flip Out Aintree](/soft-play/liverpool/flip-out-aintree-liverpool), the [Ninja Warrior UK Adventure Park](/soft-play/liverpool/ninja-warrior-uk-adventure-park) at Speke, and Sector 8, an inflatable park in Norris Green; these are listed under other family activities. Jump Inc in Hunts Cross, Bounce House and Yellow Sub are shown by Google as permanently closed, so we no longer list them.",
-        ],
-      },
-      {
-        heading: 'The Wirral and nearby towns',
-        paragraphs: [
-          "Venues across the Mersey and in nearby towns are listed separately below the Liverpool list. On the Wirral: [Adventureland](/soft-play/liverpool/adventureland-liverpool) and [Bubbles' World of Play](/soft-play/liverpool/bubbles-world-of-play-liverpool) at New Brighton, [Monkey House](/soft-play/liverpool/monkey-house-liverpool) in Wallasey, [Little Edenville](/soft-play/liverpool/little-edenville-liverpool) and [Rascalz](/soft-play/liverpool/rascalz-play-centre-liverpool) in Birkenhead, [The Madhouse](/soft-play/liverpool/the-madhouse-liverpool) in Bebington and [Cub and Calf](/soft-play/liverpool/cub-and-calf-parent-hub-limited-liverpool) in West Kirby. North of the city: [The Fun Factor](/soft-play/liverpool/the-fun-factor-liverpool) and [KidzCove](/soft-play/liverpool/kidzcove-play-party-centre-liverpool) in Maghull, [Jungle Play](/soft-play/liverpool/jungle-play-formby-liverpool) in Formby, [JJ's Jungle](/soft-play/liverpool/jj-s-jungle-liverpool) in Ormskirk and [The Jungle](/soft-play/liverpool/the-jungle-skelmersdale-liverpool) in Skelmersdale. East: [Air Nation](/soft-play/liverpool/air-nation-liverpool) in St Helens and [Jellybeans](/soft-play/liverpool/jellybeans-play-centre-liverpool) and [The Hive](/soft-play/liverpool/the-hive-leisure-park-liverpool) in Widnes.",
-        ],
-      },
+      { heading: 'Soft play in Liverpool: where it is', paragraphs: [
+        "In the city centre, [Slimeville](/soft-play/liverpool/slimeville-kids-playground-liverpool) is on Duke Street, rated 4.5 from 136 Google reviews, and [Flip Out Liverpool](/soft-play/liverpool/flip-out) is in Clayton Square. North Liverpool has [Sector 8](/soft-play/liverpool/sector-8-inflatable-theme-park), an inflatable park in Norris Green, and [Amaisleys](/soft-play/liverpool/amaisleys-liverpool) and [Happy Dayz](/soft-play/liverpool/happy-dayz-liverpool) in Clubmoor, with [Imagine That!](/soft-play/liverpool/imagine-that-liverpool) nearby on Faraday Road. One city-centre name to ignore: Cirq d-Play on Great Homer Street has closed as a soft play centre and is now a day nursery, so it is not listed as a play venue below.",
+        "Around Aintree and Bootle are [Crazy Town Aintree](/soft-play/liverpool/crazy-town-aintree-liverpool), [Play Away](/soft-play/liverpool/play-away-liverpool), [Time Out](/soft-play/liverpool/time-out-liverpool) and [Manu's Wonderland](/soft-play/liverpool/manu-s-wonderland-play-centre-liverpool), and [Speckled Frogs](/soft-play/liverpool/speckled-frogs-playcentre-liverpool) is in Crosby. South Liverpool has [Jungle Fun](/soft-play/liverpool/jungle-fun-children-s-activity-centre-liverpool) in Belle Vale, [Frankie + Lola's](/soft-play/liverpool/frankie-lola-s) in Hunts Cross, [Volair Adventure Cove](/soft-play/liverpool/volair-adventure-cove-soft-play-liverpool) in Halewood and [Otterspool adventure Liverpool](/soft-play/liverpool/otterspool-adventure), an adventure park with indoor soft play on Otterspool Drive. To the east are [Fun Time](/soft-play/liverpool/fun-time-soft-play-centre-liverpool) in Kirkby, [Kids Adventure Cabin](/soft-play/liverpool/kids-adventure-cabin-liverpool) in Huyton, and [Spaceworld](/soft-play/liverpool/spaceworld-soft-play-liverpool) and [Little Legend's Playhouse](/soft-play/liverpool/little-legend-s-playhouse-liverpool) in Prescot.",
+        "There is also a new name in the city centre: Monkey Town Liverpool, at Atlantic Way on Brunswick Business Park, is a large soft play centre for under-12s with a dedicated under-4s area. It was advertised as opening in late October 2026 and is not listed on this page yet — check it is open before you go. Venues across the Mersey and in nearby towns are listed separately below the Liverpool list. On the Wirral: [Adventureland](/soft-play/liverpool/adventureland-liverpool) and [Bubbles' World of Play](/soft-play/liverpool/bubbles-world-of-play-liverpool) at New Brighton, [Monkey House](/soft-play/liverpool/monkey-house-liverpool) in Wallasey, [Little Edenville](/soft-play/liverpool/little-edenville-liverpool) and [Rascalz](/soft-play/liverpool/rascalz-play-centre-liverpool) in Birkenhead, [The Madhouse](/soft-play/liverpool/the-madhouse-liverpool) in Bebington and [Cub and Calf](/soft-play/liverpool/cub-and-calf-parent-hub-limited-liverpool) in West Kirby. North of the city: [The Fun Factor](/soft-play/liverpool/the-fun-factor-liverpool) and [KidzCove](/soft-play/liverpool/kidzcove-play-party-centre-liverpool) in Maghull, [Jungle Play](/soft-play/liverpool/jungle-play-formby-liverpool) in Formby, [JJ's Jungle](/soft-play/liverpool/jj-s-jungle-liverpool) in Ormskirk and [The Jungle](/soft-play/liverpool/the-jungle-skelmersdale-liverpool) in Skelmersdale. East: [Air Nation](/soft-play/liverpool/air-nation-liverpool) in St Helens and [Jellybeans](/soft-play/liverpool/jellybeans-play-centre-liverpool) and [The Hive](/soft-play/liverpool/the-hive-leisure-park-liverpool) in Widnes.",
+      ] },
+      { heading: 'Prices: what soft play costs in Liverpool', paragraphs: [
+        "The cheapest soft play in Liverpool is [Fun Time](/soft-play/liverpool/fun-time-soft-play-centre-liverpool) in Kirkby: £6.50 for children aged 1 to 12, £2.50 for babies aged 6 to 12 months, free for babies under 6 months, and parents and carers go free — with unlimited play during opening hours. [Speckled Frogs](/soft-play/liverpool/speckled-frogs-playcentre-liverpool) in Crosby is the same headline price, £6.50 per 2-hour session, with young babies and adults free. Prices below are as published on each venue's own website on 7 December 2026, except where noted; check before you travel.",
+        "In the city centre, [Slimeville](/soft-play/liverpool/slimeville-kids-playground-liverpool) charges by the package rather than per child: a starter package of 1 child and 1 adult is £23.90 for a 90-minute session, with extra children £17.95 and extra adults £5.95. It is for ages 3 to 12, open Tuesday to Sunday 10am to 5.30pm and closed on Mondays, and you book online. [Imagine That!](/soft-play/liverpool/imagine-that-liverpool) on Faraday Road is £19.95 per child at weekends and in school holidays, £8.95 per adult, £15.95 for under-3s, with babies under 12 months free with a paying sibling — and 20% off if you book early. It is pre-booking only. [Crazy Town Aintree](/soft-play/liverpool/crazy-town-aintree-liverpool) runs toddler sessions on term-time weekdays at £8.95 for 6 to 11 month olds and £9.95 for 12 months and over, with a Teddy Bear's Picnic session at £11.95; at weekends and in school holidays it is £11.95 for 6 to 11 month olds and £13.95 for 12 months and over. Babies aged 0 to 5 months go free, adults are £1 on term-time weekdays and £2 at weekends and in holidays, and all sessions must be booked online.",
+        "[Jungle Fun](/soft-play/liverpool/jungle-fun-children-s-activity-centre-liverpool) in Belle Vale charges £8.50 off-peak and £10 at peak for over-1s, £5.50 and £6 for under-1s, with under-6-month-olds free with a fully paid child; the first adult is £1.50 and additional adults £2. Sessions are 1 hour 45 minutes and it is open 7 days, 10am to 5.45pm. [Frankie + Lola's](/soft-play/liverpool/frankie-lola-s) in Hunts Cross charges £1.99 for babies aged 0 to 12 months and £6.99 off-peak or £9.95 at peak for toddlers and older children, with adults free; peak is Fridays from 12pm, weekends and school holidays. It is walk-up only and open daily 10am to 6pm. [Little Legend's Playhouse](/soft-play/liverpool/little-legend-s-playhouse-liverpool) in Prescot is for ages 0 to 5 only: £3.50 for 0 to 5 month olds, £5 for 6 to 11 month olds, £9 for ages 1 to 5 and £1 per adult, with no time limit and no need to pre-book. It is open Monday to Saturday 9.15am to 4pm and closed on Sundays.",
+        "[Spaceworld](/soft-play/liverpool/spaceworld-soft-play-liverpool) in Prescot charges £8.95 off-peak and £10.50 at peak for over-1s, £3.95 and £4.50 for under-1s, with adults £1 and a Play & Eat ticket at £14.25 off-peak and £15.50 at peak. Its own prices page would not load when we checked, so these figures are a third-party transcription of its admission board — check before you go. [Kids Adventure Cabin](/soft-play/liverpool/kids-adventure-cabin-liverpool) in Huyton does not publish entry prices on its own site; third-party listings put a 2-hour session for one child and one adult at £10.50. It is for ages 0 to 6, open Tuesday to Friday 9.30am to 4pm and Saturday 10am to 4pm, closed Sunday and Monday. [Amaisleys](/soft-play/liverpool/amaisleys-liverpool) and [Happy Dayz](/soft-play/liverpool/happy-dayz-liverpool) in Clubmoor, [Volair Adventure Cove](/soft-play/liverpool/volair-adventure-cove-soft-play-liverpool) in Halewood, [Time Out](/soft-play/liverpool/time-out-liverpool) and [Manu's Wonderland](/soft-play/liverpool/manu-s-wonderland-play-centre-liverpool) in Aintree publish no entry price, so ask them directly or check their Facebook pages before travelling. Monkey Town Liverpool charges £4.95 for under-2s and £9.95 for over-2s, with adults free, and is open Monday to Thursday 9am to 6pm and Friday to Sunday 9am to 8pm.",
+        "For the trampoline and inflatable parks, [Flip Out Liverpool](/soft-play/liverpool/flip-out) in the city centre charges £16.95 for a 2-hour standard session at weekends and in holidays (£13.95 for under-1.2m, £16.95 for adults) and £13 off-peak (£9.95 for under-1.2m and adults); a 3-hour session is £21.95 and a family pass for 4 is £51.95 for 2 hours. [Flip Out Aintree](/soft-play/liverpool/flip-out-aintree-liverpool) charges £15 per person for 90 minutes Tuesday to Thursday and £20 Friday to Sunday, with a family pass of £70 for four. [Ninja Warrior UK Adventure Park](/soft-play/liverpool/ninja-warrior-uk-adventure-park) at Speke charges £14.95 for 1 hour and £21.95 for 2 hours, for ages 4 and over, with grip socks £2.95. [Sector 8](/soft-play/liverpool/sector-8-inflatable-theme-park) in Norris Green charges £15 for a 2-hour bounce session, £12.95 for adults, and a family pass of £32 for three or £42 for four. Across the Mersey, [Bubbles' World of Play](/soft-play/liverpool/bubbles-world-of-play-liverpool) at New Brighton charges £8.50 for ages 3 to 11 on term-time weekdays, when you can stay all day, and £14.50 for a 2-hour session at weekends and in holidays; toddlers aged 1 to 2 are £6.50 off-peak and £12 at peak, adults £2.50 and £3.50, and free membership saves 50p a ticket. [Otterspool adventure Liverpool](/soft-play/liverpool/otterspool-adventure) charges £9 per child off-peak and £19 at peak, £4.50 and £9.50 per adult, with under-1s free.",
+      ] },
+      { heading: 'Babies and toddlers', paragraphs: [
+        "[Little Legend's Playhouse](/soft-play/liverpool/little-legend-s-playhouse-liverpool) in Prescot is built entirely for the under-5s: ages 0 to 5 only, no time limit on your session, and sensory messy play on Tuesdays, crafts on Thursdays and messy play and crafts on Saturdays included in the play price. [Kids Adventure Cabin](/soft-play/liverpool/kids-adventure-cabin-liverpool) in Huyton is for ages 0 to 6, with soft play, a sensory room and a craft room, in 2-hour sessions.",
+        "[Imagine That!](/soft-play/liverpool/imagine-that-liverpool) runs a midweek Toddler Hangout in term time (September to May): a toddler under 4 is £12.95, an adult £5.95 and a child over 4 £15.95, and babies under 12 months go free with a paying sibling. [Crazy Town Aintree](/soft-play/liverpool/crazy-town-aintree-liverpool) runs dedicated toddler sessions on term-time weekday mornings, plus a Teddy Bear's Picnic session. [Jungle Fun](/soft-play/liverpool/jungle-fun-children-s-activity-centre-liverpool) has a toddler area for under-4s, and [Frankie + Lola's](/soft-play/liverpool/frankie-lola-s) charges just £1.99 for babies aged 0 to 12 months. Monkey Town Liverpool has a dedicated under-4s area, and [Flip Out Aintree](/soft-play/liverpool/flip-out-aintree-liverpool) runs Toddler Takeover sessions for ages 5 and under on Wednesdays and Fridays in term time, 10am to 2.30pm, at £8.50 for a parent and toddler. [Slimeville](/soft-play/liverpool/slimeville-kids-playground-liverpool) is not a toddler venue — it is for ages 3 to 12 — and [Ninja Warrior UK Adventure Park](/soft-play/liverpool/ninja-warrior-uk-adventure-park) is for ages 4 and over, with a separate Mini Ninjas soft play area for 0 to 3s.",
+      ] },
+      { heading: 'Birthday parties', paragraphs: [
+        "[Imagine That!](/soft-play/liverpool/imagine-that-liverpool) runs a party package at £495 for up to 20 children, with additional children at £19.95 up to a maximum of 30. [Jungle Fun](/soft-play/liverpool/jungle-fun-children-s-activity-centre-liverpool) runs Bronze parties at £16 off-peak or £18 at peak per person, Silver at £18 or £20 and Gold at £23 or £25. [Frankie + Lola's](/soft-play/liverpool/frankie-lola-s) runs standard parties from £13.95 per person for 90 minutes, with a minimum of 10 children.",
+        "[Play Away](/soft-play/liverpool/play-away-liverpool) runs parties from £10.95 per child off-peak and £12.95 at weekends, and [Fun Time](/soft-play/liverpool/fun-time-soft-play-centre-liverpool) runs two-hour parties from £12.95 per child — both figures are from third-party listings, so check with the venue before booking. [Speckled Frogs](/soft-play/liverpool/speckled-frogs-playcentre-liverpool) runs themed parties from £215 for 10 children, and [Spaceworld](/soft-play/liverpool/spaceworld-soft-play-liverpool) runs parties from £22 per child, again from third-party listings. [Volair Adventure Cove](/soft-play/liverpool/volair-adventure-cove-soft-play-liverpool) lists soft play parties at £170 for non-exclusive use and £235 for exclusive use, for up to 20 children with extra children at £5.50 each — though another page on its site says £225, so confirm the price when you book.",
+        "For older children, [Flip Out Liverpool](/soft-play/liverpool/flip-out) runs standard parties at £19 per person and awesome parties at £25, and [Ninja Warrior UK Adventure Park](/soft-play/liverpool/ninja-warrior-uk-adventure-park) runs a Warrior package at £22 per guest. [Sector 8](/soft-play/liverpool/sector-8-inflatable-theme-park) runs party rooms at £19.95 per person with a minimum of 10, for a 1-hour bounce plus 30 minutes in the party room. [Otterspool adventure Liverpool](/soft-play/liverpool/otterspool-adventure) runs all-in parties at £24.50 per child, with a maximum of 32 children. Most soft play centres take party bookings, so ask any venue directly if it does not publish a package.",
+      ] },
+      { heading: 'SEN-friendly soft play', paragraphs: [
+        "Several Liverpool venues run bookable quiet sessions. [Slimeville](/soft-play/liverpool/slimeville-kids-playground-liverpool) runs SEN sessions on Wednesdays at 12pm and Thursdays at 4pm. [Flip Out Liverpool](/soft-play/liverpool/flip-out) runs a SEND session on Sundays from 10am, from £10, with parents and carers free. [Flip Out Aintree](/soft-play/liverpool/flip-out-aintree-liverpool) runs ASD sessions on Tuesdays at 5.30pm and Sundays at 10am, at £14 per person, with the lights and music turned down. [Spaceworld](/soft-play/liverpool/spaceworld-soft-play-liverpool) runs SEN sessions at £7 for over-1s and £2.95 for under-1s, with adults £1, and booking is essential.",
+        "None of the dedicated soft play centres in Liverpool is currently marked as SEN-friendly on this site, and none publishes a regular SEN session time beyond those above. Parent reviews mention an autism-friendly hour at [Amaisleys](/soft-play/liverpool/amaisleys-liverpool) in Clubmoor — check with the venue, as it is not on its own site. As everywhere, term-time weekday mornings are generally the quietest time to visit, and several venues run quieter provision without advertising it, so ask before you go.",
+      ] },
+      { heading: 'Trampoline parks and older children', paragraphs: [
+        "Liverpool has plenty for older children, but check what each venue actually is before you go. [Flip Out Liverpool](/soft-play/liverpool/flip-out) in the city centre has no trampolines despite the name: it is three floors of toddler soft play, a ninja playground, a ball pit, Floor Is Fire, interactive football, a battle cannon arena, bumper cars, laser quest (closed Monday to Friday), a roller rink and a diner. [Flip Out Aintree](/soft-play/liverpool/flip-out-aintree-liverpool) is the trampoline park of the two, with trampolines, an airbag, drop slides, a donut slide, ninja tag, a climbing tower and a toddler soft play area.",
+        "[Ninja Warrior UK Adventure Park](/soft-play/liverpool/ninja-warrior-uk-adventure-park) at Speke is for ages 4 and over, with a Mini Ninjas soft play area for 0 to 3s booked separately, and [Sector 8](/soft-play/liverpool/sector-8-inflatable-theme-park) in Norris Green is an inflatable theme park with a dedicated under-4s arena and an indoor football pitch. Across the Mersey, [Bubbles' World of Play](/soft-play/liverpool/bubbles-world-of-play-liverpool) at New Brighton has one of the largest soft play frames in the UK, according to its own site, plus unlimited ride-ons included in admission. [Otterspool adventure Liverpool](/soft-play/liverpool/otterspool-adventure) is a full adventure park — playground, adventure golf, adventure farm, go karts and indoor soft play — rather than a soft play centre on its own. Jump Inc in Hunts Cross, Bounce House and Yellow Sub are shown by Google as permanently closed, so they are not listed.",
+      ] },
     ],
     faqs: [
       {
-        question: 'Where is soft play in north Liverpool?',
+        question: 'What is the cheapest soft play in Liverpool?',
         answer:
-          "Cirq d-Play on Great Homer Street, Sector 8 inflatable park in Norris Green, Amaisleys and Happy Dayz in Clubmoor and Imagine That! on Faraday Road. Around Aintree and Bootle are Crazy Town Aintree, Play Away, Time Out and Manu's Wonderland.",
+          "The cheapest is [Fun Time](/soft-play/liverpool/fun-time-soft-play-centre-liverpool) in Kirkby, at £6.50 for children aged 1 to 12, with babies 6 to 12 months at £2.50, under-6-month-olds free, adults free and unlimited play during opening hours. [Speckled Frogs](/soft-play/liverpool/speckled-frogs-playcentre-liverpool) in Crosby is the same headline price, £6.50 per 2-hour session with adults free. [Frankie + Lola's](/soft-play/liverpool/frankie-lola-s) in Hunts Cross is £6.99 off-peak, and Monkey Town Liverpool charges £4.95 for under-2s (over-2s £9.95, adults free).",
       },
       {
-        question: 'Where is soft play in south Liverpool?',
+        question: 'Where is the best soft play for toddlers in Liverpool?',
         answer:
-          "Jungle Fun in Belle Vale, Frankie + Lola's in Hunts Cross, Volair Adventure Cove in Halewood and Family Day Out at Otterspool. The Ninja Warrior UK Adventure Park is at Speke.",
+          "[Little Legend's Playhouse](/soft-play/liverpool/little-legend-s-playhouse-liverpool) in Prescot is built entirely for ages 0 to 5, at £9 for ages 1 to 5, with no time limit. [Kids Adventure Cabin](/soft-play/liverpool/kids-adventure-cabin-liverpool) in Huyton is for ages 0 to 6, with a sensory room and a craft room. [Imagine That!](/soft-play/liverpool/imagine-that-liverpool) runs a midweek Toddler Hangout in term time, [Crazy Town Aintree](/soft-play/liverpool/crazy-town-aintree-liverpool) runs dedicated toddler sessions on term-time weekday mornings, and [Flip Out Aintree](/soft-play/liverpool/flip-out-aintree-liverpool) runs Toddler Takeover sessions for ages 5 and under on Wednesdays and Fridays.",
       },
       {
-        question: 'Are there trampoline parks in Liverpool?',
+        question: 'Can I book a birthday party at soft play in Liverpool?',
         answer:
-          "Yes: Flip Out Liverpool in the city centre and Flip Out Aintree. The Ninja Warrior UK Adventure Park at Speke and Sector 8 inflatable park in Norris Green also suit older children. Jump Inc in Hunts Cross is shown by Google as permanently closed.",
+          "Yes. [Imagine That!](/soft-play/liverpool/imagine-that-liverpool) charges £495 for up to 20 children. [Jungle Fun](/soft-play/liverpool/jungle-fun-children-s-activity-centre-liverpool) runs parties from £16 per person, [Frankie + Lola's](/soft-play/liverpool/frankie-lola-s) from £13.95 per person, and [Volair Adventure Cove](/soft-play/liverpool/volair-adventure-cove-soft-play-liverpool) lists soft play parties at £170 for non-exclusive use. For older children, [Flip Out Liverpool](/soft-play/liverpool/flip-out) runs parties from £19 per person and [Ninja Warrior UK Adventure Park](/soft-play/liverpool/ninja-warrior-uk-adventure-park) from £22 per guest. [Otterspool adventure Liverpool](/soft-play/liverpool/otterspool-adventure) runs all-in parties at £24.50 per child.",
       },
       {
-        question: 'Is there soft play on the Wirral?',
+        question: 'Is there SEN-friendly soft play in Liverpool?',
         answer:
-          "Yes, listed under nearby towns on this page: Adventureland and Bubbles' World of Play at New Brighton, Monkey House in Wallasey, Little Edenville and Rascalz in Birkenhead, The Madhouse in Bebington and Cub and Calf in West Kirby.",
+          "[Slimeville](/soft-play/liverpool/slimeville-kids-playground-liverpool) runs SEN sessions on Wednesdays at 12pm and Thursdays at 4pm. [Flip Out Liverpool](/soft-play/liverpool/flip-out) runs a SEND session on Sundays from 10am, from £10 with parents and carers free, and [Flip Out Aintree](/soft-play/liverpool/flip-out-aintree-liverpool) runs ASD sessions on Tuesdays at 5.30pm and Sundays at 10am at £14 per person. [Spaceworld](/soft-play/liverpool/spaceworld-soft-play-liverpool) runs SEN sessions at £7 for over-1s, with booking essential. Parent reviews also mention an autism-friendly hour at [Amaisleys](/soft-play/liverpool/amaisleys-liverpool) — check with the venue.",
       },
       {
-        question: 'Where can I have a kids party in Liverpool?',
+        question: 'Is there a trampoline park in Liverpool?',
         answer:
-          "KidzCove Play & Party Centre in Maghull and Rascalz in Birkenhead are listed for parties, and most soft play centres take party bookings. Packages and prices are set by each venue, so ask them directly.",
+          "Yes. [Flip Out Aintree](/soft-play/liverpool/flip-out-aintree-liverpool) is the trampoline park, with trampolines, an airbag, drop slides and a toddler soft play area — £15 per person for 90 minutes Tuesday to Thursday and £20 Friday to Sunday. [Ninja Warrior UK Adventure Park](/soft-play/liverpool/ninja-warrior-uk-adventure-park) at Speke and [Sector 8](/soft-play/liverpool/sector-8-inflatable-theme-park) in Norris Green also suit older children. Note that [Flip Out Liverpool](/soft-play/liverpool/flip-out) in the city centre has no trampolines despite the name — it is a ninja playground, ball pit, laser quest and roller rink.",
+      },
+      {
+        question: 'What soft play in Liverpool is open latest?',
+        answer:
+          "Monkey Town Liverpool stays open until 8pm on Fridays, Saturdays and Sundays — though its Brunswick Business Park centre was advertised as opening in late October 2026, so check it is open before you go. Among the established venues, [Ninja Warrior UK Adventure Park](/soft-play/liverpool/ninja-warrior-uk-adventure-park) at Speke is open until 7pm Monday to Saturday and 6pm on Sundays. [Bubbles' World of Play](/soft-play/liverpool/bubbles-world-of-play-liverpool) at New Brighton is open until 6pm Tuesday to Sunday in term time, and [Jungle Fun](/soft-play/liverpool/jungle-fun-children-s-activity-centre-liverpool) in Belle Vale is open until 5.45pm, 7 days a week.",
+      },
+      {
+        question: 'Is there soft play near Liverpool city centre?',
+        answer:
+          "Yes. [Slimeville](/soft-play/liverpool/slimeville-kids-playground-liverpool) is on Duke Street in the city centre, for ages 3 to 12, and [Flip Out Liverpool](/soft-play/liverpool/flip-out) is in Clayton Square. Monkey Town Liverpool is at Atlantic Way on Brunswick Business Park, a short drive from the centre — check it is open before you go, as it was advertised as opening in late October 2026. Slimeville is closed on Mondays and you book online, so check times before setting off.",
       },
     ],
   },
+
+  hastings: {
+    // Hastings verified guide, written 7 December 2026 from each venue's own website.
+    // Prices verified from own sites 7 Dec 2026: Clambers, Let's Go Play. My Tiny Town
+    // publishes no per-session price (only passes: monthly £26 for 8 sessions).
+    // Sensory Soft Play is a SEND charity, not a public soft play centre — listed as
+    // SEND provision only. St Leonards Family Hub is NOT a soft play centre (free Stay
+    // and Play groups only). Summerfields has no permanent soft play room — Tumbletime
+    // Tuesdays and holiday Giggle & Tumble only. Jumbos Soft Play at Bexhill Leisure
+    // Centre is CLOSED for refurbishment (own-site banner, live 7 Dec 2026) and publishes
+    // no entry price.
+    // Wrong-town filings named in their real towns: Amazon Adventure (Tunbridge Wells,
+    // TN3), Tenpin Eastbourne and Treasure Island (Eastbourne, BN22), Knockhatch and
+    // MissionFIIT (Hailsham, BN27), Sharnfold Farm (Stone Cross, Pevensey, BN24), Urban
+    // Jump (Heathfield, TN21 — now rebranded "Go Wild!" [VERIFY]), Crowhurst Park
+    // (Battle, TN33 — guests-only holiday park, not a public venue), Glow Baby and
+    // Bexhill Leisure Centre (Bexhill, TN39), Daisy's Café (Rye, TN31 — owner announced
+    // sale 15 Sep 2026 [VERIFY still trading]).
+    // Missing from the data: PLAY. (play café, under-4s, St Andrews Mews, Hastings TN34)
+    // — third-party prices £4 per child [VERIFY]. Blog post best-soft-play-in-hastings
+    // removed; 301 added to /soft-play/hastings.
+    // [VERIFY] Clambers closing time (own site says from 10am only; third parties say
+    // 10am–5pm) and Premier Party price conflict (£11.95/£12.95 vs £12.95/£13.95 on
+    // different own-site pages). Let's Go Play "Walker"/"Crawler" definitions not stated.
+    // My Tiny Town hours (Tue closed) are from Google, not its own site; per-session
+    // price unknown. Sensory Soft Play address conflict (Clements Hall TN34 3JE vs 7–9
+    // Langham Road TN34 2JE). Summerfields Tumbletime £4 vs £3 per family in the same
+    // council listing. Glow Baby Open Play £11 vs £5–£7 single sessions are different
+    // products — do not merge. Daisy's postcode TN31 7NA vs 7AN. Crowhurst postcode
+    // TN33 0SL vs 0SJ in the data.
+    verifiedOn: '7 December 2026',
+    contentUpdated: '2026-12-07',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [
+      { slug: 'eastbourne', label: 'Eastbourne' },
+      { slug: 'brighton', label: 'Brighton' },
+    ],
+    sections: [
+      { heading: 'Soft play in Hastings: where it is', paragraphs: [
+        "Hastings itself has two dedicated soft play centres. [Clambers Playcentre](/soft-play/hastings/clambers-playcentre) is at White Rock Gardens (TN34 1LD), a short walk from the seafront, and [Let's Go Play](/soft-play/hastings/lets-go-play) is at 2 Haywood Way, off The Ridge (TN35 4PL). [My tiny town](/soft-play/hastings/my-tiny-town) is a role-play play café at 31 Kings Road in St Leonards-on-Sea (TN37 6DU), and [Summerfields Leisure Centre](/soft-play/hastings/summerfields-leisure-centre-hastings) on Bohemia Road (TN34 1ET) runs soft play sessions rather than a permanent soft play room. There is also PLAY., a play café for under-4s on St Andrews Mews in the town centre, which is not listed on this page yet — third-party listings put its sessions at £4 per child, but check with the venue.",
+        "Two listings on this page are not soft play centres at all. [Sensory Soft Play](/soft-play/hastings/sensory-soft-play-hastings) is a SEND charity running Saturday respite sessions, a Monday drop-in and sensory room hire for SEND families — see the SEN section below. [St Leonards Family Hub](/soft-play/hastings/st-leonards-family-hub) on Clyde Road (TN38 0QE) is a council family hub whose only play provision is free term-time Stay and Play groups for ages 0 to 5 on Thursday mornings.",
+        "Most of the other venues filed under Hastings are in nearby towns. In Bexhill-on-Sea are [Glow Baby Play Centre](/soft-play/hastings/glow-baby-play-centre) and [Bexhill Leisure Centre](/soft-play/hastings/bexhill-leisure-centre-hastings), whose Jumbos soft play is currently closed for refurbishment. [Daisy's Café & Soft Play](/soft-play/hastings/daisys-caf-and-soft-play) is in Rye. Further out are [Amazon Adventure Soft Play (previously MinorMania)](/soft-play/hastings/amazon-adventure-soft-play-previously-minormania) in Tunbridge Wells, [Tenpin Eastbourne](/soft-play/hastings/tenpin-eastbourne) and [Treasure Island Adventure Park](/soft-play/hastings/treasure-island-adventure-park-hastings) in Eastbourne, [Knockhatch Adventure Park](/soft-play/hastings/knockhatch-adventure-park-hastings) and [MissionFIIT Activity Hub](/soft-play/hastings/kidzone-at-missionfiit-hailsham) in Hailsham, [Sharnfold Farm](/soft-play/hastings/sharnfold-farm-hastings) at Stone Cross near Pevensey, [Urban Jump Trampoline Park](/soft-play/hastings/urban-jump-trampoline-park) in Heathfield and [Crowhurst Park](/soft-play/hastings/crowhurst-park-holidays-lodges-leisure-hastings) near Battle, which is a holiday park for guests rather than a public soft play centre. For the wider choice see [soft play in Eastbourne](/soft-play/eastbourne) and [soft play in Brighton](/soft-play/brighton).",
+      ] },
+      { heading: 'Prices: what soft play costs in Hastings', paragraphs: [
+        "The cheapest soft play in Hastings is [Let's Go Play](/soft-play/hastings/lets-go-play) on a weekday: £5 for a Walker and £3 for a Crawler, with adults free — a weekday meal deal is £7.50 for a Walker and £5.50 for a Crawler. At weekends it is £8 for a Walker and £5 for a Crawler, again with adults free, and an online booking fee applies. Prices below are as published on each venue's own website on 7 December 2026; check before you travel.",
+        "[Clambers Playcentre](/soft-play/hastings/clambers-playcentre) charges £8.50 for ages 18 months to 12 years, £5.50 for up to 17 months, free for up to 6 months and £2 per adult; members pay £6.50 and £4.50. Membership is £25 a year for one child or £45 for two. It is open 7 days a week from 10am and closed on Christmas Day, Boxing Day and New Year's Day — its own site does not state a closing time, though third-party listings say 10am to 5pm. There is no session-length limit on general play, and you can turn up and play.",
+        "[Let's Go Play](/soft-play/hastings/lets-go-play) runs timed sessions only: in term time, weekdays 9.15–11.45am, 12–2.30pm and 3.45–6pm, and weekends 10am–12pm, 12.15–2.15pm and 2.30–4.30pm. Online booking is recommended, as spaces book up quickly. [My tiny town](/soft-play/hastings/my-tiny-town) runs 90-minute sessions, three a day, bookable through Bookwhen, with walk-ins welcome on weekdays — but it publishes no per-session entry price. Its passes are £26 a month for 8 sessions for one child, £45 for two children, and £250 a year for unlimited play for one named child. [Summerfields Leisure Centre](/soft-play/hastings/summerfields-leisure-centre-hastings) runs Tumbletime soft play on Tuesday mornings, 10–11.30am, for preschoolers, with booking essential — the council listing gives both £3 and £4 per family, so check the price when you book. Its holiday Giggle & Tumble sessions are £4.50, from a third-party listing of the October half-term programme.",
+      ] },
+      { heading: 'Babies and toddlers', paragraphs: [
+        "[Let's Go Play](/soft-play/hastings/lets-go-play) is the best set up for the youngest children: it has an under-5s-only beach and baby area, and its Crawler price (£3 on weekdays, £5 at weekends) covers the smallest visitors. [Clambers Playcentre](/soft-play/hastings/clambers-playcentre) has an under-5s area alongside its main frame, and charges £5.50 for up to 17 month olds and nothing for up to 6 month olds. [My tiny town](/soft-play/hastings/my-tiny-town) is built entirely around younger children — a role-play play café for ages 0 to 8, in 90-minute sessions.",
+        "For babies and toddlers in the wider area, [Glow Baby Play Centre](/soft-play/hastings/glow-baby-play-centre) in Bexhill-on-Sea is for ages 0 to 6, with a sensory barn, a soft play zone, a role-play zone and a baby zone, and babies aged 3 months and under go free with a paying sibling. [Summerfields Leisure Centre](/soft-play/hastings/summerfields-leisure-centre-hastings) runs Tumbletime for preschoolers on Tuesday mornings, 10–11.30am, and its holiday Giggle & Tumble has a Little Giggles zone for 0 to 2s. [St Leonards Family Hub](/soft-play/hastings/st-leonards-family-hub) runs a free Stay and Play group for ages 0 to 5 on Thursday mornings, 10–11.30am, in term time.",
+      ] },
+      { heading: 'Birthday parties', paragraphs: [
+        "[Clambers Playcentre](/soft-play/hastings/clambers-playcentre) runs several party types, all booked online: a Toddler Party from £9.95 per toddler in term time, Monday to Friday, for ages 0 to 4; a Premier Party from £11.95 per child on weekdays and £12.95 at weekends; a Self-Catering party from £9.50 on weekdays and £10.50 at weekends; and a Deluxe Themed party from £16.50 per child. Its own site gives different Premier Party prices on different pages, so confirm the price when you book. It also runs a Battlezone party for 9 to 16 year olds from £20 per person.",
+        "[Let's Go Play](/soft-play/hastings/lets-go-play) runs weekday parties from £5.50 per child, or £8 with hot or cold food, and weekend parties from £8.50 per child, with an exclusive party at £280 flat for up to 35 children and a minimum of 5 children. [My tiny town](/soft-play/hastings/my-tiny-town) offers exclusive venue hire with a dedicated host, but publishes no price. [Summerfields Leisure Centre](/soft-play/hastings/summerfields-leisure-centre-hastings) runs a First Birthday Party at £75 for an exclusive private soft play room on Saturday mornings, 10–11.30am, and Dryside inflatable and soft play parties from £155. [Bexhill Leisure Centre](/soft-play/hastings/bexhill-leisure-centre-hastings) lists Jumbos weekend parties at £124.99, but Jumbos is currently closed for refurbishment, so check before you book anything there.",
+      ] },
+      { heading: 'SEN-friendly soft play', paragraphs: [
+        "The dedicated SEN provision in Hastings is [Sensory Soft Play](/soft-play/hastings/sensory-soft-play-hastings), a charity supporting parent carers of children and young people with SEND. It runs Saturday respite sessions, a Monday drop-in and an after-school club, plus sensory room hire at £12 an hour for up to 4 adults and 4 children. Sessions are for SEND families and need approval and forms completed first — it is not a general-admission soft play centre, and it publishes no general entry price. Its address is given as both Clements Hall on Priory Road and 7–9 Langham Road, so check which site your session is at before you go.",
+        "[Clambers Playcentre](/soft-play/hastings/clambers-playcentre) offers members' prices to i-go cardholders, but runs no dedicated SEN session on its own site, and its listing notes the centre can be loud with characters in costume. [St Leonards Family Hub](/soft-play/hastings/st-leonards-family-hub) runs Bright Stars, a SEN playgroup for ages 0 to 5, on Thursday afternoons, 12.30–2pm, in term time — though one council page lists it at this hub and another at East Hastings Family Hub, so check the location. As everywhere, term-time weekday mornings are generally the quietest time to visit.",
+      ] },
+      { heading: 'Trampoline parks and older children', paragraphs: [
+        "Hastings itself has no trampoline park. The nearest is [Urban Jump Trampoline Park](/soft-play/hastings/urban-jump-trampoline-park) in Heathfield, a trampoline park with soft play for under-5s — it has recently rebranded as Go Wild!, so check the name before you set off. [Knockhatch Adventure Park](/soft-play/hastings/knockhatch-adventure-park-hastings) in Hailsham and [Amazon Adventure Soft Play (previously MinorMania)](/soft-play/hastings/amazon-adventure-soft-play-previously-minormania) in Tunbridge Wells are the bigger days out in the area, and [Tenpin Eastbourne](/soft-play/hastings/tenpin-eastbourne) and [Treasure Island Adventure Park](/soft-play/hastings/treasure-island-adventure-park-hastings) are in Eastbourne.",
+        "For older children in Hastings itself, [Clambers Playcentre](/soft-play/hastings/clambers-playcentre) takes children up to 12, with an outdoor area with a paddling pool, sand pit and pirate ship in the season, and runs a Battlezone party for 9 to 16 year olds. [Let's Go Play](/soft-play/hastings/lets-go-play) takes children up to 12 years and under 4 feet 10 inches tall. [Crowhurst Park](/soft-play/hastings/crowhurst-park-holidays-lodges-leisure-hastings) near Battle has a small soft play area, but it is a holiday park for guests, not a public venue.",
+      ] },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Hastings?',
+        answer:
+          "The cheapest is [Let's Go Play](/soft-play/hastings/lets-go-play) on a weekday: £5 for a Walker and £3 for a Crawler, with adults free. [Clambers Playcentre](/soft-play/hastings/clambers-playcentre) is £8.50 for ages 18 months to 12 (£6.50 for members), with under-6-month-olds free and adults £2. [Summerfields Leisure Centre](/soft-play/hastings/summerfields-leisure-centre-hastings) runs Tuesday Tumbletime for preschoolers at £3 to £4 per family — the council listing gives both figures, so check when you book. [My tiny town](/soft-play/hastings/my-tiny-town) publishes no per-session price.",
+      },
+      {
+        question: 'Where is the best soft play for toddlers in Hastings?',
+        answer:
+          "[Let's Go Play](/soft-play/hastings/lets-go-play) has an under-5s-only beach and baby area, with Crawler sessions at £3 on weekdays. [Clambers Playcentre](/soft-play/hastings/clambers-playcentre) has an under-5s area and charges £5.50 for up to 17 month olds, free for up to 6 month olds. [My tiny town](/soft-play/hastings/my-tiny-town) in St Leonards-on-Sea is a role-play play café for ages 0 to 8, in 90-minute sessions. [St Leonards Family Hub](/soft-play/hastings/st-leonards-family-hub) runs a free Stay and Play group for ages 0 to 5 on Thursday mornings.",
+      },
+      {
+        question: 'Can I book a birthday party at soft play in Hastings?',
+        answer:
+          "Yes. [Clambers Playcentre](/soft-play/hastings/clambers-playcentre) runs parties from £9.50 per child for a self-catering party and £9.95 per toddler for a term-time toddler party, with Premier parties from £11.95 on weekdays. [Let's Go Play](/soft-play/hastings/lets-go-play) runs weekday parties from £5.50 per child and weekend parties from £8.50, with exclusive hire at £280. [Summerfields Leisure Centre](/soft-play/hastings/summerfields-leisure-centre-hastings) runs a First Birthday Party at £75 for an exclusive soft play room. [My tiny town](/soft-play/hastings/my-tiny-town) offers exclusive venue hire — ask them for a price.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Hastings?',
+        answer:
+          "Yes — [Sensory Soft Play](/soft-play/hastings/sensory-soft-play-hastings) is a charity running Saturday respite sessions, a Monday drop-in and sensory room hire at £12 an hour for SEND families; sessions need approval first, as it is not a general-admission centre. [Clambers Playcentre](/soft-play/hastings/clambers-playcentre) offers members' prices to i-go cardholders but runs no dedicated SEN session. [St Leonards Family Hub](/soft-play/hastings/st-leonards-family-hub) runs Bright Stars, a SEN playgroup for ages 0 to 5, on Thursday afternoons in term time — check the location, as council pages disagree on which hub hosts it.",
+      },
+      {
+        question: 'Is there a trampoline park in Hastings?',
+        answer:
+          "No — Hastings itself has no trampoline park. The nearest is [Urban Jump Trampoline Park](/soft-play/hastings/urban-jump-trampoline-park) in Heathfield, a trampoline park with soft play for under-5s, which has recently rebranded as Go Wild!. [Knockhatch Adventure Park](/soft-play/hastings/knockhatch-adventure-park-hastings) in Hailsham is another bigger day out nearby. In Hastings itself, [Clambers Playcentre](/soft-play/hastings/clambers-playcentre) takes children up to 12 and runs a Battlezone party for 9 to 16 year olds.",
+      },
+      {
+        question: 'What soft play in Hastings is open latest?',
+        answer:
+          "The latest confirmed closing time is at [Let's Go Play](/soft-play/hastings/lets-go-play), whose last term-time weekday session ends at 6pm; weekend sessions end at 4.30pm. [Clambers Playcentre](/soft-play/hastings/clambers-playcentre) opens at 10am 7 days a week but does not state a closing time on its own website — third-party listings say 10am to 5pm. [My tiny town](/soft-play/hastings/my-tiny-town) closes at 2.30pm, and [Summerfields Leisure Centre](/soft-play/hastings/summerfields-leisure-centre-hastings) runs its Tumbletime soft play on Tuesday mornings only, 10–11.30am.",
+      },
+      {
+        question: 'Is there soft play near Hastings town centre?',
+        answer:
+          "Yes. [Clambers Playcentre](/soft-play/hastings/clambers-playcentre) is at White Rock Gardens, a short walk from the seafront and the town centre, and [Summerfields Leisure Centre](/soft-play/hastings/summerfields-leisure-centre-hastings) is on Bohemia Road, close to the town centre. PLAY., a play café for under-4s on St Andrews Mews, is in the town centre but is not listed on this page yet. [Let's Go Play](/soft-play/hastings/lets-go-play) is further out, off The Ridge, and [My tiny town](/soft-play/hastings/my-tiny-town) is in St Leonards-on-Sea.",
+      },
+    ],
+  },
+
+  york: {
+    // York verified guide, written 7 December 2026 from each venue's own website.
+    // Prices verified from own sites 7 Dec 2026: Oxygen, Agility, Flip Out York,
+    // The Web Adventure Park, Tenpin York, Energise Leisure Centre, Burnholme (price
+    // conflict — see below). York Leisure Centre publishes no soft play price (third
+    // party says from £5.20 [VERIFY]). Laughing Llama is a café with a play area, not
+    // a dedicated soft play centre, and publishes no prices. Flying Legends (Wacky
+    // Warehouse) is named as the most-reviewed venue without prices — not verified
+    // this pass.
+    // Soft4Tots is NOT a York venue: it is a Leeds-based soft play hire business
+    // (Rawdon, Leeds) with no York venue and no drop-in sessions. [VERIFY] remove its
+    // row from the York listing. Energise Leisure Centre, The Web Adventure Park and
+    // Tenpin York are all in the generated data already and are linked below.
+    // Wrong-town filings named in their real towns: Lollipop Lane (Selby, YO8),
+    // Mini Monsterz (Whitby, YO21), Temple Fun (Northallerton, DL7), Twiggy's Play
+    // (Thirsk, YO7), GO Bounce (Boroughbridge, YO51). Blog post best-soft-play-in-york
+    // removed; 301 added to /soft-play/york.
+    // [VERIFY] Burnholme Toddlers World £3.50 (soft-play page) vs £3.75 (prices page),
+    // both on Better's own site. York Leisure Centre age range "6 months to 8 years"
+    // vs "6 months to 10 years" on the same Better page. Oxygen Open Play prices differ
+    // between its own pages (£14.95/60 min on the main page vs £14.00 on the climbing
+    // page). Flip Out York hours are not on its own readable pages (third-party
+    // consensus used). Energise age wording "5 and under" vs "0–4 years". Web Adventure
+    // Park weekend prices £17.95/£12.95 on its prices page vs £18.50/£13.50 on its
+    // booking site. Laughing Llama hours and phone conflict (own site 01904 863431 vs
+    // 01904 863461 elsewhere). GO Bounce Boroughbridge has no own website and no prices
+    // or hours anywhere — [VERIFY] it is a genuine drop-in centre at all.
+    verifiedOn: '7 December 2026',
+    contentUpdated: '2026-12-07',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [
+      { slug: 'leeds', label: 'Leeds' },
+      { slug: 'beverley', label: 'Beverley' },
+    ],
+    sections: [
+      { heading: 'Soft play in York: where it is', paragraphs: [
+        "York's soft play is spread around the edge of the city rather than in the centre. At Clifton Moor are [Oxygen York](/soft-play/york/oxygen), a trampoline park with a soft play area for ages 1 to 5, and [Tenpin York](/soft-play/york/tenpin), whose soft play area opened in August 2026. [Flip Out York (Previously Point Zero Trampoline Park York)](/soft-play/york/flip-out-york-previously-point-zero-trampoline-park) is on Rose Avenue, and [Agility](/soft-play/york/agility-york) is a ninja obstacle park with soft play for under-5s at Nether Poppleton. [The Web Adventure Park](/soft-play/york/the-web-adventure-park-york) is on Wigginton Road, just off the A1237, with a large indoor soft play plus an outdoor adventure park.",
+        "In Acomb are [Energise Leisure Centre](/soft-play/york/energise-leisure-centre-york) on Cornlands Road, whose two-storey soft play area opened in February 2026, and [Laughing Llama](/soft-play/york/laughing-llama-york), a café with a play area for 5s and under rather than a dedicated soft play centre. East of the city are [Burnholme Sports Centre](/soft-play/york/burnholme-sports-centre-york) on Mossdale Avenue, which runs Toddlers World soft play sessions, and [York Leisure Centre](/soft-play/york/york-leisure-centre-york) at Monks Cross, which runs Toddlers World and Jungle Run drop-in sessions. [Flying Legends](/soft-play/york/flying-legends-york) is the most-reviewed venue on this page, with 1,408 Google reviews.",
+        "Several venues filed under York are in other towns. [Lollipop Lane](/soft-play/york/lollipop-lane) is in Selby, [Mini Monsterz](/soft-play/york/mini-monsterz-york) is in Whitby, [Temple fun](/soft-play/york/temple-fun-york) is in Northallerton, [Twiggy's Play](/soft-play/york/twiggy-s-play-york) is in Thirsk and [GO Bounce](/soft-play/york/go-bounce-york) is in Boroughbridge. Soft4Tots, also listed under York, is not a York venue at all — it is a soft play hire business based in Rawdon, Leeds, with no drop-in sessions. For the wider choice see [soft play in Leeds](/soft-play/leeds) and [soft play in Beverley](/soft-play/beverley).",
+      ] },
+      { heading: 'Prices: what soft play costs in York', paragraphs: [
+        "The cheapest soft play in York is [Burnholme Sports Centre](/soft-play/york/burnholme-sports-centre-york), where Toddlers World is £3.50 per child — though Better's own prices page says £3.75, so check before you go. [Tenpin York](/soft-play/york/tenpin) is £3.50 off-peak for toddlers aged 1 to 2 and £4.50 for juniors aged 3 to 12, rising to £5.75 and £7.50 at peak, with babies aged 0 to 12 months free, in 2-hour sessions. [Energise Leisure Centre](/soft-play/york/energise-leisure-centre-york) is £4.50 per child for 60-minute sessions, with adults included and additional adults £1. Prices below are as published on each venue's own website on 7 December 2026, except where noted; check before you travel.",
+        "[Oxygen York](/soft-play/york/oxygen) charges £3 per toddler for its soft play area (ages 1 to 5, 60 minutes), with parents free to supervise. Its Toddler Play sessions for ages 0 to 5 are £12.45 for a parent and toddler in term-time weekday mornings, and £12.95 at weekends and in school holidays. Open Play for ages 4 and over is £14.95 for 60 minutes and £21.95 for 120 minutes, and a family ticket for ages 1 to 12 on Saturday and Sunday mornings is £12.95 for a parent and toddler. Book online for the lowest price — there is a £1.50 booking fee and walk-in prices are slightly higher. [Agility](/soft-play/york/agility-york) charges £7.95 for Preschool Play on term-time weekday mornings for under-5s, £13.95 per child and £9.95 per adult for Family Ninja on Saturday and Sunday mornings, and ninja sessions for ages 4 and over from £9.95. Grip socks are compulsory at £2.95 a pair.",
+        "[Flip Out York (Previously Point Zero Trampoline Park York)](/soft-play/york/flip-out-york-previously-point-zero-trampoline-park) charges £14.95 for 1 hour (£9.95 for under-5s and supervising adults) and £19.95 for 2 hours (£14.95 for under-5s and adults), with a family pass for four at £48 for 1 hour and £68 for 2 hours. Its Toddler Time for ages 1 to 5 on term-time weekdays is £8 per toddler and £3 per adult. Jump socks are compulsory at £3. [The Web Adventure Park](/soft-play/york/the-web-adventure-park-york) charges £9.25 per child aged 1 to 15, £4 per adult and £3.50 for under-1s on term-time weekdays, and £17.95 per child and £12.95 per adult at weekends; booking online saves £1 per ticket. [York Leisure Centre](/soft-play/york/york-leisure-centre-york) publishes no soft play price — third-party listings say from £5.20 — and [Laughing Llama](/soft-play/york/laughing-llama-york) publishes no prices at all; its play area appears free with a café visit.",
+      ] },
+      { heading: 'Babies and toddlers', paragraphs: [
+        "[Energise Leisure Centre](/soft-play/york/energise-leisure-centre-york) is built for the youngest children: a two-storey soft play area with a sensory room, for ages 0 to 4 (its own site also says 5 and under), at £4.50 per child for 60 minutes. [Burnholme Sports Centre](/soft-play/york/burnholme-sports-centre-york) runs Toddlers World for ages 6 months to 5 years, in 1-hour sessions on Tuesday and Thursday mornings in term time. [York Leisure Centre](/soft-play/york/york-leisure-centre-york) runs Toddlers World and the inflatable Jungle Run, and a Pop Up Play soft play baby club for pre-walkers every Friday, 12.30–2pm.",
+        "[Oxygen York](/soft-play/york/oxygen) has a dedicated soft play area for ages 1 to 5 at £3 for 60 minutes, and Toddler Play sessions for ages 0 to 5 with structured games. [Agility](/soft-play/york/agility-york) has Agility Mini soft play for up to age 3 and a Baby Play Area for under-2s, with Preschool Play for under-5s on term-time weekday mornings. [Flip Out York (Previously Point Zero Trampoline Park York)](/soft-play/york/flip-out-york-previously-point-zero-trampoline-park) runs Toddler Time for ages 1 to 5 on term-time weekdays. [The Web Adventure Park](/soft-play/york/the-web-adventure-park-york) has an under-5s area and a sensory area inside its indoor play, and [Laughing Llama](/soft-play/york/laughing-llama-york) in Acomb is a café with a first-floor play area mainly for 5s and under.",
+      ] },
+      { heading: 'Birthday parties', paragraphs: [
+        "[Oxygen York](/soft-play/york/oxygen) runs hosted parties from £22.95 per child for its Classic package, £24.95 for Jump-Up and £29.95 for BIG-TIME, with a minimum of 10 guests, 60 minutes of play and 45 minutes in a VIP party area with a host, food, squash and socks. [Agility](/soft-play/york/agility-york) runs Ninja Warrior parties at £17.95 off-peak and £19.95 at peak per child, Laser parties at £19.95 and £22.95, and Toddler parties at £13.95, with a minimum of 10 guests for 1 hour 45 minutes including a coached course and party room with food.",
+        "[Flip Out York (Previously Point Zero Trampoline Park York)](/soft-play/york/flip-out-york-previously-point-zero-trampoline-park) runs Jump parties at £21 per person at weekends and Toddler parties at £18 per person, for 60 minutes of bounce plus socks and 30 minutes in a private party room. [The Web Adventure Park](/soft-play/york/the-web-adventure-park-york) runs parties from £11.50 on term-time weekdays and £17.95 to £28.95 at weekends and in holidays. [Tenpin York](/soft-play/york/tenpin) runs soft play parties at £12.50 per child for ages 4 to 12, for 60 minutes of soft play. [Burnholme Sports Centre](/soft-play/york/burnholme-sports-centre-york) runs an exclusive Toddlers World party at £156 for up to 15 children aged 5 and under, and a bouncy castle party at £135 for up to 12 — bring your own food and cake, as neither includes food or a host. [York Leisure Centre](/soft-play/york/york-leisure-centre-york) runs a Jungle Soft Play package at £122.77 for an exclusive hour in the sports hall plus 30 minutes in a party room, on Fridays 4–6pm only.",
+      ] },
+      { heading: 'SEN-friendly soft play', paragraphs: [
+        "Two York venues run bookable quiet sessions. [Oxygen York](/soft-play/york/oxygen) runs Peaceful Play on Wednesdays and Sundays, 5–7pm, for 120 minutes at £8.95 including entry for a carer — music down, strobe lighting off, reduced numbers. [Flip Out York (Previously Point Zero Trampoline Park York)](/soft-play/york/flip-out-york-previously-point-zero-trampoline-park) runs a Friendly Session on Thursdays, 6–7pm, at £10, with one carer free.",
+        "None of the dedicated soft play centres in York is currently marked as SEN-friendly on this site beyond those sessions, and [Agility](/soft-play/york/agility-york) publishes no SEN or quiet session on its site. [Burnholme Sports Centre](/soft-play/york/burnholme-sports-centre-york) offers SEN parties on request. As everywhere, term-time weekday mornings are generally the quietest time to visit, and several venues run quieter provision without advertising it, so ask before you go.",
+      ] },
+      { heading: 'Trampoline parks and older children', paragraphs: [
+        "York has no dedicated soft play centre for older children — its big venues are trampoline and ninja parks with soft play for the youngest. [Oxygen York](/soft-play/york/oxygen) is a trampoline park with a climb zone as well as its soft play area for ages 1 to 5, and [Flip Out York (Previously Point Zero Trampoline Park York)](/soft-play/york/flip-out-york-previously-point-zero-trampoline-park) is a trampoline and adventure park with a toddler soft play area, a ninja zone, a foam pit and inflatables. [Agility](/soft-play/york/agility-york) is a ninja warrior obstacle park with 30-plus obstacles and a 120-metre course, plus soft play for under-5s.",
+        "For older children who want climbing rather than bouncing, Clip N' Climb in York has a café and party facilities, and is listed on this page. [The Web Adventure Park](/soft-play/york/the-web-adventure-park-york) suits older children best of the soft play venues, with giant slides, climbing frames, ball cannons and an outdoor adventure park alongside its indoor play. The dedicated soft play centres all top out young: [Energise Leisure Centre](/soft-play/york/energise-leisure-centre-york) is for ages 0 to 4, [Burnholme Sports Centre](/soft-play/york/burnholme-sports-centre-york) is for ages 6 months to 5 years, and [Laughing Llama](/soft-play/york/laughing-llama-york) is mainly for 5s and under.",
+      ] },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in York?',
+        answer:
+          "The cheapest is [Burnholme Sports Centre](/soft-play/york/burnholme-sports-centre-york), where Toddlers World is £3.50 per child — though Better's own prices page says £3.75, so check before you go. [Tenpin York](/soft-play/york/tenpin) is £3.50 off-peak for toddlers aged 1 to 2, with babies under 12 months free, and [Energise Leisure Centre](/soft-play/york/energise-leisure-centre-york) is £4.50 per child for a 60-minute session. [Oxygen York](/soft-play/york/oxygen) charges £3 per toddler for its soft play area for ages 1 to 5, with parents free to supervise.",
+      },
+      {
+        question: 'Where is the best soft play for toddlers in York?',
+        answer:
+          "[Energise Leisure Centre](/soft-play/york/energise-leisure-centre-york) is built for ages 0 to 4, with a two-storey soft play area and a sensory room, at £4.50 per child. [Burnholme Sports Centre](/soft-play/york/burnholme-sports-centre-york) runs Toddlers World for ages 6 months to 5 years, and [York Leisure Centre](/soft-play/york/york-leisure-centre-york) runs Toddlers World and the Jungle Run, plus a Friday baby club for pre-walkers. [Oxygen York](/soft-play/york/oxygen) has a soft play area for ages 1 to 5 at £3, and [Agility](/soft-play/york/agility-york) has Agility Mini soft play for up to age 3 and a Baby Play Area for under-2s.",
+      },
+      {
+        question: 'Can I book a birthday party at soft play in York?',
+        answer:
+          "Yes. [The Web Adventure Park](/soft-play/york/the-web-adventure-park-york) runs parties from £11.50 on term-time weekdays, and [Tenpin York](/soft-play/york/tenpin) runs soft play parties at £12.50 per child. [Agility](/soft-play/york/agility-york) runs Toddler parties at £13.95 per child and Ninja Warrior parties from £17.95, [Flip Out York (Previously Point Zero Trampoline Park York)](/soft-play/york/flip-out-york-previously-point-zero-trampoline-park) runs Toddler parties at £18 per person, and [Oxygen York](/soft-play/york/oxygen) runs hosted parties from £22.95 per child. [Burnholme Sports Centre](/soft-play/york/burnholme-sports-centre-york) runs an exclusive Toddlers World party at £156 for up to 15 children.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in York?',
+        answer:
+          "[Oxygen York](/soft-play/york/oxygen) runs Peaceful Play on Wednesdays and Sundays, 5–7pm, at £8.95 including entry for a carer, with the music down, strobe lighting off and reduced numbers. [Flip Out York (Previously Point Zero Trampoline Park York)](/soft-play/york/flip-out-york-previously-point-zero-trampoline-park) runs a Friendly Session on Thursdays, 6–7pm, at £10 with one carer free. [Burnholme Sports Centre](/soft-play/york/burnholme-sports-centre-york) offers SEN parties on request. None of the dedicated soft play centres is marked as SEN-friendly on this site beyond those sessions.",
+      },
+      {
+        question: 'Is there a trampoline park in York?',
+        answer:
+          "Yes, two. [Oxygen York](/soft-play/york/oxygen) at Clifton Moor is a trampoline park with a climb zone and a soft play area for ages 1 to 5 — Open Play is £14.95 for 60 minutes. [Flip Out York (Previously Point Zero Trampoline Park York)](/soft-play/york/flip-out-york-previously-point-zero-trampoline-park) on Rose Avenue is a trampoline and adventure park with a toddler soft play area, a ninja zone, a foam pit and inflatables — £14.95 for 1 hour. [Agility](/soft-play/york/agility-york) at Nether Poppleton is a ninja obstacle park rather than a trampoline park, with soft play for under-5s.",
+      },
+      {
+        question: 'What soft play in York is open latest?',
+        answer:
+          "[Oxygen York](/soft-play/york/oxygen) and [Agility](/soft-play/york/agility-york) stay open latest, both until 7pm — Oxygen Monday to Friday 9.30am–1.30pm and 3.30–7pm in term time and 9am–7pm at weekends and in holidays, Agility Monday to Friday 9am–7pm, Saturday 9.45am–7pm and Sunday 9.45am–6pm. [The Web Adventure Park](/soft-play/york/the-web-adventure-park-york) is open until 6.30pm on term-time weekdays and 6pm at weekends. [Flip Out York (Previously Point Zero Trampoline Park York)](/soft-play/york/flip-out-york-previously-point-zero-trampoline-park) does not publish its hours on its own readable pages, so check its booking page before you go.",
+      },
+      {
+        question: 'Is there soft play near York city centre?',
+        answer:
+          "None of York's dedicated soft play centres is in the city centre itself — they are all on the edge of the city, at Clifton Moor, Monks Cross, Acomb and Nether Poppleton. Closest are [Energise Leisure Centre](/soft-play/york/energise-leisure-centre-york) in Acomb and [Burnholme Sports Centre](/soft-play/york/burnholme-sports-centre-york) off Hull Road, both a short drive or bus ride from the centre. [Laughing Llama](/soft-play/york/laughing-llama-york), a café with a play area for 5s and under, is also in Acomb.",
+      },
+    ],
+  },
+
 
   blackpool: {
     // From our listings (Google Places addresses, types and status, checked 17 November 2026).
@@ -642,60 +895,114 @@ const GUIDES: Record<string, HubGuide> = {
   },
 
   bristol: {
-    // From our listings (Google Places addresses, types and status, checked 17 November 2026).
-    kind: 'listings',
-    contentUpdated: '2026-11-17',
+    // Bristol verified guide, rewritten 7 December 2026 from each venue's own website.
+    // Prices verified from own sites 7 Dec 2026: Noah's Ark Play Centre, Out There
+    // Indoors, Pickle Street, Boing! Inns Court, SPARC, Play Patch, Boing! Lawrence
+    // Weston, Freedog, Wishing Well, Tiny Town, Mill House, Be Weird Be Wild Be
+    // Wonderful, The Play Shed, Wild Things, Noah's Ark Zoo Farm (Wraxall, separate
+    // business). Jump Bristol publishes no fixed prices (booking flow only) and Chaos
+    // publishes no standard prices — both named without prices. Pop Up Play Village is
+    // a mobile operator, not a fixed venue: sessions at Christ The King Church,
+    // Bradley Stoke (BS32), Saturdays.
+    // Noah's Ark Play Centre (Bath Road, Brislington) is a different business from
+    // Noah's Ark Zoo Farm (Wraxall, BS48) — the guide keeps them apart. Wild Things
+    // says itself "we are not a soft play" and is in Patchway, not Bristol; Jump Bristol
+    // is a soft play centre, not a trampoline park, and is also in Patchway.
+    // Chaos open status is unclear: Google flags it "temporarily closed", but it is
+    // advertising a Polar Express event on 23 Dec 2026. [VERIFY] before relying on it.
+    // Wrong-town filings named in their real towns: Ocean Adventurers (Cheddar, BS27),
+    // Avon Valley (Keynsham, BS31), Strode Leisure Centre (Clevedon, BS21 — soft play
+    // provision unverified, [VERIFY] it belongs in the directory at all), The Play Shed
+    // (Yate, BS37), Be Weird Be Wild Be Wonderful (Longwell Green, BS30), Wild Things
+    // and Jump Bristol (Patchway, BS34), Pop Up Play Village sessions (Bradley Stoke,
+    // BS32). Missing from the data: Jumpin Fun Inflatable Park (Eastville, BS5) and
+    // AirHop (Patchway, BS34) — both with own-site prices in the report; Coral Cove
+    // (Kingswood) [VERIFY before adding]. No Bristol blog post exists, so none is linked.
+    // [VERIFY] Wacky Warehouse Tots Club £4.50 (venue pages) vs £4.00 (Tots Club
+    // sub-pages) at both Wishing Well and Mill House; Play Pass £16 vs £14. Wild Things
+    // prices are labelled "SUMMER 2026" and party prices conflict (£14.95 vs £11.95
+    // per head). SPARC babies free "under 9 months" (own site) vs "under 10 months"
+    // (Bookwhen). Play Patch prices changed from the £2.50 flat rate still on this
+    // site to tiered prices (£3 adult / £4 child 1–5 / £2 6–12 months); its SEND session
+    // (1st Tuesday monthly) is listed as running on its own page but a third-party
+    // round-up says it starts January 2027. Be Weird Sunday: homepage says open 7
+    // days, contact page says closed. Out There Indoors Saturday times and £155 party
+    // price are third-party only. Boing! Lawrence Weston party price £199 is from a
+    // Facebook repost. Tiny Town sessions 85 minutes (Bookwhen) vs 1.5 hours (own site).
+    // Noah's Ark Zoo Farm prices are dynamic (headline £24.77 adult / £20.75 child vs
+    // booking-site ranges). The Play Shed party prices were not found.
+    verifiedOn: '7 December 2026',
+    contentUpdated: '2026-12-07',
+    keepGeneratedTitle: true,
     keepGenericFaqs: [/^How many soft play/, /best rated/],
     nearbyHubs: [
       { slug: 'midsomer-norton', label: 'Midsomer Norton' },
       { slug: 'cardiff', label: 'Cardiff' },
     ],
     sections: [
-      {
-        heading: 'Soft play in Bristol: where it is',
-        paragraphs: [
-          "South Bristol has the most choice: [Noah's Ark](/soft-play/bristol/noah-s-ark-play-centre-bristol) and [Chaos Inflatable Park](/soft-play/bristol/chaos-inflatable-park-bristol) in Brislington, [Out There Indoors](/soft-play/bristol/out-there-indoors-bristol) at the Paintworks, [Pickle Street](/soft-play/bristol/pickle-street-bristol) on East Street in Bedminster, [Boing! Inns Court](/soft-play/bristol/boing-inns-court-bristol) in Knowle and [SPARC](/soft-play/bristol/sparc-st-peter-s-activity-resource-centre-bristol) in Bishopsworth. In the north are [Play Patch](/soft-play/bristol/play-patch-community-soft-play), a community soft play in Lockleaze, [Pop Up Play Village](/soft-play/bristol/pop-up-play-village-kid-s-role-play-in-north-of) in Stoke Gifford, [Boing! Lawrence Weston](/soft-play/bristol/boing-lawrence-weston-bristol), and, near Cribbs Causeway, [Wild Things](/soft-play/bristol/wild-things-play-project-bristol) at The Mall and [Jump Bristol](/soft-play/bristol/jump) in Patchway.",
-          "East Bristol has [Wishing Well Wacky Warehouse](/soft-play/bristol/wishing-well-wacky-warehouse-bristol) at Aspects Leisure Park, [Tiny Town Play Cafe](/soft-play/bristol/tiny-town-play-cafe-bristol) in the Kings Chase centre in Kingswood, [Mill House Wacky Warehouse](/soft-play/bristol/mill-house-wacky-warehouse-bristol) at Emersons Green and [Be Weird Be Wild Be Wonderful](/soft-play/bristol/be-weird-be-wild-be-wonderful-play-hub-bristol) at Longwell Green.",
-        ],
-      },
-      {
-        heading: 'Role play, community sessions and trampolines',
-        paragraphs: [
-          "Pop Up Play Village and Pickle Street are role-play towns for younger children, and Tiny Town and Be Weird Be Wild Be Wonderful are play cafés. Play Patch in Lockleaze is a community soft play, listed with a toddler area and prices from £2.50. For older children, [Freedog](/soft-play/bristol/freedog-bristol-soft-play-and-trampolines-bristol) near Bedminster has trampolines as well as soft play, and Jump Bristol in Patchway and Chaos in Brislington are inflatable and bounce venues; Google shows Chaos as temporarily closed, so check before you go.",
-        ],
-      },
-      {
-        heading: 'Just outside Bristol',
-        paragraphs: [
-          "Venues further out are listed separately below the Bristol list: [The Play Shed](/soft-play/bristol/the-play-shed-soft-play-and-caf-bristol) in Yate and [Ocean Adventurers](/soft-play/bristol/ocean-adventurers-soft-play) in Cheddar, which is listed with a toddler area and parties. [Avon Valley Adventure Park](/soft-play/bristol/avon-valley-adventure-park-bristol) near Keynsham is an adventure park and farm, listed under other family activities.",
-        ],
-      },
+      { heading: 'Soft play in Bristol: where it is', paragraphs: [
+        "South Bristol has the most choice. [Noah's Ark Play Centre](/soft-play/bristol/noah-s-ark-play-centre-bristol) is on Bath Road in Brislington — a long-running soft play centre with a four-level frame, and not the same business as Noah's Ark Zoo Farm (see below). [Chaos Inflatable Park](/soft-play/bristol/chaos-inflatable-park-bristol) is also in Brislington, on Flowers Hill, though its open status is unclear — see the prices section. [Out There Indoors](/soft-play/bristol/out-there-indoors-bristol) is a play café for ages 0 to 5 at the Paintworks, [Pickle Street](/soft-play/bristol/pickle-street-bristol) is a role-play village on East Street in Bedminster, [Boing! Inns Court](/soft-play/bristol/boing-inns-court-bristol) is a community soft play café for ages 0 to 5 in Knowle, and [SPARC](/soft-play/bristol/sparc-st-peter-s-activity-resource-centre-bristol) in Bishopsworth runs The Ark soft play with a two-storey frame and a toddler area. [Freedog](/soft-play/bristol/freedog-bristol-soft-play-and-trampolines-bristol) near Bedminster has trampolines and a three-storey soft play.",
+        "In the north are [Play Patch](/soft-play/bristol/play-patch-community-soft-play), a community soft play in Lockleaze run by Lockleaze Neighbourhood Trust, [Boing! Lawrence Weston](/soft-play/bristol/boing-lawrence-weston-bristol), and, near Cribbs Causeway, [Wild Things](/soft-play/bristol/wild-things-play-project-bristol) and [Jump Bristol](/soft-play/bristol/jump) in Patchway. Wild Things is nature-themed indoor play rather than soft play, by its own description, and Jump Bristol is a large soft play centre, not a trampoline park as it was previously described. [Pop Up Play Village](/soft-play/bristol/pop-up-play-village-kid-s-role-play-in-north-of) is a mobile role-play village, not a fixed venue: its sessions run at Christ The King Church in Bradley Stoke on Saturdays.",
+        "East Bristol has [Wishing Well Wacky Warehouse](/soft-play/bristol/wishing-well-wacky-warehouse-bristol) at Aspects Leisure Park in Kingswood, [Tiny Town Play Cafe](/soft-play/bristol/tiny-town-play-cafe-bristol) in the Kings Chase centre in Kingswood, [Mill House Wacky Warehouse](/soft-play/bristol/mill-house-wacky-warehouse-bristol) at Emersons Green and [Be Weird Be Wild Be Wonderful](/soft-play/bristol/be-weird-be-wild-be-wonderful-play-hub-bristol), a play café in Longwell Green. Venues further out are listed separately below the Bristol list: [The Play Shed](/soft-play/bristol/the-play-shed-soft-play-and-caf-bristol) in Yate and [Ocean Adventurers](/soft-play/bristol/ocean-adventurers-soft-play) in Cheddar. [Avon Valley Adventure Park](/soft-play/bristol/avon-valley-adventure-park-bristol) near Keynsham is an adventure park and farm, listed under other family activities, and [Strode Leisure Centre](/soft-play/bristol/strode-leisure-centre) is in Clevedon. Noah's Ark Zoo Farm is a separate business in Wraxall, outside Bristol, with soft play included in its zoo ticket — adult £24.77 and child £20.75 online, with under-2s free.",
+      ] },
+      { heading: 'Prices: what soft play costs in Bristol', paragraphs: [
+        "The cheapest soft play in Bristol is [SPARC](/soft-play/bristol/sparc-st-peter-s-activity-resource-centre-bristol) in Bishopsworth: £4.95 per child and 50p per adult, with babies free if they come with a sibling, in sessions of 1 hour 40 minutes. [Play Patch](/soft-play/bristol/play-patch-community-soft-play) in Lockleaze is nearly as cheap: adults £3, children aged 1 to 5 £4, children aged 6 to 12 months £2, 0 to 5 months free, plus a 50p booking fee — note that the £2.50 flat rate still shown on this site is out of date. [Noah's Ark Play Centre](/soft-play/bristol/noah-s-ark-play-centre-bristol) in Brislington is £3.90 for 1 year olds, £5.10 for 2 to 4 year olds and £6.25 for ages 5 and over on weekdays, with under-1s £1 (free with a paying sibling) and adults £1.85. Prices below are as published on each venue's own website on 7 December 2026, except where noted; check before you travel.",
+        "The two Wacky Warehouses charge the same: [Wishing Well Wacky Warehouse](/soft-play/bristol/wishing-well-wacky-warehouse-bristol) in Kingswood and [Mill House Wacky Warehouse](/soft-play/bristol/mill-house-wacky-warehouse-bristol) at Emersons Green are £6 per child, with a Tots Club at £4.50 for under-5s, 9am to 3pm in term time — though the Tots Club pages say £4.00, so check before you go. Adults and babies under 12 months go free. The two Boing! community cafés charge by the table: [Boing! Inns Court](/soft-play/bristol/boing-inns-court-bristol) in Knowle and [Boing! Lawrence Weston](/soft-play/bristol/boing-lawrence-weston-bristol) are both £6 per table booked online, plus £1 per person on arrival, with under-1s free. Both are for ages 0 to 5 and run in term time only.",
+        "[Out There Indoors](/soft-play/bristol/out-there-indoors-bristol) at the Paintworks charges £8.50 for 1 child and 1 adult for a 1.5-hour session, with a lunchtime session at £4.25, additional siblings £4.25 and additional adults £3. [Tiny Town Play Cafe](/soft-play/bristol/tiny-town-play-cafe-bristol) in Kingswood charges £8.95 for a child and 1 adult, with additional children £4.95 and additional adults £3. [Pickle Street](/soft-play/bristol/pickle-street-bristol) in Bedminster charges £12.95 per child and £7.95 per sibling, with adults free and non-walking babies free with a paid ticket, for 90-minute sessions. [Be Weird Be Wild Be Wonderful](/soft-play/bristol/be-weird-be-wild-be-wonderful-play-hub-bristol) in Longwell Green charges £6 per child, £3.50 per sibling and £2.50 per adult, with babies under 4 months free. [The Play Shed](/soft-play/bristol/the-play-shed-soft-play-and-caf-bristol) in Yate charges £4.95 for 6 to 23 month olds, £7.45 for 2 to 4 year olds, £8.45 for ages 5 and over and £1.75 per adult, with under-6-month-olds free. [Pop Up Play Village](/soft-play/bristol/pop-up-play-village-kid-s-role-play-in-north-of) charges £7.50 per session in Bradley Stoke, with siblings £6.",
+        "[Freedog](/soft-play/bristol/freedog-bristol-soft-play-and-trampolines-bristol) charges £7.50 for its soft play for ages 2 to 7 and £3.50 for ages 0 to 1, with open bounce sessions at £17 (£16 if booked 12 or more hours ahead) and compulsory Freedog jump socks at £3.50. [Wild Things](/soft-play/bristol/wild-things-play-project-bristol) at Cribbs Causeway charges £3 for 3 to 6 month olds, £5.95 for 7 to 18 month olds, £7.50 for 18 months to 2 years, £9.50 for 3 to 4 year olds, £9.95 for ages 5 and over and £2.50 per adult — though its prices are labelled summer 2026, so check before you go. [Jump Bristol](/soft-play/bristol/jump) in Patchway publishes no fixed prices: prices vary by session and day and are shown only in its booking flow, so check there before you travel. [Chaos Inflatable Park](/soft-play/bristol/chaos-inflatable-park-bristol) publishes no standard session prices at all, and Google currently flags it as temporarily closed, though it is advertising a Christmas event on 23 December 2026 — check directly before you go.",
+      ] },
+      { heading: 'Babies and toddlers', paragraphs: [
+        "Bristol is strong on small venues for the youngest children. [Out There Indoors](/soft-play/bristol/out-there-indoors-bristol) at the Paintworks is for ages 0 to 5, in 1.5-hour sessions, with a lunchtime session at half price. [Boing! Inns Court](/soft-play/bristol/boing-inns-court-bristol) and [Boing! Lawrence Weston](/soft-play/bristol/boing-lawrence-weston-bristol) are both for ages 0 to 5, in term time only. [Play Patch](/soft-play/bristol/play-patch-community-soft-play) in Lockleaze is for ages 0 to 5, and [Tiny Town Play Cafe](/soft-play/bristol/tiny-town-play-cafe-bristol) in Kingswood is designed for under-5s, admitting up to age 7, with a Tiny Tots matted baby area. [Pickle Street](/soft-play/bristol/pickle-street-bristol) is a role-play village for walking age to 7, with a sensory space, and [Be Weird Be Wild Be Wonderful](/soft-play/bristol/be-weird-be-wild-be-wonderful-play-hub-bristol) in Longwell Green runs baby play for under-2s and preschool sessions for under-4s.",
+        "[Noah's Ark Play Centre](/soft-play/bristol/noah-s-ark-play-centre-bristol) has a dedicated toddler and baby area, and charges £1 for under-1s, free with a paying sibling. [SPARC](/soft-play/bristol/sparc-st-peter-s-activity-resource-centre-bristol) has a separate toddler area alongside its two-storey frame. [Jump Bristol](/soft-play/bristol/jump) in Patchway has a separate secure baby and toddler area, with baby and toddler sessions on term-time weekday mornings, 10am to 2.30pm. [Freedog](/soft-play/bristol/freedog-bristol-soft-play-and-trampolines-bristol) runs Puppy Play for ages 0 to 5 on Thursday and Friday mornings in term time, and its soft play is for ages 0 to 7. [Wild Things](/soft-play/bristol/wild-things-play-project-bristol) has a quiet room and a craft corner alongside its treehouse frame and giant sandpit.",
+      ] },
+      { heading: 'Birthday parties', paragraphs: [
+        "[SPARC](/soft-play/bristol/sparc-st-peter-s-activity-resource-centre-bristol) in Bishopsworth runs parties at £280 for up to 25 children, extendable to 30 at £7.50 per child, for 1.5 hours of exclusive use with a buffet lunch and party bags included. [Boing! Inns Court](/soft-play/bristol/boing-inns-court-bristol) runs weekday parties at £150 and weekend parties at £199, for exclusive use of the soft play, toys, café and toilets. [Play Patch](/soft-play/bristol/play-patch-community-soft-play) in Lockleaze runs parties at £180 on Saturday and Sunday, for exclusive use. [Wishing Well Wacky Warehouse](/soft-play/bristol/wishing-well-wacky-warehouse-bristol) and [Mill House Wacky Warehouse](/soft-play/bristol/mill-house-wacky-warehouse-bristol) both run parties at £12 per child, for 1 hour of soft play and 30 minutes of food, with a dedicated host and party bags.",
+        "[Noah's Ark Play Centre](/soft-play/bristol/noah-s-ark-play-centre-bristol) runs parties at £13.45 per child, and a weekday term-time party at £8.95 per child from 4–6pm including hot food, squash and ice cream. [Jump Bristol](/soft-play/bristol/jump) runs parties from £12 per child, with the birthday child free. [Freedog](/soft-play/bristol/freedog-bristol-soft-play-and-trampolines-bristol) runs a Puppy Party at £20 per person and a Mega Dog Party at £23.50 per person, for 1 hour of trampolining and 30 minutes in a party room with pizza and drinks. [Tiny Town Play Cafe](/soft-play/bristol/tiny-town-play-cafe-bristol) runs a Picnic Lunchbox Party at £250 and a No Food Party at £200, both for 1.5 hours of exclusive hire. [Out There Indoors](/soft-play/bristol/out-there-indoors-bristol) lists parties at £155 for 2 hours of full hire, from a third-party listing — check before booking. [Chaos Inflatable Park](/soft-play/bristol/chaos-inflatable-park-bristol) lists a party package with a minimum of 12 participants, but publishes no price.",
+      ] },
+      { heading: 'SEN-friendly soft play', paragraphs: [
+        "[Play Patch](/soft-play/bristol/play-patch-community-soft-play) in Lockleaze runs a SEND session on the first Tuesday of every month, 9–11am, and a childminder session on the first Wednesday — though a third-party round-up says these were due to start in January 2027, so check before you go. [Freedog](/soft-play/bristol/freedog-bristol-soft-play-and-trampolines-bristol) offers 15% off open bounce for SEND participants, or a carer goes free — call or email to arrange. [Jump Bristol](/soft-play/bristol/jump) runs Peaceful Play sessions for SEN families, but publishes no times or prices on its site. [Chaos Inflatable Park](/soft-play/bristol/chaos-inflatable-park-bristol) lists SEN Chaos sessions of 55 minutes with limited numbers and the music turned down, but its open status is unclear.",
+        "None of the dedicated soft play centres in Bristol is currently marked as SEN-friendly on this site beyond those sessions. [Tiny Town Play Cafe](/soft-play/bristol/tiny-town-play-cafe-bristol) was founded by a qualified Early Years TA with a Level 4 SEN qualification, but runs no dedicated SEN session. As everywhere, term-time weekday mornings are generally the quietest time to visit, and several venues run quieter provision without advertising it, so ask before you go.",
+      ] },
+      { heading: 'Trampoline parks and older children', paragraphs: [
+        "[Freedog](/soft-play/bristol/freedog-bristol-soft-play-and-trampolines-bristol) is Bristol's trampoline park with soft play: trampolines, a ninja course and a three-storey soft play, with open bounce from £17 and soft play at £7.50 for ages 2 to 7. [Chaos Inflatable Park](/soft-play/bristol/chaos-inflatable-park-bristol) is a giant indoor inflatable park rather than a soft play frame, but check its open status before you go — Google flags it as temporarily closed. Two trampoline and inflatable parks are not listed on this page yet: Jumpin Fun Inflatable Park in Eastville, with 1-hour bounce at £16 for ages 5 and over and a Toddler Time at £5, and AirHop in Patchway, with open jump from £15.95 off-peak, a Toddler Takeover for ages 1 to 6 and a SEN session at £12.45.",
+        "[Jump Bristol](/soft-play/bristol/jump) in Patchway is a large soft play centre for ages 0 to 12, not a trampoline park, with frames, inflatables, indoor football and ball pools. [Wild Things](/soft-play/bristol/wild-things-play-project-bristol) at Cribbs Causeway is nature-themed indoor play for ages 7 and under — it says itself it is not a soft play — with wooden equipment, a treehouse frame, a giant sandpit and a quiet room. The dedicated soft play centres mostly top out young: [Out There Indoors](/soft-play/bristol/out-there-indoors-bristol), the two Boing! cafés and [Play Patch](/soft-play/bristol/play-patch-community-soft-play) are all for ages 0 to 5, [Tiny Town Play Cafe](/soft-play/bristol/tiny-town-play-cafe-bristol) is designed for under-5s, and [Pickle Street](/soft-play/bristol/pickle-street-bristol) is for walking age to 7. [Noah's Ark Play Centre](/soft-play/bristol/noah-s-ark-play-centre-bristol) takes the widest age range of the dedicated centres, with its four-level frame.",
+      ] },
     ],
     faqs: [
       {
-        question: 'Where is soft play in south Bristol?',
+        question: 'What is the cheapest soft play in Bristol?',
         answer:
-          "Noah's Ark and Chaos Inflatable Park in Brislington, Out There Indoors at the Paintworks, Pickle Street in Bedminster, Boing! Inns Court in Knowle and SPARC in Bishopsworth. Freedog, with soft play and trampolines, is near Bedminster.",
+          "The cheapest is [SPARC](/soft-play/bristol/sparc-st-peter-s-activity-resource-centre-bristol) in Bishopsworth, at £4.95 per child and 50p per adult, with babies free with a sibling. [Play Patch](/soft-play/bristol/play-patch-community-soft-play) in Lockleaze is £4 for children aged 1 to 5 and £3 per adult. [Noah's Ark Play Centre](/soft-play/bristol/noah-s-ark-play-centre-bristol) is £3.90 for 1 year olds and £5.10 for 2 to 4 year olds on weekdays, with adults £1.85. The two Wacky Warehouses — [Wishing Well Wacky Warehouse](/soft-play/bristol/wishing-well-wacky-warehouse-bristol) and [Mill House Wacky Warehouse](/soft-play/bristol/mill-house-wacky-warehouse-bristol) — are £6 per child with adults free.",
       },
       {
-        question: 'Where is soft play in north Bristol and Cribbs Causeway?',
+        question: 'Where is the best soft play for toddlers in Bristol?',
         answer:
-          "Wild Things at The Mall, Cribbs Causeway, and Jump Bristol in Patchway are the biggest. Play Patch in Lockleaze, Pop Up Play Village in Stoke Gifford and Boing! Lawrence Weston are smaller venues.",
+          "[Out There Indoors](/soft-play/bristol/out-there-indoors-bristol) at the Paintworks is for ages 0 to 5, at £8.50 for a child and an adult, with a half-price lunchtime session. [Boing! Inns Court](/soft-play/bristol/boing-inns-court-bristol) and [Boing! Lawrence Weston](/soft-play/bristol/boing-lawrence-weston-bristol) are both for ages 0 to 5, at £6 per table plus £1 per person. [Play Patch](/soft-play/bristol/play-patch-community-soft-play) in Lockleaze is for ages 0 to 5, and [Tiny Town Play Cafe](/soft-play/bristol/tiny-town-play-cafe-bristol) in Kingswood is designed for under-5s with a Tiny Tots baby area. [Jump Bristol](/soft-play/bristol/jump) in Patchway has a separate secure baby and toddler area with weekday morning sessions.",
       },
       {
-        question: 'Is there cheap or community soft play in Bristol?',
+        question: 'Can I book a birthday party at soft play in Bristol?',
         answer:
-          "Play Patch in Lockleaze is a community soft play listed with prices from £2.50. Prices change, so check with the venue before you go.",
+          "Yes. [Wishing Well Wacky Warehouse](/soft-play/bristol/wishing-well-wacky-warehouse-bristol) and [Mill House Wacky Warehouse](/soft-play/bristol/mill-house-wacky-warehouse-bristol) run parties at £12 per child, and [Jump Bristol](/soft-play/bristol/jump) runs parties from £12 per child. [Noah's Ark Play Centre](/soft-play/bristol/noah-s-ark-play-centre-bristol) runs parties at £13.45 per child, or £8.95 per child for a weekday term-time party. [SPARC](/soft-play/bristol/sparc-st-peter-s-activity-resource-centre-bristol) runs parties at £280 for up to 25 children, [Boing! Inns Court](/soft-play/bristol/boing-inns-court-bristol) at £150 on weekdays and £199 at weekends, and [Play Patch](/soft-play/bristol/play-patch-community-soft-play) at £180. [Freedog](/soft-play/bristol/freedog-bristol-soft-play-and-trampolines-bristol) runs parties from £20 per person.",
       },
       {
-        question: 'Are there trampoline parks in Bristol?',
+        question: 'Is there SEN-friendly soft play in Bristol?',
         answer:
-          "Freedog near Bedminster has trampolines alongside soft play. Jump Bristol in Patchway and Chaos Inflatable Park in Brislington are inflatable and bounce venues; Google shows Chaos as temporarily closed.",
+          "[Play Patch](/soft-play/bristol/play-patch-community-soft-play) in Lockleaze runs a SEND session on the first Tuesday of every month, 9–11am — check before you go, as one listing says these start in January 2027. [Freedog](/soft-play/bristol/freedog-bristol-soft-play-and-trampolines-bristol) offers 15% off open bounce for SEND participants, or a carer goes free. [Jump Bristol](/soft-play/bristol/jump) runs Peaceful Play sessions, and [Chaos Inflatable Park](/soft-play/bristol/chaos-inflatable-park-bristol) lists SEN Chaos sessions, but neither publishes times or prices — and Chaos's open status is unclear. None of the dedicated soft play centres is marked as SEN-friendly on this site beyond those sessions.",
       },
       {
-        question: 'Is there role-play soft play in Bristol?',
+        question: 'Is there a trampoline park in Bristol?',
         answer:
-          "Yes: Pop Up Play Village in Stoke Gifford and Pickle Street on East Street in Bedminster are role-play towns for younger children.",
+          "Yes. [Freedog](/soft-play/bristol/freedog-bristol-soft-play-and-trampolines-bristol) near Bedminster is a trampoline park with a three-storey soft play and a ninja course — open bounce is £17, or £16 booked 12 or more hours ahead. [Chaos Inflatable Park](/soft-play/bristol/chaos-inflatable-park-bristol) in Brislington is a giant inflatable park, but Google flags it as temporarily closed, so check before you go. Jumpin Fun Inflatable Park in Eastville and AirHop in Patchway are not listed on this page yet. Note that [Jump Bristol](/soft-play/bristol/jump) is a soft play centre, not a trampoline park, despite its old description.",
+      },
+      {
+        question: 'What soft play in Bristol is open latest?',
+        answer:
+          "[Mill House Wacky Warehouse](/soft-play/bristol/mill-house-wacky-warehouse-bristol) at Emersons Green stays open latest, until 8pm on Fridays and Saturdays (9am–7pm Monday to Thursday and Sunday). [Noah's Ark Play Centre](/soft-play/bristol/noah-s-ark-play-centre-bristol) is open until 6pm Monday to Saturday. [Freedog](/soft-play/bristol/freedog-bristol-soft-play-and-trampolines-bristol) runs an Adult Bounce until 8pm on Fridays, and its soft play is open until 5.30pm on weekdays and 4pm at weekends. The community cafés close earlier: the two Boing! venues and [Play Patch](/soft-play/bristol/play-patch-community-soft-play) run daytime sessions only and are parties-only at weekends.",
+      },
+      {
+        question: 'Is there soft play near Bristol city centre?',
+        answer:
+          "Yes. [Freedog](/soft-play/bristol/freedog-bristol-soft-play-and-trampolines-bristol) is on Mead Street, near Temple Meads, and [Out There Indoors](/soft-play/bristol/out-there-indoors-bristol) is at the Paintworks, both a short trip from the centre. [Pickle Street](/soft-play/bristol/pickle-street-bristol) is on East Street in Bedminster, just south of the centre. [Noah's Ark Play Centre](/soft-play/bristol/noah-s-ark-play-centre-bristol) is in Brislington, [SPARC](/soft-play/bristol/sparc-st-peter-s-activity-resource-centre-bristol) is in Bishopsworth, and [Play Patch](/soft-play/bristol/play-patch-community-soft-play) is in Lockleaze — all a short drive or bus ride from the centre.",
       },
     ],
   },
