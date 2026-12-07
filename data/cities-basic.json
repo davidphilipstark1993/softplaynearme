@@ -913,5 +913,10 @@
     "slug": "kendal",
     "name": "Kendal",
     "county": "Westmorland and Furness"
+  },
+  {
+    "slug": "dundonald",
+    "name": "Dundonald",
+    "county": "Lisburn and Castlereagh"
   }
 ]

@@ -314,6 +314,11 @@
     "lng": -2.97367,
     "source": "os-names:City"
   },
+  "dundonald": {
+    "lat": 54.58933,
+    "lng": -5.82238,
+    "source": "venue-median"
+  },
   "durham": {
     "lat": 54.77786,
     "lng": -1.58261,
