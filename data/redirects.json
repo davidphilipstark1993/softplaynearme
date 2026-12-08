@@ -8555,6 +8555,21 @@
   "permanent": true
  },
  {
+  "source": "/blog/best-soft-play-in-sheffield",
+  "destination": "/soft-play/sheffield",
+  "permanent": true
+ },
+ {
+  "source": "/blog/best-soft-play-in-edinburgh",
+  "destination": "/soft-play/edinburgh",
+  "permanent": true
+ },
+ {
+  "source": "/blog/best-soft-play-in-glasgow",
+  "destination": "/soft-play/glasgow",
+  "permanent": true
+ },
+ {
   "source": "/soft-play/manchester/wythenshawe-park-play-area-manchester",
   "destination": "/soft-play/manchester",
   "permanent": true

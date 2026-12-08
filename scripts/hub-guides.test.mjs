@@ -114,7 +114,7 @@ test('guide hubs: every guide FAQ renders — no custom question is cut off by t
   ]
   // Regression test for the Dec 2026 bug: kept generics came first and the cap cut off
   // the guide's last 1–2 questions ("open latest", "town centre") on 19 hubs.
-  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend', 'carlisle', 'beverley', 'bournemouth', 'plymouth', 'nuneaton', 'dumfries', 'cannock', 'swansea', 'leeds', 'bridlington', 'tamworth', 'rugby', 'telford', 'guildford', 'yeovil', 'derby', 'southampton', 'york', 'hastings', 'colchester', 'aberdeen', 'cardiff', 'ipswich']) {
+  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend', 'carlisle', 'beverley', 'bournemouth', 'plymouth', 'nuneaton', 'dumfries', 'cannock', 'swansea', 'leeds', 'bridlington', 'tamworth', 'rugby', 'telford', 'guildford', 'yeovil', 'derby', 'southampton', 'york', 'hastings', 'colchester', 'aberdeen', 'cardiff', 'ipswich', 'glasgow', 'sheffield', 'edinburgh', 'belfast']) {
     const g = getHubGuide(city)
     const faqs = composeGuideFaqs(g, generic)
     assert.ok(faqs.length <= MAX_FAQS, `${city}: ${faqs.length}`)
@@ -139,6 +139,9 @@ test('guide hubs: no links to the merged Brighton blog post; Worthing guide no l
   assert.ok(!fs.readFileSync(new URL('../lib/blogPosts.ts', import.meta.url), 'utf8').includes('best-soft-play-in-aberdeen'), 'Aberdeen blog post removed (301s to the city page)')
   assert.ok(!fs.readFileSync(new URL('../lib/blogPosts.ts', import.meta.url), 'utf8').includes('best-soft-play-in-cardiff'), 'Cardiff blog post removed (301s to the city page)')
   assert.ok(!fs.readFileSync(new URL('../lib/blogPosts.ts', import.meta.url), 'utf8').includes('best-soft-play-in-ipswich'), 'Ipswich blog post removed (301s to the city page)')
+  assert.ok(!fs.readFileSync(new URL('../lib/blogPosts.ts', import.meta.url), 'utf8').includes('best-soft-play-in-glasgow'), 'Glasgow blog post removed (301s to the city page)')
+  assert.ok(!fs.readFileSync(new URL('../lib/blogPosts.ts', import.meta.url), 'utf8').includes('best-soft-play-in-sheffield'), 'Sheffield blog post removed (301s to the city page)')
+  assert.ok(!fs.readFileSync(new URL('../lib/blogPosts.ts', import.meta.url), 'utf8').includes('best-soft-play-in-edinburgh'), 'Edinburgh blog post removed (301s to the city page)')
   assert.ok(!JSON.stringify(getHubGuide('worthing')).includes('/soft-play/worthing/flying-fortress'))
   assert.ok(JSON.stringify(getHubGuide('brighton')).includes('Trampoline parks in Brighton'))
 })
@@ -170,7 +173,7 @@ test('guide hubs: every link in a guide goes to a live venue, hub or blog post (
   // Carlisle is not listed for the same reason: its guide links Aztec, Daisy Lane, Whale of a
   // Time, Walby Farm Park and Fusion, added to Neon on 7 Dec 2026 and live (all return 200),
   // but missing from data/generated/venues.json until the next data:rebuild. Restore it then.
-  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend', 'beverley', 'bournemouth', 'plymouth', 'nuneaton', 'dumfries', 'cannock', 'swansea', 'leeds', 'bridlington', 'tamworth', 'rugby', 'telford', 'guildford', 'yeovil', 'derby', 'southampton', 'york', 'hastings', 'colchester', 'aberdeen', 'cardiff', 'ipswich']) {
+  for (const city of ['brighton', 'worthing', 'hull', 'nottingham', 'birmingham', 'liverpool', 'blackpool', 'bristol', 'london', 'newcastle', 'stoke', 'sunderland', 'leicester', 'barnsley', 'bradford', 'huddersfield', 'norwich', 'halifax', 'lincoln', 'bolton', 'crewe', 'dartford', 'northampton', 'southend', 'beverley', 'bournemouth', 'plymouth', 'nuneaton', 'dumfries', 'cannock', 'swansea', 'leeds', 'bridlington', 'tamworth', 'rugby', 'telford', 'guildford', 'yeovil', 'derby', 'southampton', 'york', 'hastings', 'colchester', 'aberdeen', 'cardiff', 'ipswich', 'glasgow', 'sheffield', 'edinburgh', 'belfast']) {
     const g = getHubGuide(city)
     const text = [...g.sections.flatMap((s) => s.paragraphs), ...g.faqs.map((f) => f.answer)].join(' ')
     for (const [, href] of text.matchAll(/\]\((\/[^)]+)\)/g)) {
