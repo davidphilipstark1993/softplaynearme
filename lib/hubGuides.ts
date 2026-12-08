@@ -4179,6 +4179,492 @@ const GUIDES: Record<string, HubGuide> = {
       },
     ],
   },
+  colchester: {
+    // Colchester verified guide, written 8 December 2026. Only 4 of the 19 rows filed
+    // under Colchester in venuesByTown.json are actually in Colchester (CO1-CO6):
+    // AirHop, Go Bananas, Jungle Adventure and Kidz Fun Place. The other 15 rows are
+    // in Chelmsford (AirHop Chelmsford, Mace Playce, Mace Playce City Centre), Braintree
+    // (Crazy Kids, Namco Funscape, Partyman World of Play), Clacton (Amazing Activities,
+    // Clacton Pier, Discovery Bay, Playpalz), Halstead, Manningtree (Craft Nurseries Play
+    // Barn, Manningtree Sports Centre), Tiptree and Sudbury (Rainbow Fun) — named in
+    // their real towns below, never as Colchester venues. towns.json says the hub lists
+    // 11 venues, avg rating 4.1; the export has 19 rows.
+    // Prices verified from own sites 8 December 2026: Go Bananas, AirHop, Kidz Fun Place.
+    // Jungle Adventure's own site is JavaScript-driven and its prices could not be read
+    // directly: its figures below are third-party-reported (kidify.co.uk and Counting to
+    // Ten, Jan 2026, agree and both cite jungleadventure.co.uk/day.htm) and are labelled
+    // as such in the text. Its hours (9.30am-5.30pm daily) are likewise third-party-reported.
+    // Play Den at Clip 'n Climb Colchester (Northern Gateway, CO4 5UP, opened 25 April
+    // 2026) is a real soft play centre MISSING from the data — see [VERIFY] below — so
+    // it is not named in this guide; the guide must be updated once it is added.
+    // Kidz Fun Place is NOT named at its data-row address: its own site puts the soft
+    // play centre at 1 Scheregate, CO2 7AS (phone 01206 615530), while the data row says
+    // Scout Hut, 296 Shrub End Rd, CO3 4RL (phone 01206 615525) — that is its after-school
+    // club setting. Guide uses the own-site address; see [VERIFY].
+    // Go Bananas' own admission page repeats its price block three times with two
+    // different sets: twice at £5.95/£8.95/£11.95 and once at £4.95/£7.95/£10.95 (the
+    // lower set matches third-party listings from Jan 2026, so the higher set is taken
+    // as current). See [VERIFY].
+    // Leisure World Colchester runs tots soft play sessions (ages 1-5, £3.00 on its
+    // ticket portal) but it is a leisure-centre session, not a dedicated centre, and it
+    // is not in the data — see [VERIFY], not named below. Jungle Tumble at Colchester
+    // Zoo is likewise zoo-gated soft play, not named below.
+    // The blog post 'best-soft-play-in-colchester' (lib/blogPosts.ts line 535) exists
+    // and should be removed with a 301 to /soft-play/colchester: it promotes Rainbow Fun
+    // (Sudbury), Mace Playce (Chelmsford) and Partyman World of Play (Braintree) as
+    // Colchester's best, all wrong-town venues.
+    // No Chelmsford hub exists in towns.json, so Chelmsford is named unlinked in the text.
+    verifiedOn: '8 December 2026',
+    contentUpdated: '2026-12-08',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [
+      { slug: 'ipswich', label: 'Ipswich' },
+      { slug: 'harwich', label: 'Harwich' },
+      { slug: 'cambridge', label: 'Cambridge' },
+      { slug: 'norwich', label: 'Norwich' },
+    ],
+    sections: [
+      { heading: 'Soft play in Colchester: where it is', paragraphs: [
+        "Only four of the venues on the Colchester hub page are actually in Colchester itself — the rest are in Chelmsford, Clacton, Braintree and other nearby towns, and are named in their real towns below. The two biggest sit side by side at the Cowdray Centre on Cowdray Avenue (CO1 1BX), just south of the town centre. [AirHop Adventure & Trampoline Park Colchester](/soft-play/colchester/airhop-adventure-trampoline-park) at 21 Mason Road is the city's trampoline park, rated 4.4 from 1,018 Google reviews, with wall-to-wall trampolines, a giant airbag, AR trampolines and an arcade. Next door, [Go Bananas](/soft-play/colchester/go-bananas) at 9 & 10 Mason Road is the dedicated soft play centre for ages 0 to 12, rated 3.9 from 233 Google reviews, with the Tiny Town area for ages 4 and under and the Aztec Adventure frame — including a 6-metre climbing wall — for older children.",
+        "[Jungle Adventure Ltd](/soft-play/colchester/jungle-adventure-ltd) is out at Stanway Retail Park on Peartree Road (CO3 0LE), on the western edge of the city, rated 3.3 from 165 Google reviews. It is a family-run centre with a four-level jungle-themed frame, a toddler jungle for ages 0 to 4, and a role-play village that runs on weekday mornings in term time. [Kidz Fun Place](/soft-play/colchester/kidz-fun-place) is a smaller, childcare-run soft play and party centre at 1 Scheregate (CO2 7AS), south of the town centre, designed for babies, toddlers and preschool children, with a small designated baby area full of press-button toys.",
+        "Venues filed under Colchester that belong elsewhere include AirHop Chelmsford and Mace Playce in Chelmsford, Partyman World of Play and Crazy Kids in Braintree, Discovery Bay at Clacton Pier, and Rainbow Fun in Sudbury. Heading north? See [soft play in Ipswich](/soft-play/ipswich) or [soft play in Harwich](/soft-play/harwich).",
+      ] },
+      { heading: 'Prices: what soft play costs in Colchester', paragraphs: [
+        "The cheapest published child price in Colchester is [Kidz Fun Place](/soft-play/colchester/kidz-fun-place) at £6.00 for a one-hour soft play session, or £10.00 for two hours, with Stay and Play planned sessions at £7.00. It is a weekday-only, session-based centre aimed at babies, toddlers and preschool children, so it suits the youngest visitors rather than a full family day out. Prices below are as published on each venue's own website on 8 December 2026, except where labelled third-party; check before you travel.",
+        "[Go Bananas](/soft-play/colchester/go-bananas) charges 0 to 5 months free, 6 to 11 months £5.95, 1 to 4 years £8.95, 5 to 12 years £11.95, and adults and spectators £3.00. No pre-booking is needed for normal admission, and sessions may be limited to 2 hours when the centre is busy. It is open Monday to Saturday 9.30am to 6.30pm and Sunday 10am to 6pm, with last entry 45 minutes before closing.",
+        "[Jungle Adventure Ltd](/soft-play/colchester/jungle-adventure-ltd) publishes no prices that could be read directly from its own website on 8 December 2026, as the site is JavaScript-driven. Third-party listings that cite its own pricing page (kidify.co.uk and Counting to Ten) agree on under-1s £5.00, ages 1 to 4 £8.99, ages 5 and over £9.99, and adults £3.50, with discounted loyalty membership rates. Its hours are likewise third-party-reported as 9.30am to 5.30pm daily, and visits are booked online in sessions.",
+        "At [AirHop Adventure & Trampoline Park Colchester](/soft-play/colchester/airhop-adventure-trampoline-park), Open Jump is £14.95 per person for 60 minutes and £18.95 for 90 minutes, for ages 4 and over, and booking in advance is recommended. Its Toddler Takeover sessions for ages 1 to 6 are from £9.45 per child including one free adult (£8.95 at peak), and Family Takeover sessions are £11.00. Term-time hours are Monday 10am to 7pm, Tuesday to Thursday 3.30pm to 7pm, Friday 10am to 8pm, Saturday 9am to 8pm and Sunday 9am to 6pm, with longer hours in school and public holidays.",
+      ] },
+      { heading: 'Babies and toddlers', paragraphs: [
+        "[Kidz Fun Place](/soft-play/colchester/kidz-fun-place) is built entirely around the youngest children: its soft play is designed for babies, toddlers and preschool children, with a small designated baby area full of press-button toys and a stay and play facility for meeting other parents. Sessions are £6.00 for one hour or £10.00 for two hours, and it is open Monday to Friday, 8am to 5pm — it does not open at weekends, so plan a weekday visit.",
+        "[Go Bananas](/soft-play/colchester/go-bananas) has Tiny Town, a separate area for ages 4 and under, and charges 6 to 11 months £5.95 and 1 to 4 years £8.95, with under-5-months free. [Jungle Adventure Ltd](/soft-play/colchester/jungle-adventure-ltd) has its own toddler jungle for ages 0 to 4, plus a role-play village open from 9.30am to 2pm on weekdays in term time, and weekday activities such as Hartbeeps and baby ballet.",
+        "[AirHop Adventure & Trampoline Park Colchester](/soft-play/colchester/airhop-adventure-trampoline-park) runs Toddler Takeover sessions for ages 1 to 6, from £9.45 per child including one free adult, with sensory toys, ride-ons and bubble time, and Family Takeover sessions at £11.00 that lower the usual age limit from 4 years to 1 year so the whole family can jump together. Toddler Takeover runs 9am to 10am on the timetable.",
+      ] },
+      { heading: 'Birthday parties', paragraphs: [
+        "[Go Bananas](/soft-play/colchester/go-bananas) is the party specialist in Colchester, with the widest range of published packages. Daytime parties last 2 hours with a hot meal, a dedicated host, a private party room, free adult admission and unlimited squash and water, with a minimum charge for 10 children: the Go Bananas Party is £13.95 per child (ages 2 to 12, maximum 30), the Mini Disco Party £14.95 (ages 3 to 5, maximum 15), the Superstar Dance Party £15.95 (ages 4 to 12, maximum 25), the Neon Glow Party £16.95 (ages 5 to 12, maximum 25) and the Adventure Climber Party £17.95 (ages 6 to 12, maximum 10). Evening exclusive-hire parties include the Ultimate Nerf Battle Party at £24.95 per child and the Adventure Party at a £350 minimum for up to 40 children.",
+        "[AirHop Adventure & Trampoline Park Colchester](/soft-play/colchester/airhop-adventure-trampoline-park) runs five party types: Toddler Takeover parties at £14.45 per person, Essential parties from £16.95 per person, Premium 60 from £19.95, Premium 90 from £22.95 and Ultimate parties from £26.95, all including grip socks, food and drinks, with a dedicated host and party area.",
+        "[Jungle Adventure Ltd](/soft-play/colchester/jungle-adventure-ltd) offers two party packages, Standard and Premium Jungle Play Party, each with a dedicated host and a jungle-themed party room, plus a Fun, Games and Disco add-on — but it does not publish party prices on its website, so ask for a quote. [Kidz Fun Place](/soft-play/colchester/kidz-fun-place) offers three party packages (Fun, Sparkle and Wow) and books one party at a time, giving the birthday child the whole premises for three hours, but it does not publish party prices either, so contact them directly.",
+      ] },
+      { heading: 'SEN-friendly soft play', paragraphs: [
+        "[AirHop Adventure & Trampoline Park Colchester](/soft-play/colchester/airhop-adventure-trampoline-park) is the only Colchester venue with published SEN sessions. Its SEN sessions are quieter, capped sessions with no music, softer lighting and reduced noise, priced at £12.45, and the timetable shows them running on Mondays from 6pm to 7pm. Its Toddler Takeover sessions for ages 1 to 6 are also a calmer, capped alternative.",
+        "No SEN or quiet sessions are published by [Go Bananas](/soft-play/colchester/go-bananas), [Jungle Adventure Ltd](/soft-play/colchester/jungle-adventure-ltd) or [Kidz Fun Place](/soft-play/colchester/kidz-fun-place). Jungle Adventure is listed by one directory as having SEN-friendly provision, but no session times are published, so ask them directly before travelling. If your child needs a quieter visit, term-time weekday mornings are generally the calmest time at all of these venues.",
+      ] },
+      { heading: 'Trampoline parks and older children', paragraphs: [
+        "Colchester has one trampoline park. [AirHop Adventure & Trampoline Park Colchester](/soft-play/colchester/airhop-adventure-trampoline-park) on Mason Road has wall-to-wall trampolines, a giant airbag, AR trampolines and reaction walls, plus an arcade and café. Open Jump is £14.95 per person for 60 minutes and £18.95 for 90 minutes, for ages 4 and over. On Friday and Saturday evenings its After Dark sessions turn the park into a glow-in-the-dark party aimed at teens, and it is open until 8pm on both days.",
+        "The dedicated soft play centres top out young: [Go Bananas](/soft-play/colchester/go-bananas) is for ages 0 to 12, [Jungle Adventure Ltd](/soft-play/colchester/jungle-adventure-ltd) is for under-12s, and [Kidz Fun Place](/soft-play/colchester/kidz-fun-place) is designed for babies, toddlers and preschool children. Go Bananas is the best of the three for older children, with the Aztec Adventure frame, a 6-metre climbing wall and evening party packages for ages up to 17. For children over 12, AirHop is the realistic option in Colchester itself.",
+      ] },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Colchester?',
+        answer:
+          "The cheapest published child price is [Kidz Fun Place](/soft-play/colchester/kidz-fun-place) at £6.00 for a one-hour soft play session, or £10.00 for two hours — but it is weekday-only and aimed at babies, toddlers and preschool children. Next is [Go Bananas](/soft-play/colchester/go-bananas) at £8.95 for ages 1 to 4 and £11.95 for ages 5 to 12, with under-5-months free and adults £3.00. [Jungle Adventure Ltd](/soft-play/colchester/jungle-adventure-ltd) is £8.99 for ages 1 to 4 and £9.99 for ages 5 and over according to third-party listings citing its own pricing page, and under-1s are £5.00. [AirHop Adventure & Trampoline Park Colchester](/soft-play/colchester/airhop-adventure-trampoline-park) is the dearest at £14.95 for a 60-minute Open Jump, though its Toddler Takeover is from £9.45 including one free adult.",
+      },
+      {
+        question: 'Where is the best soft play for toddlers in Colchester?',
+        answer:
+          "[Kidz Fun Place](/soft-play/colchester/kidz-fun-place) is built entirely for babies, toddlers and preschool children, with a dedicated baby area and stay and play sessions at £6.00 for one hour — but it is open Monday to Friday only. [Go Bananas](/soft-play/colchester/go-bananas) has Tiny Town, a separate area for ages 4 and under, at £5.95 for 6 to 11 months and £8.95 for 1 to 4 years. [Jungle Adventure Ltd](/soft-play/colchester/jungle-adventure-ltd) has a toddler jungle for ages 0 to 4 and a role-play village on weekday mornings in term time. [AirHop Adventure & Trampoline Park Colchester](/soft-play/colchester/airhop-adventure-trampoline-park) runs Toddler Takeover sessions for ages 1 to 6 from £9.45 per child including one free adult.",
+      },
+      {
+        question: 'Can I book a birthday party at soft play in Colchester?',
+        answer:
+          "Yes. [Go Bananas](/soft-play/colchester/go-bananas) has the widest choice, with daytime parties from £13.95 per child for ages 2 to 12, including a hot meal, a dedicated host and a private party room, with a minimum of 10 children. [AirHop Adventure & Trampoline Park Colchester](/soft-play/colchester/airhop-adventure-trampoline-park) runs parties from £16.95 per person, with toddler parties at £14.45 per person. [Jungle Adventure Ltd](/soft-play/colchester/jungle-adventure-ltd) offers Standard and Premium Jungle Play parties but does not publish prices, and [Kidz Fun Place](/soft-play/colchester/kidz-fun-place) offers three party packages with exclusive use of the whole premises for three hours, again with no published prices — ask both directly.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Colchester?',
+        answer:
+          "[AirHop Adventure & Trampoline Park Colchester](/soft-play/colchester/airhop-adventure-trampoline-park) is the only Colchester venue with published SEN sessions: quieter, capped sessions with no music, softer lighting and reduced noise, priced at £12.45, running on Mondays from 6pm to 7pm on its timetable. Its Toddler Takeover sessions for ages 1 to 6 are also a calmer, capped alternative. No SEN or quiet sessions are published by Go Bananas, Jungle Adventure or Kidz Fun Place, so ask them directly before travelling, and note that term-time weekday mornings are generally the quietest time to visit.",
+      },
+      {
+        question: 'Is there a trampoline park in Colchester?',
+        answer:
+          "Yes. [AirHop Adventure & Trampoline Park Colchester](/soft-play/colchester/airhop-adventure-trampoline-park) at 21 Mason Road, Cowdray Centre (CO1 1BX), has wall-to-wall trampolines, a giant airbag, AR trampolines and reaction walls, plus an arcade and café. Open Jump is £14.95 per person for 60 minutes and £18.95 for 90 minutes, for ages 4 and over. It is open Monday 10am to 7pm, Tuesday to Thursday 3.30pm to 7pm, Friday 10am to 8pm, Saturday 9am to 8pm and Sunday 9am to 6pm in term time, with longer hours in school holidays. Friday and Saturday evenings run After Dark glow-in-the-dark sessions for teens.",
+      },
+      {
+        question: 'What soft play in Colchester is open latest?',
+        answer:
+          "[AirHop Adventure & Trampoline Park Colchester](/soft-play/colchester/airhop-adventure-trampoline-park) is open latest overall, until 8pm on Fridays and Saturdays in term time. Of the dedicated soft play centres, [Go Bananas](/soft-play/colchester/go-bananas) stays open latest, until 6.30pm Monday to Saturday and 6pm on Sundays, with last entry 45 minutes before closing. [Jungle Adventure Ltd](/soft-play/colchester/jungle-adventure-ltd) closes at 5.30pm daily, and [Kidz Fun Place](/soft-play/colchester/kidz-fun-place) closes at 5pm on weekdays and does not open at weekends.",
+      },
+      {
+        question: 'Is there soft play near Colchester town centre?',
+        answer:
+          "Yes. [Go Bananas](/soft-play/colchester/go-bananas) and [AirHop Adventure & Trampoline Park Colchester](/soft-play/colchester/airhop-adventure-trampoline-park) are both at the Cowdray Centre on Cowdray Avenue (CO1 1BX), just south of the town centre — Go Bananas at 9 & 10 Mason Road and AirHop at 21 Mason Road. [Kidz Fun Place](/soft-play/colchester/kidz-fun-place) is at 1 Scheregate (CO2 7AS), also south of the centre. [Jungle Adventure Ltd](/soft-play/colchester/jungle-adventure-ltd) is further out, at Stanway Retail Park on Peartree Road (CO3 0LE) on the western edge of the city.",
+      },
+    ],
+  },
+  aberdeen: {
+    // Aberdeen verified guide, written 8 December 2026 from each venue's own website.
+    // Data holds 15 rows; towns.json says the hub lists 10 venues (avg rating 4.4).
+    // Only 9 rows are genuine Aberdeen: AirHop, Codona's, Smuggler's Cove, Fuzzy Ed's,
+    // Innoflate, Osmans, The Den & The Glen, Wynford Farm Park, and Queens Links Leisure
+    // Park (a leisure-park complex containing Codona's, not a soft play centre itself).
+    // Named in their real towns, never as Aberdeen venues: BECS Inclusive Soft Play
+    // Centre (Inverurie, AB51 4FS), Hoodles Playbarn (Oldmeldrum, AB51 0BB), Playtown
+    // Inverurie (AB51 3XQ) and Skyline Trampoline Park (Inverurie, AB51 5QW) — all AB51.
+    // BECS is the area's inclusive/SEN specialist (4.9 from 33 reviews) and is named
+    // below only as the Inverurie option for SEN families.
+    // NOT named: Daisy Play Softplay — a mobile soft play hire business (ball pits and
+    // slides for weddings and events), not a fixed centre, and its August 2026 posts say
+    // the business may be up for sale. The Wee Gym — THE WEE GYM LTD (SC736918) is
+    // dissolved and no evidence was found that its planned Union Street centre ever opened.
+    // Prices verified from own sites 8 December 2026: Fuzzy Ed's, The Den & The Glen,
+    // AirHop, Innoflate. Smuggler's Cove publishes no standalone entry price on its own
+    // site in fetchable text — its £5–£7 height-based prices below are from Kidify, a
+    // third-party listing sourced from codonad.com/info, and are labelled as such.
+    // Wynford Farm Park publishes no entry price on its own site as fetched 8 December
+    // 2026 (its pricing page shows no figures; tickets go through a booking widget), and
+    // third-party figures conflict (£6.45 / £9.95 / £13.95), so no Wynford price is given.
+    // Osmans publishes no entry price on its own site; the £3 weekday / £5 weekend
+    // figure below is user-reported on a third-party site, labelled as such.
+    // Fuzzy Ed's is rated only 3.5 from 2 Google reviews — thin evidence, noted in text.
+    // Innoflate hours conflict between its own pages (FAQ says Friday 1pm–8pm, sessions
+    // page says Friday 1pm–6pm); the guide uses the FAQ hours and flags it [VERIFY].
+    // Osmans hours conflict (own social pages say daily 10am–6pm; a third-party listing
+    // says closed Monday–Tuesday); the guide uses the own-site figure and flags it.
+    // The blog post 'best-soft-play-in-aberdeen' exists (lib/blogPosts.ts:986) and names
+    // BECS of Inverurie as the best-reviewed venue — remove it with a 301 to
+    // /soft-play/aberdeen.
+    verifiedOn: '8 December 2026',
+    contentUpdated: '2026-12-08',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [
+      { slug: 'dundee', label: 'Dundee' },
+      { slug: 'perth', label: 'Perth' },
+      { slug: 'inverness', label: 'Inverness' },
+      { slug: 'edinburgh', label: 'Edinburgh' },
+    ],
+    sections: [
+      { heading: 'Soft play in Aberdeen: where it is', paragraphs: [
+        "Aberdeen's soft play is split between the beach, the city centre and the outskirts, and the beach is where most of it sits. [Codona's](/soft-play/aberdeen/codona-s-aberdeen) on Beach Boulevard (AB24 5ED) is the big seafront amusement park, rated 4.0 from 3,173 Google reviews, and inside it [Smuggler's Cove](/soft-play/aberdeen/smuggler-s-cove-aberdeen), rated 4.1 from 126 reviews, is the award-winning indoor and outdoor adventure play area with huge soft play, slides, bridges and ropes, a dedicated 'Little Nippers' toddler area and a 'Smugglers Street' role-play village with a shop, vets, cinema, pizza restaurant, fire station and Starbucks cafe. Next door on the Esplanade is [Innoflate Aberdeen](/soft-play/aberdeen/innoflate) at 1A Beach Esplanade (AB24 5NS), Scotland's first indoor inflatable theme park, rated 4.1 from 366 reviews. Both sit within [Queens Links Leisure Park](/soft-play/aberdeen/queens-links-leisure-park-aberdeen) on Links Road (AB24 5EN), rated 4.2 from 3,344 reviews — a leisure park of cinema, bowling, restaurants and rides rather than a soft play centre itself, open 9am to 11pm daily.",
+        "The cheapest dedicated soft play in the city is [Fuzzy Ed's Funhouse Aberdeen](/soft-play/aberdeen/fuzzy-ed-s-funhouse) at Toby Carvery Cocket Hat on North Anderson Drive (AB15 6DW), in the west end. It is a soft play kingdom with ball pits, climbing walls and slides for ages 0 to 12, with an under-5s area and a baby area, open 11am to 7pm every day. It is rated only 3.5, but from just 2 Google reviews, so treat that score with caution. In the city centre itself, [Osmans](/soft-play/aberdeen/osmans) at 262 George Street (AB25 1HN), rated 4.6 from 99 reviews, is a Turkish cafe with a giant soft play and role-play area for children up to 8, plus ceramics painting and a UV neon paint splatter room, and messy play mornings on Mondays and Thursdays.",
+        "Out of the centre, [The Den & The Glen](/soft-play/aberdeen/the-den-the-glen-aberdeen) on South Deeside Road, Maryculter (AB12 5FT), rated 4.4 from 1,106 reviews, pairs an indoor soft play den with the Glen, 28 acres of outdoor storybook trails — pay for the Glen and entry to the Den is free. It is open 9.30am to 5.30pm, seven days a week, with last entry at 4pm and no booking needed. [Wynford Farm Park](/soft-play/aberdeen/wynford-farm-park-aberdeen) at Kingswells (AB15 8RQ), rated 4.5 from 1,304 reviews, is the north-east's biggest all-weather family day out: farm animals, an indoor PlayBarn with a huge soft play frame, ball pit and under-3s area, and an indoor role-play village. It is open Wednesday to Sunday, 10am to 5pm in term time, and seven days a week in school holidays — book online, as it regularly sells out. South of the city, [AirHop Adventure & Trampoline Park Aberdeen](/soft-play/aberdeen/airhop-adventure-trampoline-park) on Craigshaw Road, West Tullos (AB12 3AP), rated 4.5 from 889 reviews, is the trampoline park with its own soft play for ages 6 and under. Heading south? See [soft play in Dundee](/soft-play/dundee).",
+      ] },
+      { heading: 'Prices: what soft play costs in Aberdeen', paragraphs: [
+        "The cheapest soft play in Aberdeen is [Fuzzy Ed's Funhouse Aberdeen](/soft-play/aberdeen/fuzzy-ed-s-funhouse) at Toby Carvery Cocket Hat, from £4.95 per child for ages 0 to 12, open 11am to 7pm daily. Prices below are as published on each venue's own website on 8 December 2026, except where labelled third-party; check before you travel.",
+        "[The Den & The Glen](/soft-play/aberdeen/the-den-the-glen-aberdeen) charges £6.45 for ages 1 to 14 in the Den, with 6 to 11 month olds at £2, under-6-month-olds free and adults free. The Glen charges the same for children, but adults pay £6.45 too — and paying for the Glen gets you free entry to the Den. There is no booking: just turn up before the 4pm last entry.",
+        "[Smuggler's Cove](/soft-play/aberdeen/smuggler-s-cove-aberdeen) does not publish a standalone entry price on its own website in fetchable text. A third-party listing (Kidify, sourced from Codona's own prices page) gives height-based prices for unlimited play: under 30 inches, £5 off-peak and £6 at peak; over 30 inches, £6 off-peak and £7 at peak, with off-peak Monday to Thursday 10am to 5pm and Friday 10am to 3pm, and peak Friday 3pm to Sunday 6pm plus school holidays. Children under 9 months go free with a paying older sibling. No booking is required, and it is open Monday to Friday 10am to 5pm and Saturday and Sunday 10am to 6pm. Codona's also sells an Indoor Fully Loaded deal at £24.99 per person online (£29.99 at the venue) covering bowling, Congo indoor golf, two goes at Smuggler's Cove, laser tag or karting, and food.",
+        "[AirHop Adventure & Trampoline Park Aberdeen](/soft-play/aberdeen/airhop-adventure-trampoline-park) charges £5.95 per person for a 60-minute soft play session for ages 6 and under, with adults free to supervise. Its Open Jump sessions for ages 4 and over start at £15.45 for 60 minutes, £19.45 for 90 minutes and £21.45 for 120 minutes, and Family Takeover sessions (ages 1 and over) start at £9.60 for ages 1 to 3 with one adult and one child. [Innoflate Aberdeen](/soft-play/aberdeen/innoflate) is the priciest per visit: Open Bounce is £14.95 for 60 minutes or £17.95 for 90 minutes, with one supervising adult free for children aged 0 to 5, and bounce socks cost £2.75. Its toddler-only Innotots hour is £9.95 including a supervising adult, and its Relaxed ASN session is £9.95. [Osmans](/soft-play/aberdeen/osmans) publishes no entry price on its own website; user reports on a third-party site put soft play at £3 on weekdays and £5 at weekends — ask them directly before you go. [Wynford Farm Park](/soft-play/aberdeen/wynford-farm-park-aberdeen) also publishes no entry price on its own site as fetched on 8 December 2026, and third-party figures disagree, so no price is given here — check its booking page before travelling.",
+      ] },
+      { heading: 'Babies and toddlers', paragraphs: [
+        "[AirHop Adventure & Trampoline Park Aberdeen](/soft-play/aberdeen/airhop-adventure-trampoline-park) is the best set up for the very youngest: its soft play is for ages 6 and under at £5.95 for 60 minutes, its Toddler Takeover sessions are for ages 1 to 6 with sensory toys, ride-ons and bubble time, and Family Takeover lowers the age limit to 1 year so the whole family can bounce together. [Innoflate Aberdeen](/soft-play/aberdeen/innoflate) runs Innotots for children up to 5 on Saturdays and Sundays from 9.30am to 10.30am, at £9.95 including a supervising adult.",
+        "[Smuggler's Cove](/soft-play/aberdeen/smuggler-s-cove-aberdeen) has Little Nippers, a dedicated toddler area with a 42-inch maximum height, inside the main cove, plus the Smugglers Street role-play village. [Fuzzy Ed's Funhouse Aberdeen](/soft-play/aberdeen/fuzzy-ed-s-funhouse) has an under-5s area and a baby area for ages 0 to 4, within a frame for ages 0 to 12. [Osmans](/soft-play/aberdeen/osmans) suits younger children too: its soft play is for children up to 8, and it runs messy play mornings on Mondays and Thursdays. [The Den & The Glen](/soft-play/aberdeen/the-den-the-glen-aberdeen) is the cheapest option for babies — under-6-month-olds go free and 6 to 11 month olds pay £2 — and [Wynford Farm Park](/soft-play/aberdeen/wynford-farm-park-aberdeen) has a dedicated under-3s area in its PlayBarn plus an indoor role-play village.",
+      ] },
+      { heading: 'Birthday parties', paragraphs: [
+        "[The Den & The Glen](/soft-play/aberdeen/the-den-the-glen-aberdeen) publishes the clearest party deal in the city: £13.99 per child, minimum 15 and maximum 30 children, for two hours — 1 hour 15 minutes in the Den and 45 minutes in the party room — with unlimited access to the Glen, and a £100 non-refundable deposit. Book by phone on 01224 732941, as it does not take party bookings through its website. [Innoflate Aberdeen](/soft-play/aberdeen/innoflate) offers a Mega Bounce party at £22 per guest with a minimum of 10 people, for ages 16 and under, and an Innotots party at £17.95 per guest with a minimum of 10, for under-5s.",
+        "[Fuzzy Ed's Funhouse Aberdeen](/soft-play/aberdeen/fuzzy-ed-s-funhouse) hosts parties with a minimum of 12 children (16 for a private party) and a £5 deposit per child, but it publishes no party price on the Toby Carvery website — its Facebook page lists the party package at £11.95 per child, so confirm that before booking. [AirHop Adventure & Trampoline Park Aberdeen](/soft-play/aberdeen/airhop-adventure-trampoline-park) offers soft play and Toddler Takeover birthday parties for its youngest visitors, with prices on enquiry by email. [Codona's](/soft-play/aberdeen/codona-s-aberdeen) offers Smugglers Cove parties across four dedicated play areas, plus bowling, laser tag and adventure golf parties, but publishes no party prices — ask for a quote. [Osmans](/soft-play/aberdeen/osmans) hosts birthday parties and [Wynford Farm Park](/soft-play/aberdeen/wynford-farm-park-aberdeen) takes party enquiries by email, but neither publishes party prices, so contact them directly.",
+      ] },
+      { heading: 'SEN-friendly soft play', paragraphs: [
+        "Two Aberdeen venues run bookable quiet sessions that are worth knowing about. [AirHop Adventure & Trampoline Park Aberdeen](/soft-play/aberdeen/airhop-adventure-trampoline-park) runs SEN sessions on Mondays from 6pm to 7pm, with reduced capacity, no music and reduced lighting. [Innoflate Aberdeen](/soft-play/aberdeen/innoflate) runs Relaxed ASN sessions at £9.95 per person, with carer admission listed on its price list — check its sessions page for the next date, as they do not run weekly.",
+        "The area's SEN specialist is not in Aberdeen itself: BECS Inclusive Soft Play Centre in Inverurie, about 16 miles north-west, is rated 4.9 from 33 reviews and is described by visitors as a lovely, quiet, stimulating atmosphere with lots of areas to explore. None of the dedicated Aberdeen soft play centres — Fuzzy Ed's, Smuggler's Cove, Osmans or The Den & The Glen — advertise SEN sessions on their own websites, so ask them directly about quiet times before travelling. Term-time weekday mornings are generally the calmest time at all of these venues.",
+      ] },
+      { heading: 'Trampoline parks and older children', paragraphs: [
+        "Aberdeen has two trampoline parks, and they are the best options in the city for older children. [AirHop Adventure & Trampoline Park Aberdeen](/soft-play/aberdeen/airhop-adventure-trampoline-park) on Craigshaw Road (AB12 3AP) has wall-to-wall trampolines, a giant airbag, Clip 'n Climb, Aerostrike and dodgeball, with Open Jump for ages 4 and over from £15.45 for 60 minutes. Its After Dark sessions on Fridays and Saturdays, £19.45 for two hours for ages 4 and over, turn the park into a glow-in-the-dark party. It is open Friday 10am to 8pm, Saturday 9am to 8pm and Sunday 9am to 5pm in term time, but only 3.30pm to 6.30pm on Tuesday to Thursday afternoons, so check the timetable before setting off.",
+        "[Innoflate Aberdeen](/soft-play/aberdeen/innoflate) on Beach Esplanade is Scotland's first indoor inflatable theme park, with giant inflatable slides, obstacle and bish-bash courses and running walls. Open Bounce is £14.95 for 60 minutes or £17.95 for 90 minutes, Disco Night runs Fridays 6pm to 7.30pm at £14.95, and Nerf Wars runs Saturdays 6pm to 7.30pm at £14.95 for ages 6 and over. In term time it is closed on Tuesdays and Wednesdays, open Monday and Thursday 3pm to 7pm, Friday 1pm to 8pm, Saturday 9.30am to 8pm and Sunday 9.30am to 6pm.",
+        "The dedicated soft play centres top out young: Fuzzy Ed's is for ages 0 to 12, Smuggler's Cove has a 58-inch maximum height, Osmans is for children up to 8, and The Den welcomes ages 1 to 14. For children over 12, AirHop and Innoflate are the realistic options, alongside laser tag (ages 6 and over) and gel blaster (ages 8 and over) at Codona's, and the go-karts there for anyone over 54 inches tall.",
+      ] },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Aberdeen?',
+        answer:
+          "The cheapest is [Fuzzy Ed's Funhouse Aberdeen](/soft-play/aberdeen/fuzzy-ed-s-funhouse) at Toby Carvery Cocket Hat, from £4.95 per child for ages 0 to 12. Next is [AirHop Adventure & Trampoline Park Aberdeen](/soft-play/aberdeen/airhop-adventure-trampoline-park), at £5.95 per person for a 60-minute soft play session for ages 6 and under, with adults free to supervise. [The Den & The Glen](/soft-play/aberdeen/the-den-the-glen-aberdeen) charges £6.45 for ages 1 to 14, with under-6-month-olds free and 6 to 11 month olds at £2. [Smuggler's Cove](/soft-play/aberdeen/smuggler-s-cove-aberdeen) is £5 to £7 by height according to a third-party listing, as Codona's publishes no standalone price on its own site. [Osmans](/soft-play/aberdeen/osmans) and [Wynford Farm Park](/soft-play/aberdeen/wynford-farm-park-aberdeen) publish no entry price, so ask them directly.",
+      },
+      {
+        question: 'Where is the best soft play for toddlers in Aberdeen?',
+        answer:
+          "[AirHop Adventure & Trampoline Park Aberdeen](/soft-play/aberdeen/airhop-adventure-trampoline-park) is best set up for toddlers: soft play for ages 6 and under at £5.95 for 60 minutes, Toddler Takeover sessions for ages 1 to 6, and Family Takeover from age 1. [Innoflate Aberdeen](/soft-play/aberdeen/innoflate) runs Innotots for under-5s on Saturday and Sunday mornings at £9.95 including a supervising adult. [Smuggler's Cove](/soft-play/aberdeen/smuggler-s-cove-aberdeen) has a dedicated Little Nippers toddler area, [Fuzzy Ed's Funhouse Aberdeen](/soft-play/aberdeen/fuzzy-ed-s-funhouse) has an under-5s area and a baby area for ages 0 to 4, and [Wynford Farm Park](/soft-play/aberdeen/wynford-farm-park-aberdeen) has an under-3s area in its PlayBarn.",
+      },
+      {
+        question: 'Can I book a birthday party at soft play in Aberdeen?',
+        answer:
+          "Yes. [The Den & The Glen](/soft-play/aberdeen/the-den-the-glen-aberdeen) charges £13.99 per child, minimum 15 and maximum 30 children, for two hours with unlimited access to the Glen, with a £100 deposit — book by phone. [Innoflate Aberdeen](/soft-play/aberdeen/innoflate) offers a Mega Bounce party at £22 per guest (minimum 10) and an Innotots party at £17.95 per guest (minimum 10). [Fuzzy Ed's Funhouse Aberdeen](/soft-play/aberdeen/fuzzy-ed-s-funhouse) needs a minimum of 12 children; its Facebook page lists £11.95 per child, but the Toby Carvery site publishes no party price. [AirHop Adventure & Trampoline Park Aberdeen](/soft-play/aberdeen/airhop-adventure-trampoline-park), [Codona's](/soft-play/aberdeen/codona-s-aberdeen), [Osmans](/soft-play/aberdeen/osmans) and [Wynford Farm Park](/soft-play/aberdeen/wynford-farm-park-aberdeen) all host parties — ask them directly for prices.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Aberdeen?',
+        answer:
+          "Yes, at the trampoline parks. [AirHop Adventure & Trampoline Park Aberdeen](/soft-play/aberdeen/airhop-adventure-trampoline-park) runs SEN sessions on Mondays from 6pm to 7pm, with reduced capacity, no music and reduced lighting. [Innoflate Aberdeen](/soft-play/aberdeen/innoflate) runs Relaxed ASN sessions at £9.95 per person. The area's SEN specialist is BECS Inclusive Soft Play Centre in Inverurie, rated 4.9 from 33 reviews, described by visitors as a lovely, quiet, stimulating atmosphere. None of the dedicated Aberdeen soft play centres advertise SEN sessions, so ask them directly about quiet times.",
+      },
+      {
+        question: 'Is there a trampoline park in Aberdeen?',
+        answer:
+          "Yes, two. [AirHop Adventure & Trampoline Park Aberdeen](/soft-play/aberdeen/airhop-adventure-trampoline-park) on Craigshaw Road (AB12 3AP) has wall-to-wall trampolines, a giant airbag, Clip 'n Climb and dodgeball, with Open Jump for ages 4 and over from £15.45 for 60 minutes, and After Dark sessions on Fridays and Saturdays at £19.45 for two hours. [Innoflate Aberdeen](/soft-play/aberdeen/innoflate) on Beach Esplanade (AB24 5NS) is an indoor inflatable theme park with giant slides and obstacle courses, at £14.95 for 60 minutes or £17.95 for 90 minutes, plus Disco Night on Fridays and Nerf Wars on Saturdays.",
+      },
+      {
+        question: 'What soft play in Aberdeen is open latest?',
+        answer:
+          "[AirHop Adventure & Trampoline Park Aberdeen](/soft-play/aberdeen/airhop-adventure-trampoline-park) and [Innoflate Aberdeen](/soft-play/aberdeen/innoflate) stay open latest, both until 8pm on Fridays and Saturdays. Of the dedicated soft play centres, [Fuzzy Ed's Funhouse Aberdeen](/soft-play/aberdeen/fuzzy-ed-s-funhouse) is open latest, until 7pm every day. [Smuggler's Cove](/soft-play/aberdeen/smuggler-s-cove-aberdeen) closes at 6pm at weekends and 5pm on weekdays, [The Den & The Glen](/soft-play/aberdeen/the-den-the-glen-aberdeen) closes at 5.30pm with last entry at 4pm, and [Osmans](/soft-play/aberdeen/osmans) closes at 6pm.",
+      },
+      {
+        question: 'Is there soft play near Aberdeen city centre?',
+        answer:
+          "Yes. [Osmans](/soft-play/aberdeen/osmans) at 262 George Street (AB25 1HN) is in the city centre itself, by the Bon Accord centre, and is the closest soft play to Union Street. The beach venues — [Smuggler's Cove](/soft-play/aberdeen/smuggler-s-cove-aberdeen), [Innoflate Aberdeen](/soft-play/aberdeen/innoflate) and [Codona's](/soft-play/aberdeen/codona-s-aberdeen) — are a short drive east of the centre on Beach Boulevard and the Esplanade. [Fuzzy Ed's Funhouse Aberdeen](/soft-play/aberdeen/fuzzy-ed-s-funhouse) is west on North Anderson Drive, [The Den & The Glen](/soft-play/aberdeen/the-den-the-glen-aberdeen) is south-west at Maryculter, and [Wynford Farm Park](/soft-play/aberdeen/wynford-farm-park-aberdeen) is west at Kingswells.",
+      },
+    ],
+  },
+  cardiff: {
+    // Cardiff verified guide, rewritten 8 December 2026. Prices verified from each venue's
+    // own website on 8 December 2026 unless labelled third-party.
+    // Cardiff proper is CF3-CF5, CF10-CF11, CF14-CF15, CF23-CF24: only 14 of the 57 rows in
+    // venuesByTown.json are Cardiff-proper (13 true Cardiff venues plus Tenpin Nantgarw, which
+    // is bowling in Nantgarw, not Cardiff). The other 43 rows are Newport (NP), Cwmbran (NP44),
+    // Bridgend (CF31/CF35), Caerphilly (CF83), Barry (CF62), Penarth (CF64), Merthyr Tydfil
+    // (CF48), Pontypridd (CF38), Rhondda (CF40/CF42), Cowbridge (CF71), Pontyclun (CF72),
+    // Bargoed/Ystrad Mynach (CF82), Mountain Ash (CF45), Nelson (CF46) and Usk (NP15) — they
+    // are named below in their real towns, never as Cardiff venues. The pollution comes from
+    // the DATA_GUIDES rule allowing /^CF\d/ (plus NP rows); this written guide replaces it.
+    // towns.json says 44 live venues but the export has 57 rows — see [VERIFY].
+    // Fun HQ Cardiff is NOT presented as a going concern: its own site announces it closes
+    // for the final time on Sunday 3 January 2027, with a new concept in a new location for
+    // 2027. Its row should be retired after that date.
+    // NOT named as live venues: Penylan Soft Play, Eastern Leisure Centre, Infinity Trampoline
+    // Park, FunParx Cardiff and Cefn Mably Farm Park are all real, open Cardiff venues MISSING
+    // from the data — they are described in the text (unlinked) and listed [VERIFY] for the
+    // database job. Jazzy Jungle, Llandaff (Memorial Hall, High Street, CF5 2DZ) is NOT named:
+    // its listings are stale, it has no working website, and its status could not be confirmed.
+    // Splott Play Centre IS named: it is a council-run play scheme for ages 5 to 14 with
+    // registration required, not a walk-in soft play. Tenpin Cardiff Nantgarw IS named once as
+    // bowling in Nantgarw, not a Cardiff soft play.
+    // Prices verified from own sites 8 December 2026: Mambo, Ants Inya Pants, Zone Play,
+    // Parc Play, Tee-Rex, Tyfu, Pentwyn Toddlers' World, Penylan, Eastern Leisure Centre,
+    // Infinity, Fun HQ parties, Funtastic (Caerphilly), Role Play Hood (Ystrad Mynach),
+    // Role Up Play Village (Pontyclun), Little Kingdom (Newport), Penarth Leisure Centre.
+    // Jump Cardiff publishes NO entry prices on its own site (booking only) — stated plainly
+    // below; the £10.50 figure in third-party guides is NOT used as a published price.
+    // Coffee Central publishes no entry price and has no own website (Facebook only) — stated
+    // plainly; its summer 2026 half-price post (£1.25 under-1 / £2.50 over-1) expired 31 August
+    // 2026 and is NOT used as a price. FunParx publishes no ticket prices on its own site.
+    // Cefn Mably's own pricing page shows no ticket prices in its crawl and third-party figures
+    // conflict (£8.91/£11 per person vs from £4.50) — no price is stated for it.
+    // [VERIFY] Tyfu Play Cafe: its homepage shows weekday £6.45/£7.45/£9.45 and weekend
+    // £7.45/£8.45/£10.45, but its /play page shows lower figures (£5.95/£6.95/£8.95 weekday).
+    // Guide uses the homepage figures. [VERIFY] Little Kingdom (Newport): its prices page says
+    // £7.45 adult & child weekday unlimited and £9.45 weekends, but its plan-your-visit page
+    // shows £4.95 per child + £2.50 per adult per 2-hour session. Guide uses the prices page.
+    // [VERIFY] Penarth Leisure Centre soft play session: English day-prices page says £2.70,
+    // Welsh page says £2.20. Guide uses £2.70. [VERIFY] Mambo Sunday hours: own contact page
+    // says 9.30am-6pm, third-party listings say 10am-6pm. Guide uses the own site.
+    // [VERIFY] Tee-Rex Sunday close: main page says weekends close 3pm, its FAQ says 3.30pm.
+    // Guide uses the main page. [VERIFY] Postcode conflicts: Penarth data CF64 1JG vs own site
+    // CF64 2NS; Llanishen data CF14 5FN vs Better CF14 5EB; Western data CF5 5EX vs Better
+    // CF5 5HJ; FunParx own site CF11 8EY vs CF11 8AQ elsewhere; Play Yard CF42 6DL vs CF42 6EP
+    // on Valleys Kids; Role Up CF72 9FQ vs CF72 9DX in one listing.
+    // Mambo is listed as SEN-friendly in our directory but its own site publishes no SEN
+    // session times — the guide says to ask them directly. Data flags are unreliable here
+    // (e.g. parties: false on venues that publish party prices; toddlerArea: false on Mambo,
+    // which has locked toddler and baby areas), so the guide follows own-site evidence only.
+    // Blog post 'best-soft-play-in-cardiff' EXISTS in lib/blogPosts.ts line 459 (published
+    // 18 Feb 2026, updated 24 Oct 2026) — it should be REMOVED with a 301 to /soft-play/cardiff:
+    // its top five venues are all outside Cardiff (Role Play Hood in Ystrad Mynach, Sama Play
+    // Cafe in Newport, Little Dinos in Usk, The Role Up Play Village in Pontyclun, Egni in
+    // Pengam/Blackwood), so its "best in Cardiff" ranking is built on the same wrong-town
+    // filings. Precedent: Hull, Leeds, York, Hastings and Swansea blog posts were removed
+    // with 301s when their verified guides landed.
+    // nearbyHubs kept as Swansea and Bristol (both exist as hubs); DATA_GUIDES already lists
+    // them for Cardiff.
+    verifiedOn: '8 December 2026',
+    contentUpdated: '2026-12-08',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [{ slug: 'swansea', label: 'Swansea' }, { slug: 'bristol', label: 'Bristol' }],
+    sections: [
+      { heading: 'Soft play in Cardiff: where it is', paragraphs: [
+        "Cardiff has two big dedicated soft play centres and a string of smaller ones, spread from Llanishen in the north to Cardiff Bay in the south and St Mellons in the east. The biggest is [Mambo Play Centre Cardiff](/soft-play/cardiff/mambo-play-centre-cardiff) on Ocean Way (CF24 5PG), rated 4.3 from 1,797 Google reviews, with a four-storey play frame, go-karts and an arcade, plus separate toddler and baby areas behind electronically locked gates. The other large centre is [Jump Cardiff](/soft-play/cardiff/jump-cardiff) at Parc Ty Glas, Llanishen (CF14 5DU), rated 4.0 from 867 reviews — at 27,000 sq ft it describes itself as the UK's largest dedicated indoor soft play centre, with a separate baby and toddler area, inflatables and an indoor football pitch. Jump runs bookable timed sessions only, so check its booking page before you travel.",
+        "East of the centre, [Ants Inya Pants](/soft-play/cardiff/ants-inya-pants) on Rhymney River Bridge Road, off Newport Road (CF23 9AF), rated 4.2 from 263 reviews, is a smaller centre with no peak pricing and no charge for grown-ups. South of the centre, [Zone Play Cardiff](/soft-play/cardiff/zone-play-cardiff) at Unit 5, Stadium Close, off Penarth Road (CF11 8TS), rated 4.2 from 362 reviews, is a walk-in centre for babies, toddlers and children up to 11, with a dedicated baby area, free parking and a cafe. [Parc Play Ltd](/soft-play/cardiff/parc-play-ltd) at Curran Embankment, Grangetown (CF10 5DX), rated 4.3 from 494 reviews, is Cardiff's only all-weather adventure playground, with indoor and outdoor play for ages up to 12. [Coffee Central](/soft-play/cardiff/coffee-central) at Beignon Close, inside Splash Central (CF24 5HF), rated 3.7 from 29 reviews, is a cafe with a small soft play upstairs for under-4s.",
+        "North Cardiff has the play cafes: [Tyfu Play Cafe](/soft-play/cardiff/tyfu-play-cafe) at 42a Merthyr Road, Whitchurch (CF14 1DJ), rated 4.8 from 28 reviews, is a two-floor role-play village and soft play with an adventure castle, running bookable sessions. In the east, [Tee-Rex Soft Play](/soft-play/cardiff/tee-rex-soft-play) at Began Road, Old St Mellons (CF3 6XJ), rated 3.6 from 34 reviews, is a dinosaur-themed soft play for ages 0 to 6 with role-play rooms, next to adventure golf. [Fun HQ Cardiff](/soft-play/cardiff/fun-hq-cardiff) at Olympian Drive, Cardiff Bay (CF11 0JS), rated 3.6 from 222 reviews, has a three-floor Active Play Zone for ages 11 and under plus a Clip 'n Climb arena — but it closes for the final time on Sunday 3 January 2027, so do not plan a visit after that date. The leisure centres offer sessions rather than full centres: [Pentwyn Leisure Centre](/soft-play/cardiff/pentwyn-leisure-centre) (CF23 7EZ) runs Toddlers' World on Fridays only, [Llanishen Leisure Centre](/soft-play/cardiff/llanishen-leisure-centre-cardiff) (CF14 5FN) has holiday-only softplay inflatables for under-5s, and [Western Leisure Centre](/soft-play/cardiff/western-leisure-centre-cardiff) (CF5 5EX) has inflatable obstacle courses for older children rather than soft play. [Splott Play centre](/soft-play/cardiff/splott-play-centre) on Muirton Road (CF24 2SJ) is a council-run play centre with registered play schemes for ages 5 to 14, not a walk-in soft play. Heading west? See [soft play in Swansea](/soft-play/swansea); heading east, [soft play in Bristol](/soft-play/bristol).",
+        "Two Cardiff venues worth knowing about are not on this page yet. Penylan Soft Play at Penylan Library and Community Centre on Penylan Road (CF23 5HW) is Better's brand-new three-level soft play for ages 10 and under, with a dedicated under-2s area. Eastern Leisure Centre on Llanrumney Avenue (CF3 4DN) has a pirate-themed multi-level soft play with a dedicated under-2s area. Both publish prices — see below — and should appear here once they are added to the directory. The same applies to FunParx Cardiff on Hadfield Road (CF11 8EY), a large family entertainment park with a multi-storey soft play for under-9s and an under-3s area, and Cefn Mably Farm Park (CF3 6LP) in St Mellons, a farm park with a large indoor soft play in three zones for babies, toddlers and older children.",
+      ] },
+      { heading: 'Prices: what soft play costs in Cardiff', paragraphs: [
+        "The cheapest soft play in Cardiff for a child aged 2 or over on a weekday is [Zone Play Cardiff](/soft-play/cardiff/zone-play-cardiff) at £5.50 (under-2s £3), rising to £8.50 at weekends (under-2s £4). [Ants Inya Pants](/soft-play/cardiff/ants-inya-pants) is the cheapest at weekends: a flat £6.95 for over-1s every day, with no peak pricing, under-1s free with a paying sibling and adults always free. [Parc Play Ltd](/soft-play/cardiff/parc-play-ltd) charges £6.50 for ages 1 to 3 and £8.50 for ages 4 to 12 on term-time weekdays (adults £2, under-1s £2.50, free with an older sibling), rising to £7.65 and £10 at weekends and in holidays (adults £2.35, under-1s £2.95), with a £2.50 booking fee on weekday bookings. Prices below are as published on each venue's own website on 8 December 2026; check before you travel.",
+        "[Mambo Play Centre Cardiff](/soft-play/cardiff/mambo-play-centre-cardiff) charges, in term time on weekdays, £3.99 for under-1s, £6.99 for 1 year olds and £7.99 for ages 2 to 12, with adults at £1.99 and under-6-month-olds free with a paying sibling. At weekends and in school holidays it is £4.99 for under-1s, £7.99 for 1 year olds and £12.99 for ages 2 to 12, with adults still £1.99. Its after-school meal deal — entry, a hot meal and a drink — is £9.99 in term time from 3pm. No booking is required, and a two-hour limit may apply when it is busy. [Tee-Rex Soft Play](/soft-play/cardiff/tee-rex-soft-play) charges £7.50 on weekdays and £8 at weekends, with under-1s at £3.50 and adults free. [Tyfu Play Cafe](/soft-play/cardiff/tyfu-play-cafe) charges, on weekdays, £6.45 for babies under 1, £7.45 for toddlers aged 1 to 2 and £9.45 for children aged 2 to 8, with additional adults at £3.50; at weekends it is £7.45, £8.45 and £10.45. Its own /play page shows lower figures, so confirm the price when you book — sessions are booked online in advance.",
+        "[Jump Cardiff](/soft-play/cardiff/jump-cardiff) publishes no entry prices on its own website — sessions are sold through its booking page, so check there before you go. [Coffee Central](/soft-play/cardiff/coffee-central) also publishes no entry price and has no own website, so ask them directly. [Fun HQ Cardiff](/soft-play/cardiff/fun-hq-cardiff) does not publish a clear Active Play Zone price list on its own site (third-party guides quote £2 for toddlers and £5 for children aged 4 to 12), and it closes on 3 January 2027 in any case. The leisure-centre sessions are the cheapest options of all, but they are limited: [Pentwyn Leisure Centre](/soft-play/cardiff/pentwyn-leisure-centre) Toddlers' World is £4.10 per toddler and £3.10 per infant, with non-walking babies free, but it runs for one hour on Fridays only. The two Better venues not yet listed here are also cheap: Penylan Soft Play charges £3.50 for under-2s and £6.50 for ages 2 to 10, with one adult free per paying child and additional adults at £5; Eastern Leisure Centre charges £3.50 for under-2s and £7.50 for ages 2 to 10, with additional adults at £5. In Penarth, just outside Cardiff, Penarth Leisure Centre runs soft play sessions for ages 0 to 5 at £2.70.",
+        "If you are willing to travel a little further, the wider area has cheaper options. In Caerphilly, [Funtastic](/soft-play/cardiff/funtastic) (CF83 1BQ), rated 4.3 from 752 reviews, charges just £2.50 for ages 1 to 11 on weekdays, with under-1s free (a food and play meal deal is £5); at weekends and in school holidays it is £2 for under-1s (free with a paying sibling), £5.40 for ages 1 to 4 and £6.40 for ages 5 to 11. In Ystrad Mynach, [Role Play Hood](/soft-play/cardiff/role-play-hood) (CF82 7EP), rated 5.0 from 26 reviews, charges £8.50 on weekdays and £9.50 at weekends for a child over 1 including one adult, £5.50 for under-1s, and £2 for an additional adult. In Pontyclun, [The Role Up Play Village](/soft-play/cardiff/the-role-up-play-village) (CF72 9FQ), rated 4.8 from 129 reviews, charges £11.95 on weekdays and £12.95 at weekends for ages 2 and over, and £9.95 and £10.95 for under-2s, with one adult included and additional adults at £2. In Newport, [Little Kingdom](/soft-play/cardiff/little-kingdom) (NP20 1EB), rated 4.5 from 75 reviews, charges £7.45 for an adult and child together on term-time weekdays with unlimited play, and £9.45 for a two-hour session at weekends and in school holidays.",
+      ] },
+      { heading: 'Babies and toddlers', paragraphs: [
+        "[Mambo Play Centre Cardiff](/soft-play/cardiff/mambo-play-centre-cardiff) has the most complete setup for the youngest children: a dedicated baby area with an infinity mirror, shapes, puzzles, rockers and interactive panels, and a toddler area for up to age 4 with its own tables, chairs and microwave, both behind electronically locked gates. [Jump Cardiff](/soft-play/cardiff/jump-cardiff) has a separate secure baby and toddler area, and runs baby and toddler sessions on weekday mornings in term time from 10am to 2.30pm, with free daily activities such as singing and dancing groups. [Zone Play Cardiff](/soft-play/cardiff/zone-play-cardiff) has a dedicated baby area and charges just £3 on weekdays for under-2s.",
+        "The play cafes are built around younger children. [Tyfu Play Cafe](/soft-play/cardiff/tyfu-play-cafe) has a role-play village downstairs best suited to ages 0 to 6 and an adventure castle upstairs recommended from age 3, with sessions at 9.15am, 11.30am and 1.30pm, plus a 3.30pm session on Thursdays to Saturdays. [Tee-Rex Soft Play](/soft-play/cardiff/tee-rex-soft-play) is entirely for ages 0 to 6, with role-play rooms including a shop, a cafe, a vets and a builders yard, and under-1s at £3.50. [Coffee Central](/soft-play/cardiff/coffee-central) is a cafe with soft play upstairs for under-4s only. [Pentwyn Leisure Centre](/soft-play/cardiff/pentwyn-leisure-centre) Toddlers' World is for ages 6 months to under 5, on Fridays from 10am to 11am at £4.10 per toddler and £3.10 per infant, with non-walking babies free.",
+        "Outside Cardiff, the best toddler options are in Newport and Usk. [Sama Play Cafe](/soft-play/cardiff/sama-play-cafe) in Newport (NP19 4TD), rated 4.9 from 73 reviews, is an indoor play space for under-5s created by a health visitor — note it is running reduced sessions in November and December 2026 and its normal schedule returns on 1 January 2027. [Little Dinos](/soft-play/cardiff/little-dinos) in Usk (NP15 1BQ), rated 4.9 from 22 reviews, is a role-play centre for ages 0 to 6 with themed areas including a supermarket, vets, farmyard and construction site. [Little Kingdom](/soft-play/cardiff/little-kingdom) in Newport has a toddler zone and a sensory and baby play area, and [The Play Yard](/soft-play/cardiff/the-play-yard) in Treorchy (CF42 6DL), rated 4.5 from 267 reviews, has a dedicated toddler zone with role-playing and sensory activities.",
+      ] },
+      { heading: 'Birthday parties', paragraphs: [
+        "[Mambo Play Centre Cardiff](/soft-play/cardiff/mambo-play-centre-cardiff) charges £15 per child on weekdays and £17 at weekends, with a minimum of 10 children, a £50 deposit, 90 minutes of play and 30 minutes of food, unlimited jugs of squash, and a free return pass for one child and two adults. [Ants Inya Pants](/soft-play/cardiff/ants-inya-pants) offers an all-inclusive package at £295 for up to 25 children, with exclusive hire of the centre, a two-hour slot, buffet food and unlimited squash; extra children are £9.50 each up to a maximum of 60. [Zone Play Cardiff](/soft-play/cardiff/zone-play-cardiff) charges £12.50 per child with a minimum of 10, including soft play access, a dedicated party room for two hours and hot or cold food, and you may bring your own food.",
+        "[Parc Play Ltd](/soft-play/cardiff/parc-play-ltd) charges £11.95 per child for party cabin hire for up to 30 children (£9.95 for after-school parties), with a £50 deposit; exclusive hire for up to 50 children is priced by season. [Jump Cardiff](/soft-play/cardiff/jump-cardiff) runs activity parties from £12 per child, with the birthday child free, one hour of play and a reserved table in the cafe. [Tyfu Play Cafe](/soft-play/cardiff/tyfu-play-cafe) offers exclusive hire parties from £495 for up to 30 children, with two hours of full venue hire, free play and party food and drink; additional children are £16.45 each. [Tee-Rex Soft Play](/soft-play/cardiff/tee-rex-soft-play) charges £300 on weekdays and £375 at weekends for up to 30 children including food, with extra children at £11 and £13 respectively, in party slots from 3.30pm to 5.30pm on Wednesdays, Fridays, Saturdays and Sundays. [Fun HQ Cardiff](/soft-play/cardiff/fun-hq-cardiff) charges £14 per child on weekdays and £16 at weekends for its Play Zone parties, with a minimum of 10 and a maximum of 20 children and a £50 deposit — but it closes on 3 January 2027, so book only for dates before then. [Coffee Central](/soft-play/cardiff/coffee-central) and [Pentwyn Leisure Centre](/soft-play/cardiff/pentwyn-leisure-centre) publish no party prices, so ask them directly.",
+        "Outside Cardiff, [The Role Up Play Village](/soft-play/cardiff/the-role-up-play-village) in Pontyclun runs exclusive parties for a minimum of 30 children at £14.95 per child excluding food or £16.95 including food, for two hours. [Little Kingdom](/soft-play/cardiff/little-kingdom) in Newport charges £160 for 1 to 10 children, £300 for 11 to 20 and £420 for 21 to 30, each for two hours. In Caerphilly, [Funtastic](/soft-play/cardiff/funtastic) runs weekday standard parties from £6 per child and laser parties from £12 per child. Cefn Mably Farm Park in St Mellons, not yet listed here, runs weekend parties at £17 per child for a two-hour slot with full access to the farm, for 10 to 30 children.",
+      ] },
+      { heading: 'SEN-friendly soft play', paragraphs: [
+        "The clearest SEN offer in Cardiff itself is at [Ants Inya Pants](/soft-play/cardiff/ants-inya-pants), which runs a dedicated soft play session every week for children with additional learning needs and their families, every Friday from 6pm to 7.30pm, at £10.50 each with no charge for adults. [Jump Cardiff](/soft-play/cardiff/jump-cardiff) runs Peaceful Play sessions and a Toddler Takeover, both one hour at a discounted rate, but it publishes no times or prices for them on its own website — check its booking page or call the centre. [Mambo Play Centre Cardiff](/soft-play/cardiff/mambo-play-centre-cardiff) is listed as SEN-friendly in our directory, but its own website publishes no SEN session times, so ask them directly before travelling.",
+        "Outside Cardiff, the SEN sessions are better documented. [Little Kingdom](/soft-play/cardiff/little-kingdom) in Newport runs a weekly SEN session every Wednesday from 4pm to 6pm, capped at 30 children, at £9.45 for an adult and child on its prices page. [The Play Yard](/soft-play/cardiff/the-play-yard) in Treorchy runs an exclusive SEN and ASD play session on the last Friday of the month from 3.30pm for two hours at £3.50 per child, with siblings welcome. FunParx Cardiff on Hadfield Road, not yet listed here, says it hosts SEN, school and group sessions on demand — email them for details. If your child needs a quieter visit, term-time weekday mornings are generally the calmest time at all of these venues.",
+      ] },
+      { heading: 'Trampoline parks and older children', paragraphs: [
+        "Cardiff has no trampoline park listed on this page — and that is a gap in the directory rather than a gap in the city. Infinity Trampoline Park on Pengam Road (CF24 2RZ), rated 4.3 from 904 reviews, is Cardiff's original trampoline park, open since 2015: Open Jump is £10 off-peak and £12.50 at peak for ages 2 and over, Toddler Takeover for ages 1 to 5 is £5 per child plus £5 per adult, and its Inclusivity session runs every Tuesday from 5pm to 6pm at £8, with grip socks at £2.50. It is open Monday to Thursday from 3pm to 7pm, Friday 10am to 8pm, Saturday 9am to 8pm and Sunday 9am to 7pm, and runs parties from £14.99 per head. It is not yet in the directory, so it is not linked here.",
+        "For older children, [Fun HQ Cardiff](/soft-play/cardiff/fun-hq-cardiff) has a Clip 'n Climb arena for ages 4 and over with 30 challenges, plus a Vertical Drop Slide and Leap of Faith, with climbing from £12.95 per person — but it closes on 3 January 2027. FunParx Cardiff on Hadfield Road, also not yet listed, has a Monster AirPark of inflatables, Slide City, ninja courses and an arcade alongside its soft play, with 60, 90 and 120-minute sessions and one ticket covering all activities. [Jump Cardiff](/soft-play/cardiff/jump-cardiff) tops out at age 12, [Mambo Play Centre Cardiff](/soft-play/cardiff/mambo-play-centre-cardiff) at age 12, [Parc Play Ltd](/soft-play/cardiff/parc-play-ltd) at age 12 and [Zone Play Cardiff](/soft-play/cardiff/zone-play-cardiff) at age 11, so children over 12 are best served by the trampoline park and climbing. [Tenpin Cardiff Nantgarw](/soft-play/cardiff/tenpin-cardiff-nantgarw) (CF15 7QX), rated 4.1 from 1,406 reviews, is tenpin bowling at Nantgarw, outside Cardiff — an option for older children, but not a soft play centre.",
+        "Outside Cardiff, the older-children options are in Newport and the Valleys. In Newport, Jump Adventure Trampoline Park (NP20 2NS), rated 4.3 from 738 reviews, and Innoflate Newport (NP19 4QR), rated 4.3 from 257 reviews, are trampoline parks, and [Egni Children's Activity Centre](/soft-play/cardiff/egni-childrens-activity-centre) in Pengam near Blackwood (NP12 3SL), rated 4.8 from 85 reviews, is an indoor ninja-style obstacle course for ages up to 10, open Friday evenings from 5pm to 7pm and Saturday and Sunday in two sessions, 11am to 1pm and 2pm to 4pm. [The Play Yard](/soft-play/cardiff/the-play-yard) in Treorchy has a Ninja Academy for ages 7 and over, with Ninja Academy parties at £12.50 per person. Heading west? See [soft play in Swansea](/soft-play/swansea); heading east, [soft play in Bristol](/soft-play/bristol).",
+      ] },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Cardiff?',
+        answer:
+          "The cheapest for a child aged 2 or over on a weekday is [Zone Play Cardiff](/soft-play/cardiff/zone-play-cardiff) at £5.50 (under-2s £3), rising to £8.50 at weekends. [Ants Inya Pants](/soft-play/cardiff/ants-inya-pants) is cheapest at weekends at a flat £6.95 with no peak pricing and adults free. [Parc Play Ltd](/soft-play/cardiff/parc-play-ltd) charges £6.50 for ages 1 to 3 and £8.50 for ages 4 to 12 on term-time weekdays. The cheapest session of all is [Pentwyn Leisure Centre](/soft-play/cardiff/pentwyn-leisure-centre) Toddlers' World at £4.10 per toddler, but it runs for one hour on Fridays only. In the wider area, [Funtastic](/soft-play/cardiff/funtastic) in Caerphilly charges £2.50 for ages 1 to 11 on weekdays.",
+      },
+      {
+        question: 'Where is the best soft play for toddlers in Cardiff?',
+        answer:
+          "[Mambo Play Centre Cardiff](/soft-play/cardiff/mambo-play-centre-cardiff) has a dedicated baby area and a locked toddler area for up to age 4. [Jump Cardiff](/soft-play/cardiff/jump-cardiff) has a separate secure baby and toddler area and runs baby and toddler sessions on weekday mornings in term time from 10am to 2.30pm. [Tee-Rex Soft Play](/soft-play/cardiff/tee-rex-soft-play) is built entirely for ages 0 to 6, and [Tyfu Play Cafe](/soft-play/cardiff/tyfu-play-cafe) has a role-play village for ages 0 to 6. [Coffee Central](/soft-play/cardiff/coffee-central) is a cafe with soft play upstairs for under-4s only, and [Zone Play Cardiff](/soft-play/cardiff/zone-play-cardiff) has a dedicated baby area with under-2s at £3 on weekdays.",
+      },
+      {
+        question: 'Can I book a birthday party at soft play in Cardiff?',
+        answer:
+          "Yes. [Mambo Play Centre Cardiff](/soft-play/cardiff/mambo-play-centre-cardiff) charges £15 per child on weekdays and £17 at weekends, with a minimum of 10 children and a £50 deposit. [Ants Inya Pants](/soft-play/cardiff/ants-inya-pants) offers an all-inclusive package at £295 for up to 25 children with exclusive hire. [Zone Play Cardiff](/soft-play/cardiff/zone-play-cardiff) charges £12.50 per child with a minimum of 10. [Parc Play Ltd](/soft-play/cardiff/parc-play-ltd) charges £11.95 per child (£9.95 after school), [Jump Cardiff](/soft-play/cardiff/jump-cardiff) runs parties from £12 per child with the birthday child free, and [Tyfu Play Cafe](/soft-play/cardiff/tyfu-play-cafe) offers exclusive hire from £495 for up to 30 children.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Cardiff?',
+        answer:
+          "[Ants Inya Pants](/soft-play/cardiff/ants-inya-pants) runs a dedicated session for children with additional learning needs every Friday from 6pm to 7.30pm at £10.50 each, with no charge for adults. [Jump Cardiff](/soft-play/cardiff/jump-cardiff) runs Peaceful Play sessions, but publishes no times or prices for them — check its booking page. [Mambo Play Centre Cardiff](/soft-play/cardiff/mambo-play-centre-cardiff) is listed as SEN-friendly in our directory but publishes no SEN session times on its own website, so ask them directly. Outside Cardiff, [Little Kingdom](/soft-play/cardiff/little-kingdom) in Newport runs a weekly SEN session every Wednesday from 4pm to 6pm, and [The Play Yard](/soft-play/cardiff/the-play-yard) in Treorchy runs a monthly SEN and ASD session at £3.50 per child.",
+      },
+      {
+        question: 'Is there a trampoline park in Cardiff?',
+        answer:
+          "Yes, but it is not on this page yet. Infinity Trampoline Park on Pengam Road (CF24 2RZ), rated 4.3 from 904 reviews, is Cardiff's original trampoline park: Open Jump is £10 off-peak and £12.50 at peak for ages 2 and over, Toddler Takeover for ages 1 to 5 is £5 per child plus £5 per adult, and its Inclusivity session runs every Tuesday from 5pm to 6pm at £8. It is open Monday to Thursday 3pm to 7pm, Friday 10am to 8pm, Saturday 9am to 8pm and Sunday 9am to 7pm. No trampoline park is currently listed among the Cardiff venues in the directory — the nearest listed ones are Jump Adventure and Innoflate in Newport.",
+      },
+      {
+        question: 'What soft play in Cardiff is open latest?',
+        answer:
+          "[Mambo Play Centre Cardiff](/soft-play/cardiff/mambo-play-centre-cardiff) stays open latest of the listed soft play centres, until 6.30pm Monday to Friday and 6pm on Saturdays and Sundays. [Ants Inya Pants](/soft-play/cardiff/ants-inya-pants) closes at 6pm on weekdays and 6.15pm on Saturdays. [Fun HQ Cardiff](/soft-play/cardiff/fun-hq-cardiff) is open until 7pm off-peak, but it closes for the final time on 3 January 2027. The venues not yet listed stay open later still: Infinity Trampoline Park is open until 8pm on Fridays and Saturdays, and FunParx Cardiff until 8pm Wednesday to Saturday.",
+      },
+      {
+        question: 'Is there soft play near Cardiff city centre?',
+        answer:
+          "Yes. [Parc Play Ltd](/soft-play/cardiff/parc-play-ltd) at Curran Embankment, Grangetown (CF10 5DX), is about a 10-minute walk from the city centre and five minutes from the railway station, and is open Friday to Monday in term time from 10am to 5pm. [Zone Play Cardiff](/soft-play/cardiff/zone-play-cardiff) at Stadium Close, off Penarth Road (CF11 8TS), is just south of the centre with free parking outside. [Fun HQ Cardiff](/soft-play/cardiff/fun-hq-cardiff) is in Cardiff Bay, but it closes on 3 January 2027. [Mambo Play Centre Cardiff](/soft-play/cardiff/mambo-play-centre-cardiff) is further east on Ocean Way, with a large free car park.",
+      },
+    ],
+  },
+  ipswich: {
+    // Ipswich verified guide, written 8 December 2026. Prices checked against each
+    // venue's own website (or its own booking page where the main site publishes none).
+    // towns.json says the live hub lists 13 venues (avg rating 4.4); venuesByTown.json
+    // has 22 rows under Ipswich, of which only 11 are in Ipswich proper (IP1-IP5).
+    // The other 11 rows are filed under Ipswich but belong elsewhere, and are named
+    // in their real towns below, never as Ipswich venues: Felixstowe (Brackenbury
+    // Sports Centre, Felixstowe Leisure Centre, Phoenix Leisure), Woodbridge
+    // (Caterpillar Children's Centre), Wickham Market (Oliver Hayward Playbarn &
+    // Cafe), Stowmarket (Mid-Suffolk Play World, Everyone Active at Mid-Suffolk
+    // Leisure Centre), Diss (Jump Warehouse Diss), Thetford (Fun 2 Play), Ixworth
+    // near Bury St Edmunds (World of Play), Bury St Edmunds (CurveMotion).
+    // NOT named as soft play venues: Willows Family Hub (IP2 9UX) is a day care
+    // centre, not a public soft play venue; Suffolk Soft Play (IP4 2NE, 5.0 from
+    // 1 review) has no findable website or business under that name and looks like
+    // a mobile hire service; Caterpillar Children's Centre is a children's centre /
+    // playgroup, not a commercial soft play centre; Phoenix Leisure (IP11 2QN,
+    // Felixstowe) has no rating and no website found. All four are [VERIFY] items.
+    // Three genuine Ipswich venues are MISSING from the data and are named unlinked
+    // below (no slugs exist yet): Superbowl UK Ipswich / Crazy Club (Buttermarket,
+    // IP1 1DT), Inflata Nation Ipswich (Cardinal Park, IP1 1AX) and Cub Cafe
+    // (11c St Peter's St, IP1 1XF). Craft Nurseries Play Barn is in Lawford,
+    // Manningtree, Essex (CO11 2LS), not Ipswich, so it is not filed here.
+    // Prices verified from own sites 8 December 2026: Partyman World of Play,
+    // The Play Den, Jump In by AirHop, Clip 'n Climb, Cub Cafe. Play2Day publishes
+    // NO entry prices on its main site (play2day.biz) — its prices below are from
+    // its own booking page (juststeponline), labelled as such. Mini Monsters
+    // publishes no entry price anywhere found, and its own site
+    // (minimonstersipswich.co.uk) could not be fetched on 8 December 2026, so no
+    // price is given for it. Superbowl Crazy Club publishes no prices on its own
+    // soft-play page and Inflata Nation publishes none on its Ipswich page, so
+    // their prices below are labelled third-party (kidify / minidaysout).
+    // [VERIFY] Tenpin Ipswich: data postcode IP5 3RJ, Suffolk InfoLink says
+    // IP5 2DU; and its own Ipswich page does not list a soft play area, so its
+    // soft-play prices are NOT used below — Tenpin appears for bowling only.
+    // [VERIFY] Price conflicts: Jump In Softplay 60 is "from £4.50" off-peak on
+    // its homepage but "from £6.50" on its softplay page; Partyman SEN admission
+    // is £5.25 off-peak / £6.50 peak on its admissions page but £6 / £7.50 on its
+    // FAQ page; Cub Cafe's booking page says a flat £4.25 per child but its
+    // lunchtime session page shows £3.50; GOALS Ipswich parties are from £18 per
+    // child on the Ipswich page but from £12.80 on the generic GOALS page;
+    // Play2Day's booking page says £18 per child for an Adventure Play Party
+    // while kidify says £17. Guide uses the venue's own-page figure in each case.
+    // The blog post 'best-soft-play-in-ipswich' exists (lib/blogPosts.ts line 606,
+    // published 18 Feb 2026, updated 11 Nov 2026) — it should be REMOVED with a
+    // 301 to /soft-play/ipswich: it claims 14 venues and names World of Play,
+    // Mid-Suffolk Play World and Oliver Hayward as Ipswich venues. York, Hastings
+    // and Bristol precedent applies.
+    // No Lowestoft or Felixstowe hub exists in towns.json, so nearbyHubs is
+    // Colchester, Norwich and Cambridge only; Felixstowe is named unlinked.
+    verifiedOn: '8 December 2026',
+    contentUpdated: '2026-12-08',
+    keepGeneratedTitle: true,
+    keepGenericFaqs: [/^How many soft play/, /best rated/],
+    nearbyHubs: [
+      { slug: 'colchester', label: 'Colchester' },
+      { slug: 'norwich', label: 'Norwich' },
+      { slug: 'cambridge', label: 'Cambridge' },
+    ],
+    sections: [
+      { heading: 'Soft play in Ipswich: where it is', paragraphs: [
+        "Ipswich has four dedicated soft play centres. The biggest is [Partyman World of Play](/soft-play/ipswich/partyman-world-of-play) at 9 Cavendish Street (IP3 8AX), rated 4.5 from 787 Google reviews, with a multi-level play frame, ball pit and air cannons for ages 6 months to 13 years. [Play2Day, Ipswich](/soft-play/ipswich/play2day-ipswich) is at 11A Gloster Road, Martlesham Heath (IP5 3RJ), on the eastern edge of Ipswich, rated 4.3 from 776 reviews — a three-level play frame plus a huge inflatable park and a laser-tag arena, for children up to 15. [Mini Monsters Ipswich](/soft-play/ipswich/mini-monsters-ipswich) is a small, family-run centre for ages 0 to 8 at Unit 5, The Sterling Complex, Farthing Road (IP1 5AP), rated 4.7 from 94 reviews. [The Play Den](/soft-play/ipswich/the-play-den) at 28 Silent Street (IP1 1TF), in the town centre, is the highest rated at 5.0 from 22 reviews — a calm, inclusive play space for ages 0 to 7 with role play, messy play, a sensory room and STEM activities.",
+        "There is more soft play inside bigger attractions. [Jump In by AirHop Adventure & Trampoline Park Ipswich](/soft-play/ipswich/jump-in-by-airhop-adventure-trampoline-park) at 16 Anglia Parkway South, Bury Road (IP1 5QP), rated 4.3 from 1,768 reviews, has a separate-ticket soft play with 18 slides for ages 6 and under alongside its trampoline park. [Clip 'n Climb Ipswich](/soft-play/ipswich/clip-n-climb-ipswich-indoor-rock-climbing-centre) at 2 Berwick Road, The Havens (IP3 9ST), rated 4.8 from 694 reviews, has a three-tier soft play in its diner for ages 7 and under. [Gainsborough Sports & Community Centre](/soft-play/ipswich/gainsborough-sports-community-centre-ipswich) at 5 Brazier's Wood Road (IP3 0SP), rated 4.4 from 348 reviews, is a leisure centre with a children's soft play area. Two town-centre venues are not yet listed in our directory: Crazy Club, the soft play and party centre at Superbowl UK in the Buttermarket Centre on St Stephens Lane (IP1 1DT), with a main frame for ages 4 to 12 and a dedicated toddler frame; and Inflata Nation at Cardinal Park (IP1 1AX), an inflatable theme park with 11-metre slides and an under-4s area. Cub Cafe at 11c St Peter's Street (IP1 1XF), a cafe-led play space for ages 0 to 4 rated 4.9 from 49 Google reviews, is also not yet listed.",
+        "Several venues filed under Ipswich are really elsewhere, so do not travel to them expecting Ipswich: Brackenbury Sports Centre and Felixstowe Leisure Centre are in Felixstowe, Oliver Hayward Playbarn & Cafe is in Wickham Market, Mid-Suffolk Play World is in Stowmarket, Jump Warehouse Diss is in Diss, Fun 2 Play is in Thetford, World of Play is in Ixworth near Bury St Edmunds, and CurveMotion is in Bury St Edmunds. Craft Nurseries Play Barn is in Lawford, near Manningtree in Essex. Heading further afield? See [soft play in Colchester](/soft-play/colchester), [soft play in Norwich](/soft-play/norwich) or [soft play in Cambridge](/soft-play/cambridge).",
+      ] },
+      { heading: 'Prices: what soft play costs in Ipswich', paragraphs: [
+        "The cheapest published child entry in Ipswich is at [Partyman World of Play](/soft-play/ipswich/partyman-world-of-play): £1.95 off-peak for children aged 6 months and over, rising to £2.85 at peak. Under-1s go free at [Play2Day, Ipswich](/soft-play/ipswich/play2day-ipswich), according to its booking page. Prices below are as published on each venue's own website on 8 December 2026, unless labelled otherwise; check before you travel.",
+        "Partyman World of Play charges, off-peak (Monday to Friday in term time): 6 months and over £1.95, 1 to 3 years £5.15, 4 to 13 years £6.50, adults £2.45 and SEN £5.25. At peak (weekends, school holidays and bank holidays) it is £2.85, £6.95, £8.95, £3.95 and £6.50. There is no need to pre-book — just turn up — though entry may be limited to a 2-hour slot in busy school holidays. [Jump In by AirHop Adventure & Trampoline Park Ipswich](/soft-play/ipswich/jump-in-by-airhop-adventure-trampoline-park) charges for its separate soft play ticket (ages 6 and under, adults free to supervise): 60 minutes from £4.50 off-peak and £9.00 at peak, 90 minutes from £7.45 and £10.95, and 120 minutes from £8.95 and £11.95. [Clip 'n Climb Ipswich](/soft-play/ipswich/clip-n-climb-ipswich-indoor-rock-climbing-centre) charges £5.99 per child for its soft play, with no time restriction and no need to pre-book, for ages 7 and under. [The Play Den](/soft-play/ipswich/the-play-den) runs bookable sessions: mornings (9.30am to 11.30am) cost £8.95 per child aged 6 months to 7 years and £7.95 for under-6-months, afternoons (1pm to 2.30pm) cost £7.50 and £6.50, and Saturday sessions (10am to 12pm) cost £8.95 and £7.95. Twins are £12.50 in the morning and £11 in the afternoon and on Saturdays, siblings under 6 months go free with a paying child, and up to two adults per booking go free.",
+        "[Play2Day, Ipswich](/soft-play/ipswich/play2day-ipswich) publishes no entry prices on its main website, so ask them directly or use its booking page, which lists: on school days (Monday to Friday) children £6.50 including squash and biscuits and adults £6.50 including hot drinks; Wednesday to Friday children £14.00 including a hot meal and use of the inflatable park and adults £3.00; and on school holidays and weekends under-4s £11.00, 4 to 15 year olds £14.00 including the inflatable park, and adults £3.00, with under-1s free throughout. [Mini Monsters Ipswich](/soft-play/ipswich/mini-monsters-ipswich) also publishes no entry price, so ask them directly before travelling. Cub Cafe, not yet listed in our directory, charges a flat £4.25 per child per bookable stay-and-play session on its booking page, with adults free. Crazy Club at Superbowl UK publishes no prices on its own soft-play page; a third-party listing gives off-peak under-1s £2.00, ages 1 and over £6.00 and adults free, and peak under-1s £2.00, ages 1 and over £7.00 and adults £1.00. Inflata Nation publishes no prices on its Ipswich page; a third-party listing gives one-hour bounce sessions at under-4s £7.99 and ages 4 to 15 and adults £14.99, with an extra hour from £3.50 for under-4s and £7.00 for ages 4 and over, and spectators free.",
+      ] },
+      { heading: 'Babies and toddlers', paragraphs: [
+        "[The Play Den](/soft-play/ipswich/the-play-den) is built entirely around the youngest children — ages 0 to 7, in a calm, low-stimulation space with role play, messy play, a sensory room and STEM activities, in bookable morning, afternoon and Saturday sessions. [Mini Monsters Ipswich](/soft-play/ipswich/mini-monsters-ipswich) is a small, friendly centre for ages 0 to 8, with general play on Wednesdays to Fridays from 10am to 2.30pm and exclusive private hire at weekends. Cub Cafe, not yet listed in our directory, is a cafe-led play space for ages 0 to 4 with a separate baby area for pre-walkers, in bookable stay-and-play sessions, and children aged 5 and over are not allowed in its main play area.",
+        "[Jump In by AirHop Adventure & Trampoline Park Ipswich](/soft-play/ipswich/jump-in-by-airhop-adventure-trampoline-park) has a dedicated soft play for ages 6 and under, with an under-6s space, and Toddler Takeover sessions for ages 1 to 6 — on Mondays and Fridays from 10am to 12pm and on Saturdays and Sundays from 9am to 10am — where little ones get the main arena and soft play to themselves. [Play2Day, Ipswich](/soft-play/ipswich/play2day-ipswich) has a Tiny Tots area strictly for ages 4 and under, plus a baby area, and its play frame is for children up to 11, with the inflatable park for ages 5 and over. Crazy Club at Superbowl UK has a dedicated toddler play frame separate from its main frame for ages 4 to 12, and runs Creative Tots Club toddler mornings on Mondays and Thursdays in term time from 9am to 11am. [Clip 'n Climb Ipswich](/soft-play/ipswich/clip-n-climb-ipswich-indoor-rock-climbing-centre) suits younger children too: its three-tier soft play is for ages 7 and under, open every day except Mondays in term time.",
+      ] },
+      { heading: 'Birthday parties', paragraphs: [
+        "[Partyman World of Play](/soft-play/ipswich/partyman-world-of-play) runs hosted parties for ages 1 to 13: Partyman Time costs £12.95 per child off-peak and £15.95 at peak, for a 2-hour party with a cold food buffet, unlimited squash, a party host, free adults, invitations and thank-you cards, a gift for the birthday child and party area hire, with a minimum of 12 children. Themed versions add an activity — Sand Art is £15.25 off-peak and £18.45 at peak — and private hire packages run from £285 (Bronze, exclusive venue hire) to £390 (Platinum, with host, pinata or mascot visit, balloon decoration and unlimited squash).",
+        "[Play2Day, Ipswich](/soft-play/ipswich/play2day-ipswich) offers 11 party types, including Adventure Play, laser-tag, Nerf and TeddyTastic parties. Its booking page lists the Adventure Play Party at £18 per child, with unlimited play in the indoor centre and use of the inflatable park, a hot or cold meal, ice-cream dessert, squash, a party room, a host, party hats and party bags, for ages 11 and under with a minimum of 10 children; the TeddyTastic Picnic Party is £20 per child on its own website. A laser-tag party is listed at £21 per child by a third-party listing. [Jump In by AirHop Adventure & Trampoline Park Ipswich](/soft-play/ipswich/jump-in-by-airhop-adventure-trampoline-park) runs a Soft Play Party at £12.00 per person and a Toddler Takeover party from £14.45 per person for ages 1 to 6, both with a minimum of 10 guests, plus Essential parties at £16.95, Classic at £17.95, Premium at £22.95 and Ultimate at £26.95 per person for ages 4 and over.",
+        "[Goals Ipswich](/soft-play/ipswich/goals-ipswich) at Suffolk New College, College Drive off Grimwade Street (IP4 1LT), rated 4.4 from 636 reviews, runs football birthday parties for ages 5 to 15: two hours of five-a-side on floodlit pitches with a party host, food, drinks and a private party area, from £18 per child for 10 children. [Mini Monsters Ipswich](/soft-play/ipswich/mini-monsters-ipswich) offers exclusive private party hire at weekends and mini party packages on weekdays during opening hours, but publishes no party prices. Cub Cafe, not yet listed in our directory, offers party hire with a children's party meal add-on at £4.95 per child.",
+      ] },
+      { heading: 'SEN-friendly soft play', paragraphs: [
+        "[Partyman World of Play](/soft-play/ipswich/partyman-world-of-play) runs free SEND sessions where the whole venue is closed just for families with special needs: Sunday mornings from 9am to 10am, twice a month (6 and 20 December 2026 are the next dates), plus Thursday evenings during school holidays. Proof of diagnosis is required. Its SEN admission price during normal hours is £5.25 off-peak and £6.50 at peak for ages up to 13.",
+        "[Jump In by AirHop Adventure & Trampoline Park Ipswich](/soft-play/ipswich/jump-in-by-airhop-adventure-trampoline-park) runs SEN Sessions on Mondays from 6pm to 7pm, from £12.00: a quieter, capped session with no music and reduced lighting, designed for autism groups and families who want a calmer environment, with free companion tickets for carers with valid ID. Inflata Nation, not yet listed in our directory, runs Disability Friendly sessions and Inflata Tots classes — check its booking panel for times, as no prices are published. World of Play in Ixworth, near Bury St Edmunds, is listed as SEN-friendly in our data — call ahead to confirm current session times. If your child needs a quieter visit, term-time weekday mornings are generally the calmest time at all of these venues.",
+      ] },
+      { heading: 'Trampoline parks and older children', paragraphs: [
+        "Ipswich has a full-size trampoline park. [Jump In by AirHop Adventure & Trampoline Park Ipswich](/soft-play/ipswich/jump-in-by-airhop-adventure-trampoline-park) at Anglia Retail Park, Bury Road (IP1 5QP) is a 50,000 square foot park with wall-to-wall trampolines, a giant airbag, battle beam, Wipeout, tumble track, giant slides, inflatable obstacles and a ninja course. Open Jump is for ages 4 and over at £14.95 for 60 minutes, £18.95 for 90 minutes and £20.95 for 120 minutes — the soft play ticket is separate and does not include the trampolines. In term time it is open Monday 3.30pm to 7pm, Tuesday to Thursday 3.30pm to 6.30pm, Friday 10am to 8pm, Saturday 9am to 8pm and Sunday 9am to 5pm; in school holidays it opens at 9am Monday to Thursday.",
+        "Inflata Nation at Cardinal Park (IP1 1AX), not yet listed in our directory, is the other big bounce option: an inflatable theme park with 11-metre slides, an Obstaball course and a ball pit lagoon, plus an under-4s area. Sessions are one hour and advance booking is recommended; its own site gives opening times only through its booking tool. [Tenpin Ipswich](/soft-play/ipswich/tenpin-ipswich) at Gloster Road, Martlesham Heath (IP5 3RJ), rated 4.1 from 813 reviews, is the late-night option for older children: 20 bowling lanes, open Monday to Thursday 10am to 11pm, Friday and Saturday 10am to midnight and Sunday 10am to 11pm. [Play2Day, Ipswich](/soft-play/ipswich/play2day-ipswich) suits older children too, with laser tag and an inflatable park for ages 4 to 15 — children aged 12 to 15 must be with siblings aged 11 or under, and the maximum age is 15. [Clip 'n Climb Ipswich](/soft-play/ipswich/clip-n-climb-ipswich-indoor-rock-climbing-centre) adds climbing walls alongside its soft play, and [Goals Ipswich](/soft-play/ipswich/goals-ipswich) offers five-a-side football for ages 5 to 15.",
+      ] },
+    ],
+    faqs: [
+      {
+        question: 'What is the cheapest soft play in Ipswich?',
+        answer:
+          "The cheapest published child entry is at [Partyman World of Play](/soft-play/ipswich/partyman-world-of-play): £1.95 off-peak for children aged 6 months and over, rising to £2.85 at peak. For ages 1 to 3 it is £5.15 off-peak and £6.95 at peak, and for ages 4 to 13 it is £6.50 off-peak and £8.95 at peak, with adults £2.45 off-peak and £3.95 at peak. Under-1s go free at [Play2Day, Ipswich](/soft-play/ipswich/play2day-ipswich), according to its booking page. [Mini Monsters Ipswich](/soft-play/ipswich/mini-monsters-ipswich) publishes no entry price, so ask them directly before you go.",
+      },
+      {
+        question: 'Where is the best soft play for toddlers in Ipswich?',
+        answer:
+          "[The Play Den](/soft-play/ipswich/the-play-den) is built entirely for ages 0 to 7, in a calm space with role play, messy play, a sensory room and STEM activities, in bookable sessions from £7.50 per child in the afternoon. [Mini Monsters Ipswich](/soft-play/ipswich/mini-monsters-ipswich) is a small, friendly centre for ages 0 to 8, open for general play Wednesdays to Fridays from 10am to 2.30pm. [Jump In by AirHop Adventure & Trampoline Park Ipswich](/soft-play/ipswich/jump-in-by-airhop-adventure-trampoline-park) runs Toddler Takeover sessions for ages 1 to 6, and Cub Cafe, not yet listed in our directory, is a play space for ages 0 to 4 with a separate baby area for pre-walkers at £4.25 per child.",
+      },
+      {
+        question: 'Can I book a birthday party at soft play in Ipswich?',
+        answer:
+          "Yes. [Partyman World of Play](/soft-play/ipswich/partyman-world-of-play) runs hosted parties for ages 1 to 13 from £12.95 per child off-peak (£15.95 at peak), with a minimum of 12 children, and private hire from £285. [Play2Day, Ipswich](/soft-play/ipswich/play2day-ipswich) lists its Adventure Play Party at £18 per child on its booking page and its TeddyTastic Picnic Party at £20 per child, with a minimum of 10 children. [Jump In by AirHop Adventure & Trampoline Park Ipswich](/soft-play/ipswich/jump-in-by-airhop-adventure-trampoline-park) runs a Soft Play Party at £12.00 per person and a Toddler Takeover party from £14.45 per person. [Goals Ipswich](/soft-play/ipswich/goals-ipswich) runs football parties for ages 5 to 15 from £18 per child.",
+      },
+      {
+        question: 'Is there SEN-friendly soft play in Ipswich?',
+        answer:
+          "Yes. [Partyman World of Play](/soft-play/ipswich/partyman-world-of-play) runs free SEND sessions with the whole venue closed to the public, on Sunday mornings from 9am to 10am twice a month, plus Thursday evenings in school holidays; proof of diagnosis is required, and its SEN admission price is £5.25 off-peak and £6.50 at peak. [Jump In by AirHop Adventure & Trampoline Park Ipswich](/soft-play/ipswich/jump-in-by-airhop-adventure-trampoline-park) runs SEN Sessions on Mondays from 6pm to 7pm from £12.00, with no music, reduced lighting and free companion tickets for carers. Inflata Nation runs Disability Friendly sessions — check its booking panel for times.",
+      },
+      {
+        question: 'Is there a trampoline park in Ipswich?',
+        answer:
+          "Yes. [Jump In by AirHop Adventure & Trampoline Park Ipswich](/soft-play/ipswich/jump-in-by-airhop-adventure-trampoline-park) at Anglia Retail Park, Bury Road (IP1 5QP) is a 50,000 square foot park with wall-to-wall trampolines, a giant airbag, Wipeout, giant slides and a ninja course. Open Jump is for ages 4 and over at £14.95 for 60 minutes, £18.95 for 90 minutes and £20.95 for 120 minutes. Its soft play is a separate ticket for ages 6 and under. Inflata Nation at Cardinal Park is an inflatable theme park with 11-metre slides and an under-4s area, with one-hour sessions bookable in advance.",
+      },
+      {
+        question: 'What soft play in Ipswich is open latest?',
+        answer:
+          "[Jump In by AirHop Adventure & Trampoline Park Ipswich](/soft-play/ipswich/jump-in-by-airhop-adventure-trampoline-park) is open latest for soft play and trampolining, until 8pm on Fridays and Saturdays (9am to 8pm), and until 7pm on Mondays in term time. [Partyman World of Play](/soft-play/ipswich/partyman-world-of-play) stays open until 6.30pm on Mondays, Thursdays and Fridays and until 6pm at weekends, and is closed on Tuesdays and Wednesdays. [Play2Day, Ipswich](/soft-play/ipswich/play2day-ipswich) closes at 6pm, and [Mini Monsters Ipswich](/soft-play/ipswich/mini-monsters-ipswich) closes at 2.30pm. For a late evening out, [Tenpin Ipswich](/soft-play/ipswich/tenpin-ipswich) bowling stays open until midnight on Fridays and Saturdays.",
+      },
+      {
+        question: 'Is there soft play near Ipswich town centre?',
+        answer:
+          "Yes. [The Play Den](/soft-play/ipswich/the-play-den) at 28 Silent Street (IP1 1TF) is in the town centre, close to the bus station, and [Partyman World of Play](/soft-play/ipswich/partyman-world-of-play) at 9 Cavendish Street (IP3 8AX) is a short walk from the centre. Cub Cafe at 11c St Peter's Street (IP1 1XF) is also central, and Crazy Club at Superbowl UK is inside the Buttermarket Centre on St Stephens Lane (IP1 1DT), with Inflata Nation at Cardinal Park (IP1 1AX) just off the town centre. [Mini Monsters Ipswich](/soft-play/ipswich/mini-monsters-ipswich) is on Farthing Road (IP1 5AP), a short drive west of the centre. The Play Den has no parking on site — the nearest car parks are the Buttermarket, Rose Lane and Cromwell Square.",
+      },
+    ],
+  },
 
 }
 
