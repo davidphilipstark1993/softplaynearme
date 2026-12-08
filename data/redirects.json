@@ -8385,6 +8385,26 @@
   "permanent": true
  },
  {
+  "source": "/blog/best-soft-play-in-colchester",
+  "destination": "/soft-play/colchester",
+  "permanent": true
+ },
+ {
+  "source": "/blog/best-soft-play-in-aberdeen",
+  "destination": "/soft-play/aberdeen",
+  "permanent": true
+ },
+ {
+  "source": "/blog/best-soft-play-in-cardiff",
+  "destination": "/soft-play/cardiff",
+  "permanent": true
+ },
+ {
+  "source": "/blog/best-soft-play-in-ipswich",
+  "destination": "/soft-play/ipswich",
+  "permanent": true
+ },
+ {
   "source": "/soft-play/lincoln/whisby-garden-centre-lincoln",
   "destination": "/soft-play/lincoln/whisby-garden-centre-playbarn-lincoln",
   "permanent": true
