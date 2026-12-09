@@ -64,22 +64,17 @@ test('slugs are unique within each hub and never shadow a filter route', () => {
 
 test('redirects: no chains, no loops, every destination is a live page (or retired on purpose: 410)', () => {
   const gone = new Set(readJson('data/gone.json').map((g) => g.path))
-  // Live in production (Neon) but not yet in the static export: Cheeky Chops moved
-  // Sunbury-on-Thames -> London (Twickenham) 8 Dec 2026. Remove after data:rebuild.
-  const pendingLive = new Set(['/soft-play/london/cheeky-chops-play-cafe'])
   for (const [source, destination] of bySource) {
     if (gone.has(destination)) continue // lib/redirects.ts serves the source as 410 too
     assert.notEqual(source, destination, `self-redirect ${source}`)
     assert.ok(!bySource.has(destination), `chain ${source} -> ${destination} -> ${bySource.get(destination)}`)
-    assert.ok(live.has(destination) || pendingLive.has(destination), `${source} redirects to ${destination}, which is not a live page`)
+    assert.ok(live.has(destination), `${source} redirects to ${destination}, which is not a live page`)
   }
 })
 
 test('a page that still exists only redirects if that is a known, deliberate merge', () => {
   // Static export is older than the DB for these two merged duplicates (see reports/duplicate-candidates.csv).
-  // Cheeky Chops is the same situation: the export still files it under Sunbury-on-Thames,
-  // but it moved to London (Twickenham) 8 Dec 2026. Remove after data:rebuild.
-  const allowed = new Set(['/soft-play/brighton/kidzone-at-missionfiit-hailsham', '/soft-play/york/flying-legends-wacky-warehouse-york', '/soft-play/sunbury-on-thames/cheeky-chops-play-cafe'])
+  const allowed = new Set(['/soft-play/brighton/kidzone-at-missionfiit-hailsham', '/soft-play/york/flying-legends-wacky-warehouse-york'])
   for (const source of bySource.keys()) if (live.has(source)) assert.ok(allowed.has(source), `${source} is live but redirects`)
 })
 

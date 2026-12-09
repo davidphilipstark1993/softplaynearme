@@ -25,9 +25,7 @@ test('area pages: only areas with 4+ main-list venues, nearby-town venues exclud
   for (const v of main) { const a = getLondonAreaSlug(v.postcode); if (a) counts[a] = (counts[a] ?? 0) + 1 }
   const pages = Object.entries(counts).filter(([, n]) => n >= MIN_AREA_VENUES).map(([a]) => a)
   assert.deepEqual(pages.sort(), ['east-london', 'north-london', 'south-london', 'west-london'], 'four area pages, no central / north-west / south-east / south-west')
-  assert.equal(counts['west-london'], 6, 'West London: 4 venues plus Finnegan\'s World and Jungle Monkeyz (added 3 Dec 2026)')
-  // Cheeky Chops (TW1, moved to West London 8 Dec 2026) joins this count after data:rebuild —
-  // the committed export still files it under Sunbury-on-Thames. Update to 7 then.
+  assert.equal(counts['west-london'], 7, 'West London: 4 venues plus Finnegan\'s World and Jungle Monkeyz (added 3 Dec 2026) and Cheeky Chops (moved in from Sunbury-on-Thames 8 Dec 2026)')
   assert.equal(counts['north-london'], 17)
   assert.equal(counts['east-london'], 14)
   assert.equal(counts['south-london'], 23)
@@ -78,9 +76,6 @@ test('area guides: every link goes to a live venue, hub, area page or blog post 
     const g = getLondonAreaGuide(area)
     const text = [...g.sections.flatMap((s) => s.paragraphs), ...g.faqs.map((f) => f.answer)].join(' ')
     for (const [, href] of text.matchAll(/\]\((\/[^)]+)\)/g)) {
-      // Cheeky Chops moved Sunbury-on-Thames -> London 8 Dec 2026, but the committed export
-      // still files it under Sunbury until data:rebuild. Remove this skip after the rebuild.
-      if (href === '/soft-play/london/cheeky-chops-play-cafe') continue
       assert.ok(!redirects.has(href), `${area}: ${href} is redirected`)
       assert.ok(venues.has(href) || hubs.has(href) || posts.has(href), `${area}: ${href} is not a live page`)
     }

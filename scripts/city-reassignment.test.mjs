@@ -121,8 +121,7 @@ const REFILED_AFTER_MOVE = new Map([
 ])
 // Reversed after phase 13 (8 Dec 2026): Cheeky Chops Play Cafe was moved London -> Sunbury
 // on a nearest-hub guess, but it is in Twickenham (TW1 3LP), so Neon has it back as London
-// and its Sunbury URL 301s to the London URL. The London URL is live in production (Neon)
-// but not in the static export until data:rebuild — the live check below is restored then.
+// and its Sunbury URL 301s to the London URL.
 const REVERSED_AFTER_MOVE = new Map([
   [1909, '/soft-play/london/cheeky-chops-play-cafe'],
 ])
@@ -158,8 +157,7 @@ test('every approved move: old URL 301s once to the new URL, which is live in th
       const reversed = REVERSED_AFTER_MOVE.get(m.id)
       assert.equal(redirects.get(newUrl), reversed, newUrl)
       assert.ok(!redirects.has(reversed), `${reversed} is itself redirected`)
-      // Live in production (Neon) but not in the static export until data:rebuild —
-      // restore `assert.ok(live.has(reversed))` after the rebuild.
+      assert.ok(live.has(reversed), `${reversed} not in static export`)
       continue
     }
     // Retired after its move (phase18-01 playgrounds/hire): the new URL is 410, and an old URL that
