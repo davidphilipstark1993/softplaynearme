@@ -119,6 +119,12 @@ const REFILED_AFTER_MOVE = new Map([
   [657, 'romsey'], [767, 'romsey'], [770, 'romsey'], [1801, 'romsey'],
   [784, 'winchester'], [1067, 'winchester'],
 ])
+// Reversed after phase 13 (8 Dec 2026): Cheeky Chops Play Cafe was moved London -> Sunbury
+// on a nearest-hub guess, but it is in Twickenham (TW1 3LP), so Neon has it back as London
+// and its Sunbury URL 301s to the London URL.
+const REVERSED_AFTER_MOVE = new Map([
+  [1909, '/soft-play/london/cheeky-chops-play-cafe'],
+])
 const finalUrl = (m) => (REFILED_AFTER_MOVE.has(m.id) ? `/soft-play/${REFILED_AFTER_MOVE.get(m.id)}/${m.to_slug}` : `/soft-play/${m.to_city}/${m.to_slug}`)
 
 test('every approved move: old URL 301s once to the new URL, which is live in the static export', () => {
@@ -147,6 +153,13 @@ test('every approved move: old URL 301s once to the new URL, which is live in th
       assert.ok(live.has(finalU) || gone.has(finalU), `${finalU} not in static export`)
       continue
     }
+    if (REVERSED_AFTER_MOVE.has(m.id)) {
+      const reversed = REVERSED_AFTER_MOVE.get(m.id)
+      assert.equal(redirects.get(newUrl), reversed, newUrl)
+      assert.ok(!redirects.has(reversed), `${reversed} is itself redirected`)
+      assert.ok(live.has(reversed), `${reversed} not in static export`)
+      continue
+    }
     // Retired after its move (phase18-01 playgrounds/hire): the new URL is 410, and an old URL that
     // earned Search Console clicks 301s to the hub instead of into the 410.
     if (gone.has(newUrl)) {
@@ -163,7 +176,10 @@ test('every approved move: old URL 301s once to the new URL, which is live in th
 test('older URLs of a moved venue (slug fixes, earlier moves) also land on the new URL in one hop', () => {
   const finals = new Set(moves.map((m) => `/soft-play/${m.to_city}/${m.to_slug}`))
   const oldOnes = new Set(moves.map((m) => `/soft-play/${m.from_city}/${m.from_slug}`))
-  for (const [s, d] of redirects) assert.ok(!oldOnes.has(d), `${s} still points at moved-away ${d}`)
+  // Reversed after phase 13 (see REVERSED_AFTER_MOVE): the London URL is live again, so it is
+  // a legitimate redirect destination even though phase 13 moved away from it.
+  const reversedFinals = new Set(REVERSED_AFTER_MOVE.values())
+  for (const [s, d] of redirects) assert.ok(!oldOnes.has(d) || reversedFinals.has(d), `${s} still points at moved-away ${d}`)
   assert.ok([...redirects.values()].filter((d) => finals.has(d)).length > moves.length, 'older redirects were re-pointed')
 })
 

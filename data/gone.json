@@ -1358,5 +1358,97 @@
   {
     "path": "/soft-play/lincoln/the-soft-play-people-lincoln",
     "reason": "fix-forward 3 Dec 2026: The soft play people retired (closed or not a soft play centre)"
+  },
+  {
+    "path": "/soft-play/bristol/strode-leisure-centre",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Strode Leisure Centre retired (no soft play)"
+  },
+  {
+    "path": "/soft-play/southampton/the-funky-playbus",
+    "reason": "phase22-04 (8 Dec 2026, Prompt 5 DB job): The Funky Playbus retired (mobile-hire)"
+  },
+  {
+    "path": "/soft-play/swansea/splat-messy-play-port-talbot",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Splat Messy Play Port Talbot retired (classes)"
+  },
+  {
+    "path": "/soft-play/swansea/our-little-soft-play",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Our Little Soft Play retired (no trace)"
+  },
+  {
+    "path": "/soft-play/swansea/bank-farm-leisure-swansea",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Bank Farm Leisure retired (campsite)"
+  },
+  {
+    "path": "/soft-play/hull/blackburn-leisure-sports-community-club-hull",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Blackburn Leisure retired (no soft play)"
+  },
+  {
+    "path": "/soft-play/leeds/busy-bees-leeds",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Busy Bees retired (childcare)"
+  },
+  {
+    "path": "/soft-play/leeds/topcliffe-mill-leeds",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Topcliffe Mill retired (duplicate of The Play Lounge)"
+  },
+  {
+    "path": "/soft-play/birmingham/coronation-road-play-centre-birmingham",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Coronation Road Play Centre retired (charity sessions)"
+  },
+  {
+    "path": "/soft-play/nottingham/cotgrave-leisure-centre-nottingham",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Cotgrave Leisure Centre retired (leisure centre without soft play)"
+  },
+  {
+    "path": "/soft-play/nottingham/redhill-leisure-centre-nottingham",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Redhill Leisure Centre retired (leisure centre without soft play)"
+  },
+  {
+    "path": "/soft-play/nottingham/west-park-leisure-centre-nottingham",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): West Park Leisure Centre retired (leisure centre without soft play)"
+  },
+  {
+    "path": "/soft-play/nottingham/soft-play-entertainment-nottingham",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Soft play entertainment retired (event hire)"
+  },
+  {
+    "path": "/soft-play/liverpool/cirq-d-play-kids-indoor-play-centre-liverpool",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Cirq d-Play retired (now a nursery)"
+  },
+  {
+    "path": "/soft-play/york/soft4tots",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Soft4Tots retired (no trace)"
+  },
+  {
+    "path": "/soft-play/aberdeen/the-wee-gym-aberdeen",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): The Wee Gym retired (company dissolved)"
+  },
+  {
+    "path": "/soft-play/aberdeen/daisy-play-softplay-aberdeen",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Daisy Play retired (mobile hire)"
+  },
+  {
+    "path": "/soft-play/cardiff/tots-play-baby-development-and-toddler-classes-newport-east",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Tots Play retired (classes)"
+  },
+  {
+    "path": "/soft-play/cardiff/ocean-drive-playcentre-bridgend",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Ocean Drive Playcentre retired (party hire only)"
+  },
+  {
+    "path": "/soft-play/cardiff/rock-uk-summit-centre",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Rock UK Summit Centre retired (residential centre)"
+  },
+  {
+    "path": "/soft-play/cardiff/llanishen-leisure-centre-cardiff",
+    "reason": "phase22-01 (8 Dec 2026, Prompt 2 DB job): Llanishen Leisure Centre retired (no soft play)"
+  },
+  {
+    "path": "/soft-play/belfast/happy-littles-play-cafe",
+    "reason": "phase22-02 (8 Dec 2026, Prompt 2 DB job): Happy Littles Play Cafe retired (closed for good)"
+  },
+  {
+    "path": "/soft-play/guildford/bears-little-play",
+    "reason": "phase22-03 (8 Dec 2026, Prompt 4 DB job): Bears Little Play retired (mobile-hire)"
   }
 ]

@@ -8,8 +8,8 @@
   {
     "name": "Aberdeen",
     "slug": "aberdeen",
-    "venueCount": 10,
-    "avgRating": "4.4"
+    "venueCount": 8,
+    "avgRating": "4.3"
   },
   {
     "name": "Accrington",
@@ -104,8 +104,8 @@
   {
     "name": "Belfast",
     "slug": "belfast",
-    "venueCount": 3,
-    "avgRating": "4.5"
+    "venueCount": 8,
+    "avgRating": "4.4"
   },
   {
     "name": "Beverley",
@@ -188,7 +188,7 @@
   {
     "name": "Bristol",
     "slug": "bristol",
-    "venueCount": 17,
+    "venueCount": 20,
     "avgRating": "4.5"
   },
   {
@@ -218,19 +218,19 @@
   {
     "name": "Cannock",
     "slug": "cannock",
-    "venueCount": 3,
+    "venueCount": 6,
     "avgRating": "4.6"
   },
   {
     "name": "Cardiff",
     "slug": "cardiff",
-    "venueCount": 44,
+    "venueCount": 42,
     "avgRating": "4.3"
   },
   {
     "name": "Carlisle",
     "slug": "carlisle",
-    "venueCount": 1,
+    "venueCount": 4,
     "avgRating": "4.4"
   },
   {
@@ -284,7 +284,7 @@
   {
     "name": "Colchester",
     "slug": "colchester",
-    "venueCount": 11,
+    "venueCount": 12,
     "avgRating": "4.1"
   },
   {
@@ -374,13 +374,13 @@
   {
     "name": "Dumfries",
     "slug": "dumfries",
-    "venueCount": 1,
+    "venueCount": 7,
     "avgRating": "4.6"
   },
   {
     "name": "Dundee",
     "slug": "dundee",
-    "venueCount": 1,
+    "venueCount": 2,
     "avgRating": null
   },
   {
@@ -404,7 +404,7 @@
   {
     "name": "Edinburgh",
     "slug": "edinburgh",
-    "venueCount": 14,
+    "venueCount": 15,
     "avgRating": "4.3"
   },
   {
@@ -464,7 +464,7 @@
   {
     "name": "Glasgow",
     "slug": "glasgow",
-    "venueCount": 18,
+    "venueCount": 20,
     "avgRating": "4.3"
   },
   {
@@ -488,8 +488,8 @@
   {
     "name": "Guildford",
     "slug": "guildford",
-    "venueCount": 4,
-    "avgRating": "4.9"
+    "venueCount": 3,
+    "avgRating": "4.8"
   },
   {
     "name": "Haddington",
@@ -536,7 +536,7 @@
   {
     "name": "Hastings",
     "slug": "hastings",
-    "venueCount": 9,
+    "venueCount": 10,
     "avgRating": "4.4"
   },
   {
@@ -608,7 +608,7 @@
   {
     "name": "Ipswich",
     "slug": "ipswich",
-    "venueCount": 13,
+    "venueCount": 14,
     "avgRating": "4.4"
   },
   {
@@ -644,7 +644,7 @@
   {
     "name": "Leeds",
     "slug": "leeds",
-    "venueCount": 44,
+    "venueCount": 43,
     "avgRating": "4.5"
   },
   {
@@ -668,13 +668,13 @@
   {
     "name": "Lisburn",
     "slug": "lisburn",
-    "venueCount": 1,
-    "avgRating": "4.4"
+    "venueCount": 2,
+    "avgRating": "4.6"
   },
   {
     "name": "Liverpool",
     "slug": "liverpool",
-    "venueCount": 40,
+    "venueCount": 42,
     "avgRating": "4.3"
   },
   {
@@ -692,7 +692,7 @@
   {
     "name": "London",
     "slug": "london",
-    "venueCount": 62,
+    "venueCount": 63,
     "avgRating": "4.4"
   },
   {
@@ -794,8 +794,8 @@
   {
     "name": "Nuneaton",
     "slug": "nuneaton",
-    "venueCount": 3,
-    "avgRating": "4.5"
+    "venueCount": 6,
+    "avgRating": "4.3"
   },
   {
     "name": "Oldham",
@@ -920,7 +920,7 @@
   {
     "name": "Sheffield",
     "slug": "sheffield",
-    "venueCount": 31,
+    "venueCount": 32,
     "avgRating": "4.4"
   },
   {
@@ -968,7 +968,7 @@
   {
     "name": "Southampton",
     "slug": "southampton",
-    "venueCount": 8,
+    "venueCount": 7,
     "avgRating": "4.2"
   },
   {
@@ -992,8 +992,8 @@
   {
     "name": "Stafford",
     "slug": "stafford",
-    "venueCount": 2,
-    "avgRating": "4.8"
+    "venueCount": 3,
+    "avgRating": "4.6"
   },
   {
     "name": "Stanley",
@@ -1022,7 +1022,7 @@
   {
     "name": "Stockton-on-Tees",
     "slug": "stockton-on-tees",
-    "venueCount": 1,
+    "venueCount": 2,
     "avgRating": null
   },
   {
@@ -1046,8 +1046,8 @@
   {
     "name": "Sunbury-on-Thames",
     "slug": "sunbury-on-thames",
-    "venueCount": 5,
-    "avgRating": "4.4"
+    "venueCount": 4,
+    "avgRating": "4.3"
   },
   {
     "name": "Sunderland",
@@ -1064,7 +1064,7 @@
   {
     "name": "Swansea",
     "slug": "swansea",
-    "venueCount": 14,
+    "venueCount": 13,
     "avgRating": "4.4"
   },
   {
@@ -1076,7 +1076,7 @@
   {
     "name": "Tamworth",
     "slug": "tamworth",
-    "venueCount": 4,
+    "venueCount": 5,
     "avgRating": "3.8"
   },
   {
@@ -1202,7 +1202,7 @@
   {
     "name": "York",
     "slug": "york",
-    "venueCount": 14,
+    "venueCount": 13,
     "avgRating": "4.4"
   }
 ]
